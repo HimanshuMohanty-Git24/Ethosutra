@@ -38,5 +38,7 @@ that need an attacker who already controls the local machine.
   paid-API key variables from the environment of the processes it starts. The public tree is produced by
   `scripts/public_release.py`, which audits it for local names, paths, e-mail addresses and secret-like strings, and
   the release was scanned with gitleaks.
-- **The website is static.** It has no backend, accounts, cookies, analytics or third-party requests; its data are
-  files served from the same origin.
+- **The website is static.** It has no backend, accounts or cookies; its data are files served from the same origin.
+  Its one third-party request is Cloudflare Web Analytics' cookieless beacon, loaded only on the published address
+  when a token is given at build time; the Content Security Policy allows that script and its endpoint and nothing
+  else from outside.

@@ -338,7 +338,7 @@ export default function About() {
         </SectionTitle>
         <div className="privacy">
           {[
-            ['No tracking', 'No analytics, no advertising, no fingerprinting, no third-party scripts.'],
+            ['Visit counts only', 'The published site counts page views with Cloudflare Web Analytics, which uses no cookies or local storage. No advertising, and no other third-party script.'],
             ['No cookies', 'One setting is kept in your browser’s local storage, and only if you change it: whether motion is reduced. It never leaves your browser.'],
             ['No outside requests', 'Pages, fonts and data are all served by this site. External links open only when you follow them.'],
             ['No accounts, no keys', 'Nothing asks for a name, an email, a password or an API key. The laboratory’s builders run in your browser and send nothing.'],

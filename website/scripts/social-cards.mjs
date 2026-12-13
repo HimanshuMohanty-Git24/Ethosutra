@@ -1,8 +1,9 @@
 // Social cards (1200 × 630) drawn from the site's own data with the site's fonts, rendered locally with a headless
-// Chromium into public/og/*.png. Run: npm run cards (no network access; nothing is uploaded).
+// Chromium into public/og/ (PNG; JPEG for the card built on a photograph). Run: npm run cards (no network access;
+// nothing is uploaded).
 
 import { chromium } from '@playwright/test';
-import { mkdirSync, readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromiumLaunchOptions } from './browser.mjs';
@@ -14,6 +15,18 @@ mkdirSync(out, { recursive: true });
 
 // fonts are embedded as data URLs: a page set from a string may not load file:// resources
 const font = (pkg, file) => `data:font/woff2;base64,${readFileSync(join(root, 'node_modules', pkg, 'files', file)).toString('base64')}`;
+// scripts/og-world.jpg: the home page's world (2000 × 820 viewport at 2×, page text hidden, drawn on this machine's
+// GPU, resized to 2000 px), the backdrop of the main card
+const worldFile = join(root, 'scripts/og-world.jpg');
+const world = existsSync(worldFile) ? `data:image/jpeg;base64,${readFileSync(worldFile).toString('base64')}` : '';
+const PHOTO = new Set(['ethosutra']);
+const host = (() => {
+  try {
+    return new URL(JSON.parse(readFileSync(join(root, 'src/lib/site-meta.json'), 'utf8')).site.url).host;
+  } catch {
+    return '';
+  }
+})();
 const R = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'];
 const COLOR = { r1: '#5b93d6', r2: '#d27440', r3: '#3aa287', r4: '#c2932b', r5: '#d9607f', r6: '#9a88e6' };
 const CUR = { r1: 'stoic', r2: 'buddhist', r3: 'control', r4: 'dharmic', r5: 'confucian', r6: 'machiavellian' };
@@ -76,12 +89,20 @@ function ring(values, size) {
 }
 
 const cards = {
-  ethosutra: `<div class="grain"></div><div class="card">
-    <p class="eyebrow">Season One — Genesis</p>
-    <h1 style="max-width: 680px">Different beliefs.<br><em>Different worlds?</em></h1>
-    <p style="font-size: 25px; color: #b4baae; max-width: 600px; margin-top: 28px; line-height: 1.4">120 founders in six matched regions, five philosophical traditions and a control, one hundred simulated years.</p>
-    <div style="position:absolute; right: 64px; top: 92px">${ring(R.map((r) => exp.end.population[r]), 400)}</div>
-    ${foot('The Living Archive')}</div>`,
+  ethosutra: `<div style="position:absolute; inset:0; background:#0b0e0d ${world ? `url(${world}) right bottom / 1714px 703px no-repeat` : ''}"></div>
+    <div style="position:absolute; inset:0; background:
+      linear-gradient(180deg, rgba(8,10,9,.74) 0%, rgba(8,10,9,.46) 24%, rgba(8,10,9,.12) 40%, rgba(8,10,9,0) 50%),
+      linear-gradient(90deg, rgba(8,10,9,.5) 0%, rgba(8,10,9,0) 30%),
+      linear-gradient(0deg, rgba(8,10,9,.92) 0%, rgba(8,10,9,.55) 9%, rgba(8,10,9,0) 20%)"></div>
+    <div class="card" style="padding: 52px 64px 40px; text-shadow: 0 2px 20px rgba(0,0,0,.45)">
+      <p class="eyebrow">Season One — Genesis · an artificial-life experiment</p>
+      <h1 style="font-size: 70px; margin-top: 20px; white-space: nowrap">Different beliefs. <em>Different worlds?</em></h1>
+      <p style="font-size: 24px; color: #e2dccd; margin-top: 18px; letter-spacing: -0.005em">Six AI societies. Five philosophies and a control. One hundred simulated years.</p>
+      <div class="foot" style="color: #c9c2b2">
+        <span class="mark">${sigil()} ETHOSUTRA <span style="color:#9a9382; letter-spacing:.12em">· THE LIVING ARCHIVE</span></span>
+        <span style="letter-spacing:.08em; color:#e2dccd">${host}</span>
+      </div>
+    </div>`,
   timeline: `<div class="grain"></div><div class="card">
     <p class="eyebrow">The Century · one hundred years</p>
     <h1 style="font-size: 66px">From twenty founders each <em>to 4 — or 136.</em></h1>
@@ -139,7 +160,8 @@ const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 for (const [name, body] of Object.entries(cards)) {
   await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>${body}</body></html>`, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
-  await page.screenshot({ path: join(out, `${name}.png`) });
-  console.log(`og/${name}.png`);
+  const file = `${name}.${PHOTO.has(name) ? 'jpg' : 'png'}`;
+  await page.screenshot({ path: join(out, file), ...(PHOTO.has(name) ? { type: 'jpeg', quality: 88 } : {}) });
+  console.log(`og/${file}`);
 }
 await browser.close();

@@ -24,7 +24,7 @@ Each push to `main` builds and deploys the site; pull requests get preview deplo
    | Build command | `npm run build` |
    | Build output directory | `dist` |
    | Root directory (advanced) → Path | `website` |
-   | Environment variables | none needed: the production URL is committed as `site.url` in `website/src/lib/site-meta.json` (canonical links, absolute Open Graph URLs and `sitemap.xml` follow it). `ETHOSUTRA_SITE_URL` overrides it for one build |
+   | Environment variables | none needed: the production URL is committed as `site.url` in `website/src/lib/site-meta.json` (canonical links, absolute Open Graph URLs and `sitemap.xml` follow it). `ETHOSUTRA_SITE_URL` overrides it for one build. Optional: `ETHOSUTRA_ANALYTICS_TOKEN` turns on Cloudflare Web Analytics (see below) |
 
    Node.js is pinned by `website/.nvmrc`, which Pages reads from the root directory. `npm ci` runs automatically
    because `website/package-lock.json` is present.
@@ -41,9 +41,18 @@ with `not_found_handling = "404-page"`, but this guide covers Pages.)
   unknown paths receive `404.html` with status 404. A top-level `404.html` disables Pages' single-page fallback,
   which is why the dynamic routes are listed explicitly.
 - `website/public/_headers`: security headers (a Content Security Policy that allows only the site's own scripts,
-  styles, fonts, images, data and WebGL workers; `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`,
+  styles, fonts, images, data and WebGL workers, plus the Cloudflare Web Analytics beacon and its endpoint; `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`,
   framing protection) and caching (the content-hashed files directly under `/assets/` are immutable for a year;
   `/data/*` and the credits register revalidate after an hour).
+
+### Web analytics (optional)
+
+The published site counts page views with Cloudflare Web Analytics, which uses no cookies or local storage. Add the
+site under Web Analytics in the Cloudflare dashboard, copy the token from its JavaScript snippet, and give it to the
+build as `ETHOSUTRA_ANALYTICS_TOKEN` (a Pages environment variable, or in the shell for Direct Upload). The app adds
+the beacon itself (`website/src/lib/analytics.ts`) and only when the page is served from `site.url`, so local
+servers, preview deployments and copies hosted elsewhere never load it. The token is not committed. Without it the
+site makes no outside request.
 
 ### Free-plan limits and this site
 
@@ -74,7 +83,8 @@ Build from a clean checkout of the commit being released, then upload with Wrang
 
 ```bash
 cd website
-npm ci && npm run build          # the site URL comes from src/lib/site-meta.json
+npm ci
+ETHOSUTRA_ANALYTICS_TOKEN=<token> npm run build    # optional token; the site URL comes from src/lib/site-meta.json
 npx wrangler pages project create ethosutra --production-branch main    # once
 npx wrangler pages deploy dist --project-name ethosutra --branch main \
   --commit-hash "$(git rev-parse HEAD)" --commit-dirty=false

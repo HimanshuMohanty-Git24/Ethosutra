@@ -13,6 +13,8 @@ const base = process.env.ETHOSUTRA_BASE ?? '/';
 const meta = JSON.parse(readFileSync(new URL('./src/lib/site-meta.json', import.meta.url), 'utf8')) as { site: { url?: string; repository?: string } };
 process.env.VITE_ETHOSUTRA_SITE_URL ||= process.env.ETHOSUTRA_SITE_URL || meta.site.url || '';
 process.env.VITE_ETHOSUTRA_REPO_URL ||= process.env.ETHOSUTRA_REPO_URL || meta.site.repository || '';
+// Cloudflare Web Analytics token for the published site (src/lib/analytics.ts); given at build time, never committed.
+process.env.VITE_ETHOSUTRA_ANALYTICS_TOKEN ||= process.env.ETHOSUTRA_ANALYTICS_TOKEN || '';
 
 export default defineConfig({
   base,

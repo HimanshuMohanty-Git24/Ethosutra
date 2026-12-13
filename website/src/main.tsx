@@ -14,6 +14,7 @@ import './styles/components.css';
 import './styles/pages.css';
 
 import Layout from './components/Layout';
+import { startAnalytics } from './lib/analytics';
 import NotFound from './pages/NotFound';
 import RoomError from './pages/RoomError';
 
@@ -23,6 +24,8 @@ try {
 } catch {
   /* storage may be unavailable */
 }
+
+startAnalytics();
 
 const Home = lazy(() => import('./pages/Home'));
 const Story = lazy(() => import('./pages/Story'));

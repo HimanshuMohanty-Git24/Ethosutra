@@ -4,6 +4,22 @@ All notable changes to Ethosutra. The format follows [Keep a Changelog](https://
 versions follow [Semantic Versioning](https://semver.org/) from 1.0.0 on. Research runs are records, not releases:
 they are listed where they happened and are never changed afterwards.
 
+## [Unreleased]
+
+### Website
+
+- Cloudflare Web Analytics (cookieless page-view counts) on the published site. The beacon loads only on `site.url`
+  and only when `ETHOSUTRA_ANALYTICS_TOKEN` is given at build time; the Content Security Policy allows exactly its
+  script and endpoint. The About page and the security notes say so.
+- A new share card for the home page and the rooms that use it: the rendered world behind the title, served as JPEG;
+  every page now names its card in `og:image:alt` and `twitter:image:alt`.
+- The Medium article's images are served from `/media/article/`, so they can be pasted into Medium.
+
+### Documentation
+
+- The Medium article was rewritten for a general reader (same facts, numbers and limits), and
+  `docs/article/build_html.py` now writes a Medium-style draft page with a one-click copy for pasting into Medium.
+
 ## [1.0.0] — 2026-12-13 — Season One: Genesis
 
 The first public release: the engine, the recorded results of Season One, and the public website, The Living

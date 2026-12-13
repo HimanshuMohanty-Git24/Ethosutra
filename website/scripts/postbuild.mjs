@@ -65,9 +65,23 @@ function jsonLd(p, url) {
 // reach from <room> by a redirect; canonical and sitemap URLs therefore name the trailing-slash form.
 const pageUrl = (path) => `${site}${base}${path.replace(/^\//, '')}${path === '/' ? '' : '/'}`;
 
+// The social cards: a JPEG where one was rendered from a photograph (scripts/social-cards.mjs), else PNG.
+const cardFile = (og) => (existsSync(join(dist, 'og', `${og}.jpg`)) ? `${og}.jpg` : `${og}.png`);
+const CARD_ALT = {
+  ethosutra: 'Ethosutra, Season One: Genesis. “Different beliefs. Different worlds?” over a rendered ring of six lands around a sea, under a night sky.',
+  timeline: 'The population of six simulated regions over one hundred years, each starting from twenty founders.',
+  populations: 'The end population of each of the six peoples in the experiment, with the same region in the neutral world.',
+  'hybrid-local': 'The end populations of four worlds with the same founders: two decided with a language model, two with local rules only.',
+  bovi: 'Bovi of region r3: twelve children in one world and none in the other, with the same founders and education.',
+  findings: 'Season One findings: how many measures were compatible with chance, the r3 pair, and model-driven against rule-driven worlds.',
+  conclusion: 'We created the world, not its destiny.',
+};
+
 function render(p) {
   const url = site ? pageUrl(p.path) : null;
-  const img = `${site ? site : ''}${base}og/${p.og}.png`;
+  const card = cardFile(p.og);
+  const img = `${site ? site : ''}${base}og/${card}`;
+  const alt = CARD_ALT[p.og] ?? p.title;
   let html = template
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(p.title)}</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(p.description)}$2`)
@@ -78,8 +92,11 @@ function render(p) {
     `<meta name="twitter:title" content="${esc(p.title)}" />`,
     `<meta name="twitter:description" content="${esc(p.description)}" />`,
     `<meta name="twitter:image" content="${esc(img)}" />`,
+    `<meta name="twitter:image:alt" content="${esc(alt)}" />`,
+    `<meta property="og:image:type" content="image/${card.endsWith('.jpg') ? 'jpeg' : 'png'}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:alt" content="${esc(alt)}" />`,
   ];
   if (url) head.push(`<link rel="canonical" href="${esc(url)}" />`, `<meta property="og:url" content="${esc(url)}" />`);
   head.push(...jsonLd(p, url));
@@ -111,6 +128,6 @@ if (site) {
 }
 writeFileSync(join(dist, 'robots.txt'), robots.join('\n') + '\n');
 
-const missing = [...new Set(pages.map((p) => p.og))].filter((c) => !existsSync(join(dist, 'og', `${c}.png`)));
+const missing = [...new Set(pages.map((p) => p.og))].filter((c) => !existsSync(join(dist, 'og', cardFile(c))));
 console.log(`postbuild: ${n} route entries, 404.html, robots.txt${site ? ', sitemap.xml and canonical URLs' : ' (no ETHOSUTRA_SITE_URL: no canonical URLs or sitemap)'}`);
 if (missing.length) console.warn(`postbuild: social cards missing in dist/og: ${missing.join(', ')} — run \`npm run cards\``);

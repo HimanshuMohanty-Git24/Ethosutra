@@ -4,8 +4,9 @@ The public website of Ethosutra Season One: a static museum of the completed exp
 recorded worlds, the century told as a story, the six peoples, the parallel universes, Bovi's two lives, the
 findings with their evidence, the method, the architecture and a Reproduction Laboratory.
 
-It is a static site. There is no backend, no account, no analytics and no request to any outside service. Every
-number on it comes from files under `public/data/`, which a read-only pipeline exports from the Season One
+It is a static site. There is no backend and no account. The only outside request is Cloudflare Web Analytics'
+cookieless page-view beacon, which loads only on the published address and only when a token is given at build time
+(see Configuration). Every number on it comes from files under `public/data/`, which a read-only pipeline exports from the Season One
 archives. Nothing here runs a simulation, contacts a model provider or changes the archives.
 
 ## Run it locally
@@ -60,6 +61,7 @@ The site's public address and repository URL are set in one place, `site.url` an
 | `ETHOSUTRA_BASE` | Public base path, for hosting under a sub-path, e.g. `ETHOSUTRA_BASE=/ethosutra/ npm run build`. Default `/`. |
 | `ETHOSUTRA_SITE_URL` | Absolute site URL, e.g. `https://example.org`. When set, the build emits canonical links, absolute Open Graph URLs and `sitemap.xml`. When unset, none of them are written. |
 | `ETHOSUTRA_CHROMIUM` | Path to a Chromium executable for the screenshot, social-card and end-to-end scripts. When unset they use a Chromium from the Playwright cache, then Microsoft Edge. Nothing is downloaded. |
+| `ETHOSUTRA_ANALYTICS_TOKEN` | Cloudflare Web Analytics token (from the site's JavaScript snippet in the Cloudflare dashboard). When set, pages served from `site.url` load the cookieless beacon; local servers, previews and copies hosted at another address never do. Not committed: a fork should use its own token or none. |
 | `ETHOSUTRA_REPO_URL` | Public repository URL, once one exists. When set, source paths on the Architecture, Reproduce, Archive and About pages become links and commands use it for `git clone`. When unset, paths are shown as plain text. |
 | `E2E_BASE_URL` | Run the end-to-end tests against a server you started (e.g. `http://localhost:5173`) instead of `npm run preview`. |
 
@@ -86,7 +88,7 @@ npm run typecheck    # TypeScript, strict
 npm run lint         # ESLint
 npm test             # unit tests (geometry, data invariants) with Vitest
 npm run build && npm run test:e2e   # Playwright, desktop 1440×900 and mobile 390×844
-npm run cards        # re-render the six Open Graph cards into public/og/
+npm run cards        # re-render the seven Open Graph cards into public/og/
 ```
 
 `npm test` goes through `scripts/test.mjs`, which normalises a lower-case Windows drive letter in the working
@@ -110,7 +112,9 @@ with `MSYS_NO_PATHCONV=1` so the route is not rewritten as a file path.
 website/
   pipeline/            read-only exporter and consistency checks (Python, run from the repository root)
   public/data/         the exported datasets the site reads
-  public/og/           Open Graph cards (rendered by scripts/social-cards.mjs)
+  public/og/           Open Graph cards (rendered by scripts/social-cards.mjs; the main card's backdrop is
+                       scripts/og-world.jpg, a render of the home page's world)
+  public/media/article/  the Medium article's images, served so they can be pasted into Medium
   scripts/             postbuild (per-route HTML), social cards, screenshots, browser discovery, test runner
   src/
     components/        layout, evidence drawer, claim marks, shared bits

@@ -156,3 +156,17 @@ CI never runs a simulation or calls a model.
 3. **Review Dependabot's pull requests** (one was open at release).
 4. Confirm the creator's public profiles beyond GitHub. None other were confirmed, so the site and README name only
    the GitHub profile.
+
+## 10. After the release
+
+Changes to the website and documentation after v1.0.0, on `main`; the v1.0.0 tag and its release assets are
+unchanged, and the research archives are untouched.
+
+- **2026-12-13: analytics.** The published site now loads Cloudflare Web Analytics (cookieless page-view counts).
+  The beacon loads only on `site.url` and only when `ETHOSUTRA_ANALYTICS_TOKEN` is given at build time; the token is
+  not committed. The Content Security Policy allows its script and endpoint and nothing else from outside. Section
+  3's "no analytics or tracking" describes v1.0.0.
+- **2026-12-13: share card.** A new main social card (the rendered world behind the title), served as JPEG, and
+  `og:image:alt` / `twitter:image:alt` on every page.
+- **2026-12-13: article.** The Medium article was rewritten for a general reader from the same evidence (no number,
+  quotation or limit changed), and its images are served from `/media/article/` so they can be pasted into Medium.
