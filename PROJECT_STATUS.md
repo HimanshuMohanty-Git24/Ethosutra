@@ -16,6 +16,10 @@ _Last updated: 2026-12-13 (v1.0.0 — Season One: Genesis released; repository p
 - **Article:** [docs/article/](docs/article/medium-article.md), ready for Medium; not yet published.
 - **Research is unchanged.** No archive, protocol, decision, finding or event was altered, and no simulation or model
   request was run during the release. The research tag `season-one` is untouched.
+- **Website change after the release (2026-12-13; not yet deployed).** The Butterfly Effect room, which followed one
+  founder's life, was retired: `/bovi` redirects permanently to `/universes/`, the rooms after it were renumbered
+  (14 destinations, 0 and I–XIII), and the century story's chapter IX now compares region r3 in the two worlds
+  (136 people or 40) without any individual's personal details.
 
 ### Still to do (owner)
 
@@ -44,7 +48,8 @@ _Last updated: 2026-12-13 (v1.0.0 — Season One: Genesis released; repository p
   - The Atlas: fullscreen mode, collapsible panels and time controls.
   - The six peoples: drawn from their data.
   - The universes: shown side by side on one clock.
-  - Bovi's two lives: animated, with no invented relationships.
+  - The butterfly effect (one founder's two lives; the room was retired after v1.0.0): animated, with no invented
+    relationships.
   - The individuals: a constellation and lifespans.
   - Findings: openings drawn from the measures.
   - Method: a design matrix.
@@ -80,7 +85,7 @@ _Last updated: 2026-12-13 (v1.0.0 — Season One: Genesis released; repository p
 **The public website of Season One, first edition (2026-12-12).**
 - **What.** [website/](website/README.md), from [MasterPromptWebsite.md](MasterPromptWebsite.md): a static
   React/Three.js site with 13 rooms (the home film, the century story, a 3D atlas of the five recorded worlds, the
-  six peoples, parallel universes, Bovi's two lives, the hall of individuals, findings with evidence drawers,
+  six peoples, parallel universes, the butterfly-effect room (retired after v1.0.0), the hall of individuals, findings with evidence drawers,
   method, architecture, the Reproduction Laboratory, the research archive, about).
 - **Data.** `website/public/data/` (about 42 MB), exported read-only from the five archives by
   `website/pipeline/export_site_data.py` and checked by `check_site_data.py` (1,132 checks pass). No archive,

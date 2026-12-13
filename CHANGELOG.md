@@ -14,11 +14,19 @@ they are listed where they happened and are never changed afterwards.
 - A new share card for the home page and the rooms that use it: the rendered world behind the title, served as JPEG;
   every page now names its card in `og:image:alt` and `twitter:image:alt`.
 - The Medium article's images are served from `/media/article/`, so they can be pasted into Medium.
+- The Butterfly Effect room, which followed one founder's life, was retired: `/bovi` redirects permanently (301) to
+  `/universes/`, and its social card is gone. The butterfly effect is now shown at region level (r3 ended with 136
+  people in one world and 40 in the other) on Home, in the century story's chapter IX, in Finding D and in Beyond.
 
 ### Documentation
 
 - The Medium article was rewritten for a general reader (same facts, numbers and limits), and
   `docs/article/build_html.py` now writes a Medium-style draft page with a one-click copy for pasting into Medium.
+- The Medium article was rewritten again as a broad essay on the experiment (time, culture, chance, the observer's
+  seat and the simulation question), with no individual's personal life at its centre; its figures and limits are
+  unchanged, and `publication-notes.md` and `references.md` record the sources of every new line.
+- The README banner and screenshots, and the article's three site screenshots, were recaptured from the current
+  site; the two screenshots of the retired room were removed.
 
 ## [1.0.0] — 2026-12-13 — Season One: Genesis
 

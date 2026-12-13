@@ -69,7 +69,7 @@ function Reading({ c, r, cur }: { c: Curriculum; r: Region; cur: CurriculaFile }
   const sources = cur.sources.filter((s) => s.treatment === c);
   const srcById = Object.fromEntries(cur.sources.map((s) => [s.id, s]));
   const t = cur.treatments[c];
-  const bovi = cur.assignments[EXP]?.[r]?.[`${r}-p0011`] ?? [];
+  const sample = cur.assignments[EXP]?.[r]?.[`${r}-p0011`] ?? [];
   return (
     <section className="parchment section reading" aria-labelledby="reading-title">
       <div className="wrap">
@@ -108,8 +108,8 @@ function Reading({ c, r, cur }: { c: Curriculum; r: Region; cur: CurriculaFile }
             )}
           </div>
           <div>
-            <p className="eyebrow plain">The four passages Bovi, founder 11, read in region {r}</p>
-            {bovi.map((pid) => {
+            <p className="eyebrow plain">The four passages founder 11 read in region {r}</p>
+            {sample.map((pid) => {
               const p = cur.passages[pid];
               if (!p) return null;
               const s = srcById[p.source];
@@ -483,11 +483,6 @@ function Families({ r, runs, years }: { r: Region; runs: Partial<Record<RunId, R
               note: `${l.children} children · ${l.descendants_born} born`,
             }))}
           />
-          {r === 'r3' && (
-            <p className="small muted bovi-link">
-              Bovi’s twelve children in this world, and none in the other: <Link to="/bovi">follow the butterfly effect →</Link>
-            </p>
-          )}
         </ChartFrame>
       </div>
     </section>

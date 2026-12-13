@@ -6,12 +6,12 @@ import { fmt } from '../../lib/format';
 import { RUN_BY_ID } from '../../lib/runs';
 import { decisionTotals, VOICE_RUNS } from '../voices/data';
 import { ArtFigure, ART } from './Art';
-import { BOVI, type BeyondBundle, useStudied, WORLD_RUNS, useSeen } from './data';
+import { READER, type BeyondBundle, useStudied, WORLD_RUNS, useSeen } from './data';
 
 export function Seat({ b }: { b: BeyondBundle }) {
   const [ref, near] = useSeen<HTMLDivElement>('600px');
   const atlas = useData<AtlasData>(near ? 'world/atlas.json' : null).data;
-  const { corpus } = useStudied('v3-chronicles-002', 'r3', BOVI, near);
+  const { corpus } = useStudied('v3-chronicles-002', 'r3', READER, near);
   const exp = b.run['v3-chronicles-002'];
   const br = b.run['v3-chronicles-002-contact'];
   const founders = b.people.exp.rows.filter((r) => r[3] === 0).length;

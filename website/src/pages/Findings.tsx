@@ -9,7 +9,7 @@ import { useData } from '../lib/data';
 import { REGION_COLOR, REGIONS, RUN_BY_ID, type Region, type RunId } from '../lib/runs';
 import { fmt } from '../lib/format';
 import { MEASURES, MEASURE_SHORT, fmtVal, regionValues, situationsShare, useComparison, useContrasts, useRunsData, type MeasureKey, type V2File } from './compare/data';
-import { BoviCard, DecidingCard, MeasureGrid, PopulationFields, SaidDidCard } from './findings/Opening';
+import { DecidingCard, MeasureGrid, PopulationFields, R3PairCard, SaidDidCard } from './findings/Opening';
 import { ChanceRule, OutsideTally, PairBars, RangeStrip, RangeStripKey, TallyDots, WorldDots } from './compare/charts';
 import '../styles/pages/findings.css';
 
@@ -439,8 +439,8 @@ function FindingD() {
               A difference between two of the experiment’s regions that is no larger than the r3 pair says nothing about the curricula.
             </p>
             <p>
-              <Link to="/bovi" className="btn small">
-                Follow one founder, Bovi <span className="arrow">→</span>
+              <Link to="/universes" className="btn small">
+                Compare the two worlds side by side <span className="arrow">→</span>
               </Link>
             </p>
           </div>
@@ -745,7 +745,7 @@ const UNSUPPORTED: { claim: string; why: ReactNode }[] = [
   { claim: 'One philosophy is superior to another.', why: 'No measure ranks curricula, and policy scores are parameters, not virtues.' },
   { claim: 'Buddhism caused the population collapse in r2.', why: 'r2 ended with 4 people, outside the neutral range; but six control societies ranged from 15 to 93, and identical inputs gave r3 136 and 40.' },
   { claim: 'The control curriculum caused growth.', why: 'With the same control texts and the same prompts, r3 ended with 136 people in one world and 40 in the other.' },
-  { claim: 'Bovi’s decision alone caused the divergence.', why: 'Her story follows one thread of many; the two r3 histories differed in many replies from the first day.' },
+  { claim: 'One founder’s reply alone caused r3’s divergence.', why: 'The two r3 histories differed in many replies from the first day.' },
   { claim: 'More advanced intelligence is universally worse.', why: 'The model-driven worlds stayed smaller under one architecture, in one world, with one model family.' },
   { claim: 'The agents are conscious.', why: 'Every person is a record in a simulation; the model writes decisions when asked.' },
   { claim: 'The world faithfully reproduces civilization.', why: 'Deterministic rules decide most of life, option sets are fixed, and the world is a simplified model.' },
@@ -784,7 +784,7 @@ export default function Findings() {
             </div>
           )}
           {con && <DecidingCard con={con} />}
-          {runs.byId?.[EXP] && runs.byId[HYB] && <BoviCard exp={runs.byId[EXP]!} hyb={runs.byId[HYB]!} />}
+          {runs.byId?.[EXP] && runs.byId[HYB] && <R3PairCard exp={runs.byId[EXP]!} hyb={runs.byId[HYB]!} />}
           {v2 && <SaidDidCard v2={v2} />}
         </div>
         <nav className="wrap full finding-index" aria-label="Findings">

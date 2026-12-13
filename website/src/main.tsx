@@ -33,7 +33,6 @@ const Atlas = lazy(() => import('./pages/Atlas'));
 const Civilizations = lazy(() => import('./pages/Civilizations'));
 const Civilization = lazy(() => import('./pages/Civilization'));
 const Universes = lazy(() => import('./pages/Universes'));
-const Bovi = lazy(() => import('./pages/Bovi'));
 const People = lazy(() => import('./pages/People'));
 const Person = lazy(() => import('./pages/Person'));
 const Findings = lazy(() => import('./pages/Findings'));
@@ -61,7 +60,6 @@ const router = createBrowserRouter(
             { path: 'civilizations', element: <Civilizations /> },
             { path: 'civilizations/:id', element: <Civilization /> },
             { path: 'universes', element: <Universes /> },
-            { path: 'bovi', element: <Bovi /> },
             { path: 'people', element: <People /> },
             { path: 'people/:run/:id', element: <Person /> },
             { path: 'people/:id', element: <Person /> },

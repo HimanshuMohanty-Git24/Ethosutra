@@ -186,9 +186,6 @@ function Coda() {
           <Link className="btn" to="/architecture">
             How the minds were built
           </Link>
-          <Link className="btn ghost" to="/bovi">
-            Bovi →
-          </Link>
         </nav>
       </div>
     </section>
@@ -260,7 +257,7 @@ export default function Beyond() {
               <SectionTitle num="04" kicker="Other minds" id="other-minds">
                 <span id="minds-title">A row of numbers, and a voice.</span>
               </SectionTitle>
-              <p className="lead b-intro">Here is one founder, Bovi, as the world computed her, and as a language model wrote her.</p>
+              <p className="lead b-intro">Here is one founder, as the world computed her, and as a language model wrote her.</p>
             </div>
             <OtherMinds b={bundle} />
           </section>

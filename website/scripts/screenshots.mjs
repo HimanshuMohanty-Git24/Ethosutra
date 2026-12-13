@@ -24,9 +24,8 @@ const DESKTOP = [
   ['civilizations', 'Six Peoples', '/civilizations', 0, 1300],
   ['civilization-control', 'A people — r3, the control curriculum', '/civilizations/control', 0, '#reading-title', '#pop-title', '#life-title', '#stories-title'],
   ['universes', 'Parallel Universes', '/universes', 0, '#w-title', '#tl-title', '#end-title', '#cog-title'],
-  ['bovi', 'The Butterfly Effect — Bovi', '/bovi', 0, '#lives-title', '#reading-title', '#d120-title', '#gen-title'],
   ['people', 'Hall of Individuals', '/people', 0, 1000],
-  ['person-bovi', 'A life — Bovi (r3-p0011)', '/people/experiment/r3-p0011', 0, 1400],
+  ['person', 'A life (r1-p0007)', '/people/experiment/r1-p0007', 0, 1400],
   ['findings', 'Findings', '/findings', 0, '#a', '#b', '#c', '#d', '#e', '#f', '#unsupported'],
   ['methodology', 'Method & Integrity', '/methodology', 0, '#worlds', '#gates', '#contrasts', '#limitations'],
   ['architecture', 'Architecture', '/architecture', 0, '#map', '#situation', '#levels', '#record'],
@@ -41,7 +40,6 @@ const MOBILE = [
   ['m-home', 'Home (mobile)', '/', 0, 3600],
   ['m-story', 'The Century (mobile)', '/story', '#hardship'],
   ['m-atlas', 'World Atlas (mobile)', '/atlas?run=contact&m=1000'],
-  ['m-bovi', 'Bovi (mobile)', '/bovi', 0],
   ['m-people', 'Hall of Individuals (mobile)', '/people', 0],
   ['m-findings', 'Findings (mobile)', '/findings', '#d'],
   ['m-reproduce', 'Reproduction Laboratory (mobile)', '/reproduce', '#config'],
@@ -53,7 +51,6 @@ const MOBILE = [
 const WIDE = [
   ['w-home', 'Home (2560 × 1440)', '/'],
   ['w-universes', 'Parallel Universes (2560 × 1440)', '/universes'],
-  ['w-bovi', 'Bovi (2560 × 1440)', '/bovi'],
   ['w-architecture', 'Architecture (2560 × 1440)', '/architecture'],
 ];
 const TV = [

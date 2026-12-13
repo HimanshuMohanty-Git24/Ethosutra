@@ -287,7 +287,7 @@ export default function People() {
         <div className="pf-row">
           <label className="field pf-search">
             <span>Search by name or id</span>
-            <input className="input" type="search" placeholder="e.g. Bovi, r3-p0011" value={query} onChange={(e) => setQuery(e.target.value)} />
+            <input className="input" type="search" placeholder="e.g. Fadatun, r1-p0007" value={query} onChange={(e) => setQuery(e.target.value)} />
           </label>
           <label className="field">
             <span>Sex</span>

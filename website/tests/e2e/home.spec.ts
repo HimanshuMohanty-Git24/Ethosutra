@@ -22,7 +22,7 @@ test('the opening plays once, can be skipped, and leaves the ways in', async ({ 
   await expect(page.getByRole('link', { name: 'Explore the world' })).toHaveAttribute('href', '/atlas');
   const paths = page.getByRole('navigation', { name: 'Or begin with' });
   await expect(paths.getByRole('link')).toHaveCount(4);
-  await expect(paths.getByRole('link', { name: /Bovi/ })).toHaveAttribute('href', '/bovi');
+  await expect(paths.getByRole('link', { name: /parallel universes/ })).toHaveAttribute('href', '/universes');
   // once per visit: a reload goes straight to the page
   await page.reload();
   await expect(page.getByRole('button', { name: /Skip the opening/ })).toHaveCount(0);

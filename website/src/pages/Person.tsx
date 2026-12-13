@@ -276,11 +276,6 @@ export default function Person() {
                 ],
               }}
             />
-            {p.id === 'r3-p0011' && (run.slug === 'experiment' || run.slug === 'neutral') && (
-              <Link className="btn small" to="/bovi">
-                Bovi’s two lives →
-              </Link>
-            )}
           </div>
         </div>
         <div className="wrap full bio-chart">
@@ -683,9 +678,6 @@ function NotFoundPerson({ text, runSlug = 'experiment' }: { text: string; runSlu
         <div className="row" style={{ marginTop: '1.5rem' }}>
           <Link className="btn primary" to={`/people?run=${runSlug}`}>
             Search the hall →
-          </Link>
-          <Link className="btn" to="/people/experiment/r3-p0011">
-            Meet Bovi
           </Link>
         </div>
       </PageHero>

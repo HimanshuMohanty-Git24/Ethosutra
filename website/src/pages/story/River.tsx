@@ -85,7 +85,7 @@ export function RiverOfTime({
   const regionLabels = world === 'neutral' ? hybLabels : labels;
   const marks = useMemo(
     // 21240 is the contact branch's recorded branch_from_t (runs/v3-chronicles-002-contact/run.json): the start of year 60
-    () => (world === 'neutral' && hyb ? milestones(hyb, undefined) : milestones(exp, people, { bovi: true, branchAt: 21240 })),
+    () => (world === 'neutral' && hyb ? milestones(hyb, undefined) : milestones(exp, people, { branchAt: 21240 })),
     [world, exp, hyb, people],
   );
   const hard = useMemo(() => hardship(run), [run]);

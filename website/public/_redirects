@@ -2,6 +2,9 @@
 # Every room has its own pre-rendered HTML entry (scripts/postbuild.mjs). A life page (/people/<world>/<person>) is
 # drawn by the app from the recorded data, so its address is answered with the Hall of Individuals' entry and status
 # 200; the app then renders the life. Any other unknown address falls through to 404.html with status 404.
+# The Butterfly Effect room (/bovi) was retired after v1.0.0; its address leads to the parallel universes.
+/bovi               /universes/ 301
+/bovi/              /universes/ 301
 /people/:run/:id/   /people/    200
 /people/:run/:id    /people/    200
 /people/:id/        /people/    200

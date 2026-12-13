@@ -20,7 +20,7 @@ test.describe('on a phone', () => {
   test.skip(({ isMobile }) => !isMobile, 'phone layouts');
   // a wide table pushed the page sideways (Findings, a life, Voices), a claim badge would not wrap (Beyond),
   // and the century clock and chart labels ran off the edge
-  for (const path of ['/people/experiment/r3-p0011', '/findings', '/voices', '/beyond', '/bovi', '/story', '/civilizations/buddhist']) {
+  for (const path of ['/people/experiment/r3-p0011', '/findings', '/voices', '/beyond', '/story', '/civilizations/buddhist']) {
     test(`${path} fits the screen`, async ({ page }) => {
       await page.goto(path);
       expect(await overflow(page)).toBeLessThanOrEqual(0);

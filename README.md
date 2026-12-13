@@ -72,13 +72,13 @@ asking the model again.
   </tr>
   <tr>
     <td><img src="docs/media/screenshots/universes.webp" alt="Parallel Universes: the experiment and the neutral world side by side on one clock."><br><sub><b>Parallel Universes.</b> Two worlds from identical inputs.</sub></td>
-    <td><img src="docs/media/screenshots/bovi.webp" alt="The Butterfly Effect: Bovi's family tree in one history beside her childless life in the other."><br><sub><b>Bovi's two lives.</b> Twelve children in one history, none in the other.</sub></td>
     <td><img src="docs/media/screenshots/people.webp" alt="Hall of Individuals: a constellation of every person who lived, filterable by people and generation."><br><sub><b>Hall of Individuals.</b> Every person, searchable.</sub></td>
+    <td><img src="docs/media/screenshots/findings.webp" alt="Findings: the pre-registered comparisons with evidence drawers."><br><sub><b>Findings.</b> Each claim opens onto its evidence.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/media/screenshots/findings.webp" alt="Findings: the pre-registered comparisons with evidence drawers."><br><sub><b>Findings.</b> Each claim opens onto its evidence.</sub></td>
     <td><img src="docs/media/screenshots/voices.webp" alt="The Voices: what the language model wrote for the simulated people."><br><sub><b>The Voices.</b> 1,260 replies, when and in which words.</sub></td>
     <td><img src="docs/media/screenshots/reproduce.webp" alt="Reproduction Laboratory: a configuration workbench that generates YAML and coding-harness prompts."><br><sub><b>Reproduction Laboratory.</b> Configure, validate, run your own world.</sub></td>
+    <td></td>
   </tr>
 </table>
 
@@ -120,10 +120,10 @@ and routing), not to any one component.
 with 15 to 93 people. One region (r3) received word-for-word identical inputs in two worlds and ended with **136
 people in one and 40 in the other**: the model's own sampling, and nothing else, made that difference.
 
-**4. The butterfly effect has a name: Bovi.** On day 120, one founder's reply set her policy to stop seeking a partner
-in one world and not in the other. In one history she had **twelve children, and 123 of the 136 people alive at the
-end descend from her**. In the other she never married and had no children. Many other replies also differed
-afterwards; this is a recorded case of contingency, not a controlled experiment on one decision.
+**4. Small differences compound.** In the two r3 histories the model's replies differed from the first day, as a
+sampled model's do. Each reply set a policy that the rules then carried out for years and that children copied, so
+small differences grew, over a century, into a gap of **96 people**. Many replies differed; this is a
+recorded case of path dependence, not a controlled experiment on any one decision.
 
 <p align="center">
   <img src="docs/article/figures/07-philosophy-or-chance.png" alt="For each measure, the experiment's six regions plotted against the range spanned by the six neutral regions; most fall inside it." width="92%">

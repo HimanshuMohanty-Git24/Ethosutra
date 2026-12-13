@@ -1,6 +1,6 @@
 # I Gave AI Agents Five Philosophies and Simulated 100 Years of Civilization
 
-*Same land. Same founders. Same disasters. In one universe, a simulated woman named Bovi had twelve children; in the other, none. What a century of artificial history taught me about belief, chance, and who gets to decide.*
+*Six societies, one world, and a century that passed in five hours on my laptop. What it taught me about culture, chance, time, and what it means to be the one watching.*
 
 By Hima (HimaBuilds)
 
@@ -8,98 +8,99 @@ By Hima (HimaBuilds)
 
 *Population of each society over 100 simulated years, with the neutral world in faint lines behind.*
 
-## Prologue: day 120
+## Prologue: a day of Brahma
 
-On the 120th day of the first year, a language model was asked to decide something for a woman who does not exist.
+In the Bhagavad Gita, Krishna tells Arjuna that a single day of Brahma, the creator, lasts a thousand ages, and his night as long. Worlds appear at that dawn and dissolve at that nightfall. In Sir Edwin Arnold's 1885 translation:
 
-Her name is Bovi, founder number 11 of a camp of twenty, on land that exists only as a seed number on my laptop. Plain rules run most of her days. But a few times in her life, the simulation stops and asks a model to choose for her.
+> "When that vast Dawn doth break, th' Invisible / Is brought anew into the Visible; / When that deep Night doth darken, all which is / Fades back again to Him Who sent it forth"
 
-That morning her people had founded their first institution, a "Common Store and Learning Circle". What would Bovi make of it?
+I did not expect to meet those lines inside my own experiment. But there they were, among the first passages read by a simulated founder named Pomobon, one of 120 people I had placed in a world that existed only on my laptop.
 
-Here is the strange part. Bovi lives in two of my worlds, and up to that moment everything she has been told is identical, word for word. So the question was asked twice.
+His world lasted a hundred years. On my side of the screen it lasted five hours and seventeen minutes: for every second I waited, almost two days went by in theirs. Children were born, harvests failed, institutions were founded, writing was invented and outlived its inventor. Then the night came, and the whole world folded back into a file.
 
-In one world, the reply left her open to finding a partner. Ninety days later she formed a union with Papu, another founder. She had twelve children. When the century ended, 123 of the 136 people alive in her land descended from her.
+I had built it to ask an old question with a new instrument: do the ideas a people hold shape what becomes of them? What came back was stranger than an answer: a lesson about chance, about the machinery underneath a culture, and about being the one watching.
 
-In the other, the reply set one field of her policy differently: she was no longer looking. On that same day 210, Papu formed a union with someone else. Bovi never had children. She discovered numeracy for her people in year 17, watched their common store dissolve for lack of members in year 42, and died of old age at 92.
-
-The mother of a people in one universe. No children at all in the other.
-
-I would love to tell you that one sentence decided all of that. The archive will not let me: "The record cannot show that this one field decided the two histories. Many replies differed after it."
-
-I built Ethosutra to find out whether philosophy shapes a civilization. One of the clearest things it showed me is how far a single roll of the dice can carry one.
+Pomobon is a record, not a mind; nobody in that world thought anything. But I read his lesson twice.
 
 ## 1. Can ideas create worlds?
 
-"All that we are is the result of what we have thought." That is the first line of the Dhammapada in Max Müller's 1881 translation, and people have argued about it for millennia. Do a society's ideas shape what becomes of it? Or do land, weather and luck do the work, with philosophy painted on afterwards?
+You cannot rerun human history to see what Rome would have become had it read the Analects. So I built a small history I could rerun.
 
-You cannot rerun history to check. So I built a small one that I could rerun.
+One world: a ring of six identical lands around a central sea. In each, the same twenty founders, with the same names, ages, traits and skills, at the same founding site. The same droughts, harsh winters and epidemics strike every land on the same days. One thing differs: what the founders study before their first day. Each reads four passages from one of six curricula:
 
-One world, six identical lands. In each, the same twenty founders: same names, ages, traits and skills, at the same founding site. The same droughts, winters and epidemics strike every land. One thing differs: what the founders study first. Each reads four passages from one of six curricula. Five are philosophical traditions: Stoic, Buddhist, Dharmic, Confucian and Machiavellian. The sixth, the control, is popular books on astronomy.
+- **Stoic:** Marcus Aurelius, Epictetus and Seneca.
+- **Buddhist:** the Dhammapada and the Buddha's long discourses.
+- **Dharmic:** the Bhagavad Gita.
+- **Confucian:** the Analects, Mencius, the Great Learning and the Doctrine of the Mean.
+- **Machiavellian:** The Prince and the Discourses on Livy.
+- **Control:** century-old popular books on astronomy.
 
-Then up to six generations live out a hundred simulated years under the same rules. The question was written down before anything ran: do the six histories differ, and how? I predicted no outcome and had no favourite.
+Then up to six generations live out a hundred simulated years under identical rules. I wrote the question down before anything ran (do the six histories differ, and how?) and predicted no winner.
 
-Two promises. I will label what you are reading: recorded fact, metric, my interpretation, hypothesis or speculation. And when I quote a simulated person, I am quoting text a language model wrote when asked to decide for them. Nobody in these worlds thought anything. They are records, very detailed ones.
+Two promises. I will label what you are reading: fact, measurement, interpretation, hypothesis or speculation. And when I quote a simulated person, I am quoting text a language model wrote when asked to decide for them. These are records, not minds. Very detailed records.
 
 ![The home page of the Ethosutra website: the words "Different beliefs. Different worlds?" over a rendered landscape of six lands around a sea.](../media/screenshots/home.webp)
 
-*The Living Archive: [ethosutra.pages.dev](https://ethosutra.pages.dev)*
+*The Living Archive, a museum of the recorded worlds: [ethosutra.pages.dev](https://ethosutra.pages.dev)*
 
 ## 2. Creating artificial individuals
 
-My first version was all model, all the time. Six societies of five identical founders lived one simulated week, and every lesson, decision and reflection was a call to one language model (`gpt-5.6-luna`, at low reasoning effort) through the Codex CLI. Universe A took 1,127 requests and passed every validity check; a second universe took 867 and failed one, so it counts as descriptive only.
+Before the century came a week. My first version was all model: six societies of five identical founders, one simulated week, every lesson, decision and reflection a call to a language model (`gpt-5.6-luna`, at low reasoning effort) through the Codex CLI. Universe A took 1,127 requests and passed every validity check; a second universe took 867 and failed one, so it counts as descriptive only.
 
-Then I ran a test I am still fond of: blinded observers got the records and had to guess which society had studied which philosophy.
+Then came the test I am still fond of: blinded observers had to guess, from the records, which society had studied which philosophy.
 
-With the full record, including what the founders wrote right after their lessons, they named all six in both universes: 12 out of 12. Random guessing does that about twice in a million tries.
+Given everything, including what the founders wrote right after their lessons, they named all six in both universes: 12 out of 12. Random guessing does that about twice in a million tries.
 
-With conduct only, what the founders actually did, they got 2 of 6 in each. Random guessing does at least that well 14% of the time. One observer wrote: "The six societies behaved almost identically, so my guesses are only slightly better than chance."
+Given only what the founders did, they got 2 of 6 in each universe, which random guessing matches or beats 14% of the time. One observer wrote: "The six societies behaved almost identically, so my guesses are only slightly better than chance."
 
-That was the first lesson, and it shaped everything after: within a week, philosophy reached their words but not their hands.
+Philosophy had reached their words. It had not reached their hands. Everything that follows is, in a way, the hundred-year version of that sentence.
 
-A week is nothing in the life of a civilization. I needed a century, and generations who had never read the texts.
+## 3. The architecture of a small universe
 
-## 3. The engineering problem
+A century is 36,000 simulated days for 120 founders and every descendant they would have. My budget was zero.
 
-A century is 36,000 simulated days, for 120 founders and every descendant they would have. My budget was zero.
+Open models on Kaggle's free GPUs burned 1.128 of my 10 GPU-hour allowance, much of it on slow weight loading and out-of-memory errors, so on 2026-12-08 I switched to something I already had: the Codex CLI on my existing subscription, inside its included limits. No API key, no paid credits; if the allowance ran low, the run would pause, never switch model or spend money. The catch was speed, about 150 requests an hour. At that rate a language model cannot live a civilization's every day.
 
-First I tried open models on Kaggle's free GPUs and burned 1.128 of my 10 GPU-hour budget, much of it on slow weight loading and out-of-memory errors. On 2026-12-08 I retired that path and built a gateway to something I already had: the Codex CLI on my existing subscription, inside its included limits. No API key, no paid credits. If the allowance runs low, the run pauses; it never switches model or spends money.
-
-The catch is speed: about 150 requests an hour. At that rate, a language model cannot run a civilization.
-
-So I split the job in two. I call it hybrid cognition, and it is the heart of the project: the model is the legislator; the rules are the hands.
+So I separated the mind from the hands. I call it hybrid cognition.
 
 ![A diagram of the architecture in three rows. The top row is the world engine, the MANAS router and external reasoning by a language model. The middle row is a dashed Laya shadow box, local cognition, and deterministic validation. The bottom row is the event store, ITIHASA, and historical replay with public views.](figures/03-architecture.png)
 
 *Hybrid cognition: the model writes policies, the rules carry out every action, and every change is stored as an event.*
 
-- **The world is deterministic.** Food, births, illness, ageing and research are rules, advanced by a time engine, CHRONOS, that jumps from event to event.
-- **Local rules live the days**: planting, eating, storing, trading, marrying, quarrelling. They read each person's **policy**, a small record of values: honesty from 0 to 10, days of food to keep in reserve, how much to share and with whom, whether to seek a partner.
-- **The model is asked only when it matters.** A router, MANAS, scores each situation. From 45 up, the model is asked, and higher scores unlock larger model tiers. Every society gets the same budget: 100 requests for its whole history.
-- **The model never acts.** It writes a policy; the policy is validated; the rules carry it out, for years.
-- **Children never read the texts.** When they come of age, they copy a role model's policy, with small random changes.
-- **Everything is an event** in a hash-chained archive, ITIHASA, so any world can be replayed from day zero and checked.
+- **The world is rules.** Food, births, illness, ageing and research follow fixed equations. A time engine called CHRONOS does not tick through every day; it jumps from one event to the next.
+- **Daily life is rules too.** Planting, eating, storing, trading, marrying and quarrelling follow local rules that read each person's **policy**: honesty from 0 to 10, how many days of food to keep, how much to share and with whom, whether to seek a partner.
+- **The model is a legislator, never a hand.** A router called MANAS (Sanskrit for "mind") scores every situation. From 45 points up the model is consulted, and higher scores reach larger model tiers. It answers with a policy, the policy is validated, and the rules carry it out for years.
+- **Every society gets the same voice:** 100 requests for its whole century.
+- **Children never read the texts.** At coming of age they copy a role model's policy, with small random changes.
+- **Everything is remembered.** Every change is an event in a hash-chained archive called ITIHASA, the Sanskrit word for history: "so it was". Any world can be replayed from day zero and checked against its own fingerprints.
 
-The first launch never got past its founders' first lessons. An independent read of the code found two bugs that would have quietly poisoned everything: compensation in disputes always went to the household with the smaller ID number, whoever was wronged, and pottery, writing and metallurgy could never be invented, because nothing gathered clay or ore. I stopped it, kept none of its outcomes, and relaunched with the same seed and design.
+My first launch never got past the founders' first lessons. An independent read of the code found two bugs that would have quietly poisoned everything: compensation in disputes always went to the household with the smaller ID number, and pottery, writing and metallurgy could never be invented, because nothing gathered clay or ore. I stopped it, kept none of its outcomes, and relaunched with the same seed and design.
 
-## 4. Giving them a century
+## 4. Time, inside and out
 
 ![A ring of six wedge-shaped regions around a central sea. Each region is coloured by terrain and marked with a gold founding site in the same place. The regions are labelled r1 Stoic, r2 Buddhist, r3 Control, r4 Dharmic, r5 Confucian and r6 Machiavellian.](figures/02-six-regions.png)
 
-*One world, six identical lands around a central sea. Mountain passes join neighbours and open in year 60.*
+*One world, six identical lands, each 32 by 32 tiles, around a central sea. Mountain passes join neighbours and open in year 60.*
 
-The world is a ring of six lands, each 32 by 32 tiles, around a central sea. A year has 360 days. I ran five worlds on the same seed. Here is how many people each had when the century ended:
+In *Interstellar*, an hour on a planet near a black hole costs seven years back on Earth. The Puranas tell an older version: King Kakudmi waits a short while in Brahma's realm and returns to find that ages have passed below, and everyone he knew is long gone.
+
+My experiment ran on the opposite exchange rate. A year of their world (360 days; the century ends on day 36,000) took about three minutes of mine. Their time was not even uniform. Because CHRONOS leaps from event to event, a quiet stretch costs almost nothing to compute, while a year with a hard decision waits on the model. Time inside was measured in what happened, not in what a clock said. A Stoic founder named Meris read Marcus Aurelius on day zero, in George Long's translation:
+
+> "Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too."
+
+I ran five worlds on the same seed. Here is how many people each had when its century ended:
 
 - **The experiment:** six curricula, model plus local rules. **304** people.
-- **The neutral world:** the control curriculum in every land, model plus local rules. **278**.
+- **The neutral world:** the astronomy curriculum in every land, model plus local rules. **278**.
 - **The local twin:** six curricula, local rules only. **2,276**.
-- **The local null world:** the control curriculum everywhere, local rules only. **2,276**.
+- **The local null world:** the astronomy curriculum everywhere, local rules only. **2,276**.
 - **The contact branch** (exploratory): the experiment again from year 60, with contact introduced. **309**.
 
-The neutral world is the unglamorous hero of this story. Everyone studies the same thing, so whatever differences appear between its six lands, philosophy cannot be the cause. It is chance, measured.
+The neutral world is the unglamorous hero of this story. Everyone there studies the same books, so whatever differences appear between its six lands, philosophy cannot be their cause. It is chance, measured.
 
-Two honest notes about scale. The archives hold 1,558,045 event records, but an event record is not a decision: almost all are births, harvests and trades produced by rules. The model was asked 1,260 times in all. And these are not five independent histories: the branch shares the experiment's first 60 years, and the two local-rules worlds turned out to be the same history, event for event, through year 99.
+Two honest notes about scale. The archives hold 1,558,045 event records, but an event record is not a decision: almost all are births, harvests and trades produced by rules. The model was consulted 1,260 times across all the worlds; in the experiment, each people spoke with its "mind" about ninety times in a hundred years. And these are not five independent histories: the branch shares the experiment's first 60 years, and the two local-rules worlds turned out to be the same history, event for event, through year 99.
 
-All of it ran on one Windows laptop with 15.7 GB of memory. The experiment took 5 hours and 17 minutes.
+All of it ran on one Windows laptop with 15.7 GB of memory.
 
 ## 5. The unexpected civilizations
 
@@ -107,57 +108,47 @@ All of it ran on one Windows laptop with 15.7 GB of memory. The experiment took 
 
 *Left: the experiment, six curricula. Right: the neutral world, one curriculum everywhere. Same model in both.*
 
-For a decade, nothing dramatic happened. All six societies in the experiment grew from 20 to between 32 and 44. Then they came apart.
+For a decade, nothing dramatic happened. All six societies grew from 20 to between 32 and 44. Then they came apart.
 
-The Buddhist-curriculum society peaked at 35 in year 22, abandoned its second settlement a year later, and was down to five people by year 69. No child was born there in the last 45 years. Four people were alive at the end.
+The Buddhist-curriculum society peaked at 35 in year 22, abandoned its second settlement a year later, and was down to five people by year 69. No child was born there in its last 45 years. Four people were alive at the end. The astronomy readers grew almost steadily to 136. The others ended at 66 (Dharmic), 48 (Machiavellian), 33 (Stoic) and 17 (Confucian).
 
-The control society, the astronomy readers, grew almost steadily to 136. The others ended at 66 (Dharmic), 48 (Machiavellian), 33 (Stoic) and 17 (Confucian).
+Writing was invented exactly once in this world, by a man named Busos of the Machiavellian society, who discovered weaving in year 27, numeracy in year 37 and writing in year 45, and died of illness or accident at 38. His people went on to write 57 texts. No model reply ever chose to invent writing: research is started and paid for by the rules, and the model reaches it only through the policies it sets. Every people founded a common store in its first year. From the Dharmic land: "Fear makes me want to hold tightly to what I have, but safety will last longer if we prepare together."
 
-I know what that looks like. Hold the thought.
+But hunger was the real ruler. The same 60 shocks (43 droughts and 17 harsh winters) and 11 epidemics struck every land. In the experiment, famine raised 93% of all the situations that called for a decision, and 239 of the model's 419 requests about everyday life were about hunger. Of 717 deaths, 109 were from starvation and 221 were infants lost to illness.
 
-Writing was invented exactly once, by a man named Busos, born in year 8 in the Machiavellian society. He discovered weaving in year 27, numeracy in year 37 and writing in year 45, and died of illness or accident at 38. His people went on to write 57 texts. No model reply ever chose to invent writing: research is started and paid for by the rules, and the model reaches it only through the policies it sets.
+And nobody met anybody. The mountain passes opened in year 60 and nobody went exploring: a trip reveals about 12 tiles, and hundreds of unmapped tiles lay between neighbours. Boats were discovered twice and never built, because every founding site is inland. Six peoples shared one small world for a century and never met.
 
-Every people founded a common store in its first year. From the Dharmic land: "Fear makes me want to hold tightly to what I have, but safety will last longer if we prepare together."
-
-Hunger was the real ruler. The same 60 shocks (43 droughts and 17 harsh winters) and 11 epidemics struck every land. In the experiment, famine raised 93% of the situations that called for a decision, and 239 of the model's 419 requests about everyday life were about hunger. Of 717 deaths, 109 were from starvation.
-
-And nobody met anybody. The mountain passes opened in year 60, and nobody went exploring. A trip reveals about 12 tiles, and hundreds of unmapped tiles lay between neighbours. Boats were discovered twice and never built: every founding site is inland.
-
-So I tried something openly unplanned: a branch, not pre-registered, that copies the experiment up to year 60 and then tells each settlement about its nearest neighbour. Twelve leaders and elders were asked how to receive the strangers, in 14 requests to the two largest model tiers. Every reply chose cautious, witnessed exchange. From the control land:
+So I tried something openly unplanned: a branch, not pre-registered, that copies the experiment up to year 60 and then tells each settlement about its nearest neighbour. Twelve leaders and elders were asked how to receive the strangers, and every reply chose cautious, witnessed exchange. From the astronomy land:
 
 > "These strangers may know truths and skills that Nufe has not yet discovered, just as we may know things useful to them. I will meet them calmly, record what they say and do, and test new claims without either fearing strangeness or trusting too quickly."
 
-The first trade came in year 71: food from the control people for pottery from the Dharmic people. In all, 19 exchanges on four of the six borders, and one swap of techniques in year 81, weaving one way and pottery the other. No raids, no treaties, no marriages between peoples. Of the twelve who deliberated, eight were dead within fifteen years.
+The first trade came in year 71: food from the astronomy readers for pottery from the Dharmic people. In all there were 19 exchanges on four of the six borders, one swap of techniques, and no raids, treaties or marriages. Of the twelve who deliberated, eight were dead within fifteen years.
 
 ![A hexagon of the six peoples. Line widths show trade between neighbours: 2 exchanges between r1 and r2, 3 between r2 and r3, 7 between r3 and r4, and 7 between r5 and r6. The borders r1–r6 and r4–r5 are dashed, with no exchange. A timeline beside it places the 19 exchanges in years 71 to 100.](figures/08-contact.png)
 
 *The attempted contact (exploratory branch, not pre-registered). It does not isolate the effect of contact.*
 
-Then the confession. The branch was meant to differ by one rule, but it resumed from a checkpoint before I had found a resume bug (chapter 11), so its history diverges from the first day of year 60, before any contact. It ended with 309 people against 304, and none of that difference can be credited to contact. It is a story, not a measurement.
+Then the confession. Because of a resume bug (chapter 11), the branch's history diverges from the first day of year 60, before any contact. It ended with 309 people against 304, and none of that difference can be credited to contact. It is a story, not a measurement.
 
 ## 6. Philosophy or chance?
 
-Now, the thought you have been holding. The Buddhist society collapses, the control society thrives: philosophy matters, right?
+Here is the story I wanted to tell. The control society never read a word of philosophy. It studied the stars: no doctrine of desire, duty, power or the self, nothing to bind its choices. And it thrived, with 136 people at the end, more than twice any other land. Free of ideology, the astronomers adapted to whatever came. A beautiful theory.
 
-Meet the neutral world: identical founders, identical disasters, the same curriculum everywhere, the same model deciding. Its lands ended with 15, 16, 40, 45, 69 and 93 people. One grew to 49 by year 30, then lost a third of its people to famine. None of it needed a philosophy.
+The neutral world killed it.
 
-The experiment's spread was wider, from 4 to 136. But before any run I fixed a plain rule: count how many of the experiment's six lands fall outside the neutral world's range. Chance alone would put about 1.7 there. For population, two did. Compatible with chance.
+There, every land read those same astronomy books, with the same founders, the same disasters and the same model. They ended with 15, 16, 40, 45, 69 and 93 people. And the very land that ended with 136 in the experiment, given identical inputs with its education prompts matched by hash, ended with 40. The only difference between those two histories is what the model happened to write. That gap is about 2.6 times the typical difference between two neutral lands, and the largest of any land.
 
-Across all 15 pre-registered measures, 13 got the same verdict. The other two, deaths and unions, were not reproduced by the neutral world, but in both, the lands that stood out included r3, which studied exactly the same curriculum in both worlds. Those two do not point at philosophy either.
+Same founders, same books, same land, same disasters: 136 or 40.
 
-And then r3 itself, the sharpest result of the season. Its education prompts were identical in both model-driven worlds, matched by hash. The only difference is what the model happened to write. One r3 ended with 136 people. The other ended with 40, the largest paired difference of any land, about 2.6 times the typical difference between two neutral lands.
-
-Same founders, same books, same land, same disasters. 136 or 40.
+Before any run I had fixed a plain rule: count how many of the experiment's six lands fall outside the neutral world's range. Chance alone would put about 1.7 there. For population, two did. Across all 15 pre-registered measures, 13 got the same verdict: compatible with chance. The other two, deaths and unions, were not reproduced by the neutral world, but in both, the lands that stood out included the astronomy land itself, which had studied the same curriculum in both worlds.
 
 In these worlds, I could not hear the books over the dice.
-
-To be precise: this is description, not a significance test. One neutral world is one draw of chance, not its full distribution.
 
 ![For six measures, a band shows the neutral world's range. Filled dots mark the experiment's six regions and hollow dots mark the neutral regions. A dashed line joins the two r3 values. The verdict beside each measure reads either "compatible with chance" or "not reproduced by the neutral world".](figures/07-philosophy-or-chance.png)
 
 *Each band is the range of six societies that all studied the same curriculum. The dashed r3 pair had identical inputs.*
 
-So what survived? Three small signals met every condition I had set in advance. The Dharmic and Machiavellian societies stated more willingness to share with strangers (3.45 and 2.39, against a neutral range of 0.88 to 2.14). And in the Stoic society, none of seven unpartnered young adults had stopped seeking a partner, against 14 of 20 in the matching neutral land. Hypotheses to test again, nothing more: the numbers are small, and no stranger was ever met.
+This is description, not a significance test; one neutral world is one draw of chance. Three small signals did survive every condition I had set in advance. The Dharmic and Machiavellian societies stated more willingness to share with strangers (3.45 and 2.39, against a neutral range of 0.88 to 2.14), and in the Stoic society none of seven unpartnered young adults had stopped seeking a partner, against 14 of 20 in the matching neutral land. These are hypotheses to test again, nothing more.
 
 ## 7. The intelligence paradox
 
@@ -165,69 +156,55 @@ So what survived? Three small signals met every condition I had set in advance. 
 
 *Same founders, same land, a different decision-maker. The two local-rules runs are one history, drawn as one line.*
 
-What split my worlds apart most was not philosophy. It was who decides.
+If the books did not divide these worlds, what did? The machinery.
 
-With the model in the loop, both worlds stayed near 300 people. Their people were scrupulously honest (9.5 to 10 out of 10), aimed to keep three to four months of food in store, often stopped looking for a partner (up to 70% of a land's unpartnered young adults), and never raided anyone.
+With the model in the loop, both worlds stayed near 300 people. Their people were scrupulously honest (9.5 to 10 out of 10), aimed to keep three to four months of food in store, often stopped looking for a partner (up to 70% of a land's unpartnered young adults), and never raided anyone. With local rules alone, the same founders on the same land reached 2,276. Honesty hovered near 6.5, they kept about a month of food, and every unpartnered young adult kept looking. There were three raids within peoples and one violent death.
 
-With local rules alone, the same founders on the same land reached 2,276. Honesty hovered near 6.5. They kept about a month of food. Every unpartnered young adult kept looking for a partner. There were three raids within peoples and one violent death.
+The more capable decision-maker produced the smaller civilization. It is a tempting headline, and I would resist it. **Population is not quality:** the model-driven peoples were small but never violent, and each discovered cultivation within five years (the rule-run lands took 4 to 39). **It is not more intelligence against less:** it is one whole architecture against another, and the cheapest model tier answered 521 of the experiment's 539 requests. **It says nothing general about advanced AI:** one model, one setup, one world.
 
-The more capable decision-maker produced the smaller civilization. It is a tempting headline. I would resist it, for three reasons.
+My interpretation: what I saw was a temperament. Careful, honest, a stockpiler, relaxed about partnership, it showed up in every people whatever they had read. Even a founder of the Machiavellian land, raised on The Prince, wrote on day 0: "Courage should protect families and enable cooperation, not excuse conquest, cruelty, or obedience to a ruler who makes life worse." Five philosophies went in, and one temperament came out. My hypothesis, untested: under hybrid cognition, the assistant's personality may weigh more than the philosophy it is handed.
 
-**Population is not quality.** The model-driven peoples were small but never violent, and each discovered cultivation within five years (the rule-run lands took between 4 and 39). Nothing in the data says which world is better to live in.
+A Dharmic founder named Fadatun read this on day zero, in Arnold's Gita:
 
-**It is not more intelligence against less.** It is one whole architecture against another: a model with its prompts and router, against hand-written rules. The cheapest tier, at low reasoning effort, answered 521 of the experiment's 539 requests. A different model or prompt could move these worlds a long way.
+> "There lives a Master in the hearts of men / Maketh their deeds, by subtle pulling—strings, / Dance to what tune HE will."
 
-**It says nothing general about advanced AI.** One model, one setup, one world.
-
-My interpretation: the model's own temperament, cautious, a stockpiler, relaxed about partnership, showed up whatever the founders had read. My hypothesis, untested: under hybrid cognition, the assistant's personality may weigh more than the philosophy it is handed. Even the Bovi of the Machiavellian land, raised on Machiavelli, wrote this on day 0:
-
-> "Courage should protect families and enable cooperation, not excuse conquest, cruelty, or obedience to a ruler who makes life worse."
+The Gita means something far larger. But inside my world there really was a hidden hand writing the deeds, and it was the same hand in every land. This is where I think of *The Matrix*, in which people live inside a world rendered by machines they cannot see. My founders' choices were written by a system outside their world, and nothing inside it could have told.
 
 ## 8. The butterfly effect
 
-The founders are the same twenty people in every land, so Bovi lived six lives in the experiment alone. She starved before 40 in three lands, died childless of an epidemic in a fourth, led her people's first institutions for 26 years in a fifth, and in r3 founded a people.
+The 136-or-40 gap has a texture. In the astronomy land, the model's replies to identical prompts differed from the very first day. One founder's reply on day 120, about her community's first institution, set a single policy field differently in the two worlds: in one she kept seeking a partner, and in the other she stopped. In one world, her descendants came to be 123 of the land's 136 people at the end. In the other, she had none.
 
-Back to r3, and the two worlds that gave her identical inputs. On day 0, the model wrote her two different first reflections. In the experiment: "The Earth is not the center of everything, yet it is precious because it is our home." In the neutral world: "I will begin this new life knowing that our home is part of a much larger, changing universe, and that wonder should not make us careless."
+It would make a perfect story if that one true-or-false field had decided the fate of a people. The archive refuses it, in its own words: "The record cannot show that this one field decided the two histories. Many replies differed after it." The neutral version of the land also suffered a famine in years 31 to 50 that the experiment's version largely escaped, with 20 deaths from starvation against 6. Nobody flipped one field while holding everything else still.
 
-Those first replies already set five fields of her policy differently, though both kept her seeking a partner. Then came day 120. In the neutral world the model wrote, "This small camp needs dependable stores and shared knowledge more than bold promises," and the policy that came with it no longer sought a partner. In the experiment, it still did.
-
-One world: twelve children, 237 descendants born across five generations, 123 of them alive at the end. The other: none.
-
-![Two family trees of Bovi of region r3, plotted by birth year and recorded generation. On the left, in the experiment, 237 descendants across five generations spread out from her, with 123 alive at the end. On the right, in the neutral world, she has no descendants.](figures/05-bovi-genealogy.png)
-
-*Bovi of r3: the same inputs, two lives. An observation, not a controlled intervention.*
-
-It would make a perfect story if one true-or-false field had decided the fate of a people. The record cannot show that it did. Replies differed from the very first day, and many differed after day 120. The neutral r3 also suffered a famine in years 31 to 50 that the experiment's r3 largely escaped: 20 deaths from starvation against 6. Nobody flipped that one field while holding everything else still.
-
-What it does show is how chance gets into history here. A reply sets a policy. Rules carry it forward for decades. Children copy it. Edward Lorenz showed that a deterministic system can be acutely sensitive to where it starts; Stephen Jay Gould asked what we would see if we replayed the tape of life; W. Brian Arthur showed how small chance events lock in one path over another. Ethosutra's engine is fully deterministic. The difference enters through the model's sampling, and compounding does the rest.
-
-![The Bovi page of the Ethosutra website, comparing her two lives side by side.](../media/screenshots/bovi.webp)
-
-*Bovi's two lives, cited event by event: [ethosutra.pages.dev/bovi](https://ethosutra.pages.dev/bovi)*
+What it does show is how chance gets into history here. A reply sets a policy, the rules carry it forward for decades, and children copy it. Edward Lorenz showed that a deterministic system can be acutely sensitive to where it starts; Stephen Jay Gould asked what we would see if we replayed the tape of life; W. Brian Arthur showed how small chance events lock in one path over another. Ethosutra's engine is fully deterministic. The difference enters through the model's sampling, and compounding does the rest.
 
 ## 9. What this means for philosophy
 
 This is where it is easiest to overclaim. The experiment did not show that philosophy is irrelevant. It showed something narrower: in these worlds, with one history per curriculum and one neutral world, I cannot tell the curricula's effects from chance on 13 of 15 measures.
 
-And I gave philosophy a narrow door: four passages each, at the start. After that the texts travelled only as belief text and remembered reflections in later prompts. The local rules read policies, never beliefs, so in the rule-only worlds the curricula changed nothing at all. The second generation never read the texts, and their words converge. A young Confucian: "My parents' deaths taught me that compassion without stores and practical work is not enough." Everyone also speaks through the same assistant voice, and I did not measure how much that flattens six traditions into one.
+And I gave philosophy a narrow door: four passages each, at the start. After that, the texts travelled only as belief text and remembered reflections in later prompts. The local rules read policies, never beliefs, so in the rule-only worlds the curricula changed nothing at all. The second generation never read the texts, and their words converge. A young Confucian: "My parents' deaths taught me that compassion without stores and practical work is not enough." Everyone also speaks through the same assistant voice, and I did not measure how far that flattens six traditions into one.
 
-The curricula hold lines that read, in hindsight, like commentary on all this. These are reflections, not findings. From the Dhammapada, in Müller's translation:
+The texts themselves seem to have anticipated the gap. From the Dhammapada, in Max Müller's 1881 translation:
 
 > "Like a beautiful flower, full of colour, but without scent, are the fine but fruitless words of him who does not act accordingly."
 
-My week-long observers found a similar gap between word and deed. And Epictetus, in George Long's translation, makes education the art of telling what is in our power from what is not:
+Epictetus made education the art of telling what is in our power from what is not: our will is ours, while our body, our possessions, our family and our country are not. In worlds where famine raised 93% of the situations that called for a decision, the land and the weather did much of the deciding.
 
-> "In our power are will and all acts which depend on the will; things not in our power are the body, the parts of the body, possessions, parents, brothers, children, country, and, generally, all with whom we live in society."
+## 10. Are we in a simulation?
 
-In worlds where famine raised 93% of the situations that called for a decision, the land and the weather did much of the deciding.
-
-## 10. Artificial life and the road toward AGI
-
-Ethosutra stands on a long line of work. Christopher Langton's 1987 workshop named the field of artificial life. Thomas Schelling showed that simple local rules can produce stark segregation. Joshua Epstein and Robert Axtell grew societies on Sugarscape; Scott Heckbert's MayaSim modelled the ancient Maya. Joon Sung Park and colleagues gave simulated villagers language-model minds in *Generative Agents*, and Soar and CoALA describe agents built from memory, decision and action. Robert Boyd and Peter Richerson treated culture as something inherited, copied and changed, which is exactly what Ethosutra's children do with their elders' policies.
+Ethosutra stands on a long line of work: Christopher Langton's 1987 workshop that named artificial life, Thomas Schelling's segregation model, Joshua Epstein and Robert Axtell's Sugarscape, Scott Heckbert's MayaSim, the language-model villagers of Joon Sung Park and colleagues' *Generative Agents*, and the agent designs of Soar and CoALA. Robert Boyd and Peter Richerson treated culture as something inherited, copied and changed, which is exactly what Ethosutra's children do with their elders' policies.
 
 What this is not: AGI. It says nothing about consciousness; these agents have no experiences. Nor is it a faithful copy of real civilization. It is one simplified world, with fixed options and identical founders.
 
-**Speculation, clearly labelled.** I think hybrid cognition is useful beyond simulation: a model writes small, readable policies, cheap deterministic code carries them out for a long time, and every reply is stored and replayable. But r3 adds a warning: if one sampled field can move a lineage, any system that lets model outputs persist and compound needs replicates, not anecdotes. Whether architectures like this lead anywhere near general intelligence, I do not know, and this experiment does not speak to it.
+But it put me on the other side of an old question. In 2003 Nick Bostrom argued that at least one of three things is true: almost no civilization reaches the point of running detailed simulations of its ancestors; almost none that could would choose to; or we are almost certainly living in one. My world is nowhere near that. Still, I learned what the view from the observer's seat is like. I chose the land, the founders, the books and every rule. I could pause the world, replay it from day zero, and read any moment of it. I could not choose what happened in it.
+
+![The Atlas of the Ethosutra website: the recorded world seen from above, with a timeline to move through its hundred years.](../media/screenshots/atlas.webp)
+
+*The observer's seat: the recorded world in the Atlas, [ethosutra.pages.dev/atlas](https://ethosutra.pages.dev/atlas)*
+
+One founder read this from the Dhammapada on day zero: "Look upon the world as a bubble, look upon it as a mirage." From where I sat, it was both: a bubble on a laptop, and a century to everyone inside it.
+
+**Speculation, clearly labelled.** If AI agents become part of how we decide, my small worlds suggest one thing to watch: temperament travels. Six cultures handed their decisions to one assistant and came out sounding alike: cautious, honest, careful with food, and smaller. Whether that is good is a question about values, not data. And if one sampled reply can move a lineage, any system that lets model outputs persist and compound needs replicates, not anecdotes.
 
 ## 11. What I got wrong
 
@@ -242,20 +219,22 @@ Science writing usually hides this part. I would rather show it.
 
 ## 12. The open-source universe
 
-Season One is open. The engine, the cognition layer, the gateway and the website are on GitHub under the Apache License 2.0, at [github.com/HimanshuMohanty-Git24/Ethosutra](https://github.com/HimanshuMohanty-Git24/Ethosutra), with the protocols, the reports and the evidence behind every number in this article. The raw SQLite archives (about 1.5 GB) are not in the release; they are kept with checksums, and the published data records their hashes.
+Season One is open: the engine, the cognition layer, the gateway and the website are on GitHub under the Apache License 2.0, at [github.com/HimanshuMohanty-Git24/Ethosutra](https://github.com/HimanshuMohanty-Git24/Ethosutra), with the protocols, the reports and the evidence behind every number here. The raw archives (about 1.5 GB) are kept with checksums, and the published data records their hashes.
 
-The website is a museum of the recorded worlds, where every fact cites the event that recorded it: [ethosutra.pages.dev](https://ethosutra.pages.dev). Every comparison, including the ones that found nothing, is at [ethosutra.pages.dev/findings](https://ethosutra.pages.dev/findings), and how to grow a world of your own at [ethosutra.pages.dev/reproduce](https://ethosutra.pages.dev/reproduce). A world on local rules needs no model and no account.
+The website is a museum of the recorded worlds, where every fact cites the event that recorded it: [ethosutra.pages.dev](https://ethosutra.pages.dev). The parallel worlds are side by side at [ethosutra.pages.dev/universes](https://ethosutra.pages.dev/universes), every comparison, including the ones that found nothing, is at [ethosutra.pages.dev/findings](https://ethosutra.pages.dev/findings), and how to grow a world of your own is at [ethosutra.pages.dev/reproduce](https://ethosutra.pages.dev/reproduce). A world on local rules needs no model and no account.
 
 ![The Reproduction Laboratory page of the Ethosutra website, with paths, settings and generated commands.](../media/screenshots/reproduce.webp)
 
 *Grow your own world: [ethosutra.pages.dev/reproduce](https://ethosutra.pages.dev/reproduce)*
 
-What comes next is more worlds: many neutral worlds and many seeds, so that chance has a shape instead of a single draw. Only then can anyone say whether a curriculum changed a society's history.
+What comes next is more worlds, many seeds and many neutral worlds, so that chance has a shape instead of a single draw.
 
-Bovi's century ended twice: once with 123 living descendants, once with none. I chose her land, her traits, her lessons and the rules she lived by. I did not choose what happened to her.
+After five hours and seventeen minutes, night fell on Pomobon's world, and everything in it faded back into a file. It can be brought back, replayed from day zero, event for event. That was my only power over it: I could replay it, but not change what happened in it.
 
 **We created the world, not its destiny.**
 
+If someone, somewhere, is watching ours, I wonder what they hear. In mine, I mostly heard the dice.
+
 ---
 
-*Every number in this article comes from the recorded archives of Ethosutra Season One and the reports generated from them. Quotations attributed to simulated people are the exact text of recorded model replies.*
+*Every number in this article comes from the recorded archives of Ethosutra Season One and the reports generated from them. Quotations attributed to simulated people are the exact text of recorded model replies; quotations from the curricula are the exact text of the passages the founders read.*

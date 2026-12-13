@@ -58,7 +58,7 @@ test('beyond the world: plates with credited images, a net drawn from the record
   const minds = page.locator('.b-minds');
   // the replies load when the section comes near the viewport; a fast scripted scroll can pass it between frames
   await minds.scrollIntoViewIfNeeded();
-  await expect(minds.locator('.b-row-raw').first()).toContainText('"r3-p0011"');
+  await expect(minds.locator('.b-row-raw').first()).toContainText('"r3-p0012"');
   await expect(minds.locator('.b-reply').first()).toBeVisible();
   await expect(minds).toContainText('Ethosutra makes no claim that its people were conscious.');
   await expect(page.locator('.b-principle')).toHaveText('We created the world, not its destiny.');

@@ -10,7 +10,7 @@ const fix = (p) => p.replace(/^[A-Za-z]:[\\/].*?[\\/]Git(?=[\\/])/, '').replace(
 const paths = process.argv.slice(2).map(fix);
 const PAGES = paths.length
   ? paths
-  : ['/', '/story', '/atlas', '/civilizations', '/civilizations/control', '/universes', '/bovi', '/people', '/people/experiment/r3-p0011', '/findings', '/methodology', '/architecture', '/voices', '/reproduce', '/beyond', '/archive', '/about'];
+  : ['/', '/story', '/atlas', '/civilizations', '/civilizations/control', '/universes', '/people', '/people/experiment/r3-p0011', '/findings', '/methodology', '/architecture', '/voices', '/reproduce', '/beyond', '/archive', '/about'];
 
 // hardware GPU where the platform offers it (d3d11 on Windows); headless Chromium otherwise falls back to software
 const browser = await chromium.launch({ ...chromiumLaunchOptions(), args: ['--use-angle=d3d11', '--enable-gpu-rasterization', '--ignore-gpu-blocklist'] });

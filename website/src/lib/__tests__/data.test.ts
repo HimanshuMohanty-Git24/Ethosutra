@@ -16,7 +16,7 @@ it('simulated time: uses a 360-day year with day 36,000 ending year 100', () => 
   expect(seasonOf(0)).toBe('spring');
   expect(seasonOf(300)).toBe('winter');
   expect(stamp(16200)).toBe('Y046 · D001');
-  expect(ageAt(-5878, 0)).toBe(16); // Bovi on day 0
+  expect(ageAt(-5878, 0)).toBe(16); // founder 11 on day 0
 });
 it('simulated time: formats numbers the British way', () => {
   expect(fmt(2276)).toBe('2,276');

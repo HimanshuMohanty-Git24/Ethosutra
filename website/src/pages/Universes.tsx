@@ -63,7 +63,7 @@ function pairNote(a: RunId, b: RunId): { kind: 'pre' | 'arch' | 'twin' | 'br' | 
           <>
             Same seed, land, founders and cognition. Five regions read a different curriculum; region r3 read the control texts in
             both worlds, with word-for-word identical inputs — so its two histories show how far the model’s own sampling alone can
-            carry a society (<Link to="/bovi">the butterfly effect</Link>). Differences elsewhere are read against the six neutral regions,
+            carry a society (<Link to="/story#butterfly">the butterfly effect</Link>). Differences elsewhere are read against the six neutral regions,
             not against each other one by one.
           </>
         ),
@@ -522,7 +522,7 @@ function ParallelRegion({ pair, runs }: { pair: Pair; runs: Partial<Record<RunId
             <p>
               <b>Identical inputs, different centuries.</b> Region r3 read the control texts in both worlds; its twenty education prompts
               have identical hashes in the two runs, 20 of 20. It ended with {fmt(A.end.population.r3)} and {fmt(B.end.population.r3)} people.
-              The only source of difference was the model’s own sampling and what followed from it. <Link to="/bovi">Follow one founder →</Link>
+              The only source of difference was the model’s own sampling and what followed from it. <Link to="/findings#d">Finding D →</Link>
             </p>
           </aside>
         ) : (

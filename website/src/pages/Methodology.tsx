@@ -95,7 +95,7 @@ const CHECK_GROUPS = [
   ['Per-region measures', 'every region against comparison.json, including final policies'],
   ['Checkpoints', 'checkpoint living counts equal populations; year summaries within 2 of the same-day checkpoint'],
   ['Lineages', 'founder lineages against the evidence pack'],
-  ['Report figures', 'the 1,260 requests, Bovi’s family, writing years, branch facts, no contact in pre-registered runs, the local raids'],
+  ['Report figures', 'the 1,260 requests, a founder’s lineage, writing years, branch facts, no contact in pre-registered runs, the local raids'],
   ['Checksums', 'every file in the manifest against its recorded SHA-256'],
 ];
 

@@ -75,19 +75,6 @@ function lines(run, w, h, max) {
   }).join('');
 }
 
-function ring(values, size) {
-  const c = size / 2, R0 = size * 0.3, R1 = size * 0.46;
-  const max = Math.max(...values);
-  return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${c}" cy="${c}" r="${R0 - 8}" fill="#1d3542"/>${R
-    .map((r, k) => {
-      const a0 = ((-120 - 22 + k * 60) * Math.PI) / 180, a1 = ((-120 + 22 + k * 60) * Math.PI) / 180;
-      const rr = R0 + (R1 - R0) * (0.25 + 0.75 * Math.sqrt(values[k] / max));
-      const p = (rad, a) => `${c + rad * Math.cos(a)} ${c + rad * Math.sin(a)}`;
-      return `<path d="M ${p(rr, a0)} A ${rr} ${rr} 0 0 1 ${p(rr, a1)} L ${p(R0, a1)} A ${R0} ${R0} 0 0 0 ${p(R0, a0)} Z" fill="${COLOR[r]}" opacity=".9"/>`;
-    })
-    .join('')}</svg>`;
-}
-
 const cards = {
   ethosutra: `<div style="position:absolute; inset:0; background:#0b0e0d ${world ? `url(${world}) right bottom / 1714px 703px no-repeat` : ''}"></div>
     <div style="position:absolute; inset:0; background:
@@ -125,18 +112,6 @@ const cards = {
       .map(([c, t, v, col]) => `<div style="border-top: 3px solid ${col}; padding-top: 12px"><div style="font-family: Plex; color: ${col}; font-size: 16px">${c}</div><div class="num" style="font-size: 72px">${fmt(v)}</div><div style="color:#b4baae; font-size: 18px">${t}</div></div>`)
       .join('')}</div>
     ${foot('Hybrid AI cognition vs local rules')}</div>`,
-  bovi: `<div class="grain"></div><div class="card">
-    <p class="eyebrow">The butterfly effect</p>
-    <h1 style="max-width: 640px">One founder. The same education. <em>Twelve children — or none.</em></h1>
-    <div style="position:absolute; right: 70px; top: 120px; display: flex; gap: 40px; align-items: center">
-      <svg width="200" height="200" viewBox="-60 -60 120 120"><circle r="9" fill="#3aa287"/>${Array.from({ length: 12 }, (_, i) => {
-        const a = (i / 12) * Math.PI * 2 - Math.PI / 2;
-        return `<line x1="0" y1="0" x2="${Math.cos(a) * 40}" y2="${Math.sin(a) * 40}" stroke="#3aa287" stroke-opacity=".5"/><circle cx="${Math.cos(a) * 40}" cy="${Math.sin(a) * 40}" r="5" fill="#3aa287"/>`;
-      }).join('')}</svg>
-      <svg width="200" height="200" viewBox="-60 -60 120 120"><circle r="9" fill="#3aa287"/><circle r="40" fill="none" stroke="#858d82" stroke-dasharray="2 4"/></svg>
-    </div>
-    <p style="font-size: 23px; color: #b4baae; max-width: 620px; margin-top: 26px; line-height: 1.4">123 of the 136 people alive at the end of one world descend from Bovi. In the other she had no children.</p>
-    ${foot('Bovi · r3 · two worlds')}</div>`,
   findings: `<div class="grain"></div><div class="card">
     <p class="eyebrow">Findings · Season One</p>
     <h1 style="font-size: 66px">${chance} of ${measures.length} measures: <em>compatible with chance.</em></h1>

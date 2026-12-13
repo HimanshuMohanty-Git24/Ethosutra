@@ -202,7 +202,7 @@ export default function Civilizations() {
             <p className="eyebrow plain">Same founders</p>
             <p>
               Founders p0001–p0020 are the same twenty people in every region of every world: the same names, sexes,
-              ages, traits and skills. Bovi is founder 11 everywhere.
+              ages, traits and skills.
             </p>
           </div>
           <div>

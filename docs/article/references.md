@@ -13,6 +13,9 @@ Numbers and quotations from Season One come from the project's own records, list
 **Arthur, W. B. (1989).** Competing technologies, increasing returns, and lock-in by historical events. *The Economic Journal*, 99(394), 116–131. https://doi.org/10.2307/2234208
 *Cited in:* chapter 8 (small historical events locking in one technology). *Verified:* DOI / Crossref; also the RePEc/EconPapers listing.
 
+**Bostrom, N. (2003).** Are you living in a computer simulation? *The Philosophical Quarterly*, 53(211), 243–255. https://doi.org/10.1111/1467-9213.00309
+*Cited in:* chapter 10 (the simulation argument, summarized). *Verified:* DOI / Crossref (journal, volume, issue, pages, year; Crossref records the title as "Are We Living in a Computer Simulation?"); the title as published, "Are You Living in a Computer Simulation?", from the University of Oxford repository record and the author's site.
+
 **Boyd, R., & Richerson, P. J. (1985).** *Culture and the Evolutionary Process.* University of Chicago Press.
 *Cited in:* chapter 10 (culture as something inherited, copied and changed). *Verified:* publisher and author-institution listings.
 
@@ -45,13 +48,27 @@ Numbers and quotations from Season One come from the project's own records, list
 
 ## Primary texts quoted
 
-These quotations come from passages in the Season One curricula. They are public-domain translations.
+These quotations come from passages in the Season One curricula, in public-domain translations. Where a named founder read the passage, the assignment is recorded in `website/public/data/curricula/curricula.json` (`assignments` → `v3-chronicles-002`).
+
+**The Bhagavad Gita** (*The Song Celestial*), translated by Sir Edwin Arnold. Trübner & Co., London, 1885. Project Gutenberg eBook #2388.
+*Quoted in:* the prologue, from Chapter VIII ("When that vast Dawn doth break, th' Invisible / …"), passage `p24b93c2d612`, read by founder `r4-p0008` (Pomobon), which also gives the day and night of Brahma as a thousand Yugas each; and chapter 7, from Chapter XVIII ("There lives a Master in the hearts of men / …"), passage `p017c7790f50`, read by founder `r4-p0007` (Fadatun). The transcription's double hyphen is printed as a dash. *Verified:* project corpus.
 
 **The Dhammapada**, translated by F. Max Müller. *Sacred Books of the East*, Vol. X. Clarendon Press, Oxford, 1881. Project Gutenberg eBook #2017.
-*Quoted in:* chapter 1, from Chapter I, "The Twin-Verses" ("All that we are is the result of what we have thought"), and chapter 9, from Chapter IV, "Flowers" ("Like a beautiful flower, full of colour, but without scent …"). *Verified:* project corpus (passages `p6e1b9adbff2` and `pf95f01017d2`).
+*Quoted in:* chapter 9, from Chapter IV, "Flowers" ("Like a beautiful flower, full of colour, but without scent …"), passage `pf95f01017d2`; and chapter 10, from Chapter XIII, "The World" ("Look upon the world as a bubble, look upon it as a mirage"), passage `pce4d4f00450`, read by founder `r2-p0001`. *Verified:* project corpus.
+
+**Marcus Aurelius**, *The Thoughts of the Emperor Marcus Aurelius Antoninus*, translated by George Long. George Bell and Sons, London (revised edition). Project Gutenberg eBook #15877.
+*Quoted in:* chapter 4, from Book IV ("Time is like a river made up of the events which happen …"), passage `p3391cceaa74`, read by founder `r1-p0017` (Meris). *Verified:* project corpus.
 
 **Epictetus**, *A Selection from the Discourses of Epictetus, with the Encheiridion*, translated by George Long. George Bell and Sons, London, 1890. Project Gutenberg eBook #10661.
-*Quoted in:* chapter 9 ("In our power are will and all acts which depend on the will; …"). *Verified:* project corpus (passage `p6c29a4bfa22`, para 37).
+*Paraphrased in:* chapter 9 (what is and is not in our power), from passage `p6c29a4bfa22`, para 37. *Verified:* project corpus.
+
+## Stories and films referred to (not quoted)
+
+**King Kakudmi and Revati**, told in the Vishnu Purana (Book IV) and the Bhagavata Purana (Canto 9). *Referred to in:* chapter 4, only as far as all versions agree: a short wait in Brahma's realm while ages pass on Earth. The versions differ on how many ages; the article gives no number. *Verified:* encyclopaedic summaries of the story (the "Kakudmi" and "Revati" articles on Wikipedia); the primary texts were not consulted.
+
+***The Matrix*** (1999), written and directed by the Wachowskis. *Referred to in:* chapter 7 (people living inside a world rendered by machines they cannot see).
+
+***Interstellar*** (2014), directed by Christopher Nolan. *Referred to in:* chapter 4 (an hour on a planet near a black hole costs seven years on Earth).
 
 ## Software named in the text
 

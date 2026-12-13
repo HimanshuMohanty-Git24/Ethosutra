@@ -1,7 +1,7 @@
 # ETHOSUTRA — The Living Archive
 
 The public website of Ethosutra Season One: a static museum of the completed experiment, with a 3D atlas of the
-recorded worlds, the century told as a story, the six peoples, the parallel universes, Bovi's two lives, the
+recorded worlds, the century told as a story, the six peoples, the parallel universes, the hall of individuals, the
 findings with their evidence, the method, the architecture and a Reproduction Laboratory.
 
 It is a static site. There is no backend and no account. The only outside request is Cloudflare Web Analytics'

@@ -1,7 +1,7 @@
 # Public copy of the Season One evidence pack
 
 This folder is the public copy of the evidence pack, made by `scripts/public_release.py` from the
-research repository at commit `1e7c22e2d0e5`. Two kinds of text were replaced, and nothing
+research repository at commit `8e8549245a24`. Two kinds of text were replaced, and nothing
 else changed:
 
 - the name of the subscription plan the language model was used through ("subscription plan");

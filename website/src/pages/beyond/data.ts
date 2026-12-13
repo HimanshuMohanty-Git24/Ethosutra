@@ -8,7 +8,10 @@ import { type Region, type RunId } from '../../lib/runs';
 export const WORLD_RUNS: RunId[] = ['v3-chronicles-002', 'v3-null-hybrid', 'v3-chronicles-local', 'v3-null-local', 'v3-chronicles-002-contact'];
 export const YEAR_RUNS: RunId[] = ['v3-chronicles-002', 'v3-null-hybrid', 'v3-chronicles-local', 'v3-null-local'];
 export const REGIONS: Region[] = ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'];
-export const BOVI = 'r3-p0011';
+/** A founder of r3 who studied Flammarion's “The Earth” (the edge-of-the-sky plate). */
+export const READER = 'r3-p0003';
+/** A founder of r3 for whom the model was asked eight times (the other-minds exhibit). */
+export const SPECIMEN = 'r3-p0012';
 
 export interface BeyondBundle {
   run: Record<RunId, RunData>;

@@ -72,7 +72,6 @@ const CARD_ALT = {
   timeline: 'The population of six simulated regions over one hundred years, each starting from twenty founders.',
   populations: 'The end population of each of the six peoples in the experiment, with the same region in the neutral world.',
   'hybrid-local': 'The end populations of four worlds with the same founders: two decided with a language model, two with local rules only.',
-  bovi: 'Bovi of region r3: twelve children in one world and none in the other, with the same founders and education.',
   findings: 'Season One findings: how many measures were compatible with chance, the r3 pair, and model-driven against rule-driven worlds.',
   conclusion: 'We created the world, not its destiny.',
 };

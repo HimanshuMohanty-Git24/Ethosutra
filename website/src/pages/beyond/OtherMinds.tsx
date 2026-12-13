@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 import { Claim } from '../../components/Claim';
 import { FLAG, type PeopleIndex, type PersonRow } from '../../lib/data';
 import { ageAt, fmt, stamp, yearOf } from '../../lib/format';
-import { type BeyondBundle, BOVI, usePersonReplies, useSeen } from './data';
+import { type BeyondBundle, SPECIMEN, usePersonReplies, useSeen } from './data';
 
 const TIMES = ['never', 'once', 'twice', 'three times', 'four times', 'five times'];
 
@@ -47,10 +47,11 @@ function Row({ idx, row, label }: { idx: PeopleIndex; row: PersonRow; label: str
 
 export function OtherMinds({ b }: { b: BeyondBundle }) {
   const [ref, near] = useSeen<HTMLDivElement>('700px');
-  const { replies, error } = usePersonReplies('v3-chronicles-002', BOVI, near);
-  const rowE = b.people.exp.rows.find((r) => r[0] === BOVI);
-  const rowN = b.people.hyb.rows.find((r) => r[0] === BOVI);
-  const words = replies?.filter((r) => r.t > 0) ?? [];
+  const { replies, error } = usePersonReplies('v3-chronicles-002', SPECIMEN, near);
+  const rowE = b.people.exp.rows.find((r) => r[0] === SPECIMEN);
+  const rowN = b.people.hyb.rows.find((r) => r[0] === SPECIMEN);
+  const words = replies ?? [];
+  const name = rowE?.[1] ?? 'this founder';
 
   return (
     <div className="b-minds" ref={ref}>
@@ -60,7 +61,7 @@ export function OtherMinds({ b }: { b: BeyondBundle }) {
           {rowE && <Row idx={b.people.exp} row={rowE} label="Experiment · people/index.json" />}
           {rowN && <Row idx={b.people.hyb} row={rowN} label="Neutral world · the same founder" />}
           <p className="micro faint">
-            Recorded <Claim kind="recorded" compact /> · <Link to={`/people/experiment/${BOVI}`}>her full record</Link>
+            Recorded <Claim kind="recorded" compact /> · <Link to={`/people/experiment/${SPECIMEN}`}>her full record</Link>
           </p>
         </div>
         <div className="b-minds-col b-minds-words">
@@ -81,14 +82,14 @@ export function OtherMinds({ b }: { b: BeyondBundle }) {
           )}
           {replies && (
             <p className="micro faint">
-              A model was asked on her behalf {TIMES[replies.length] ?? `${fmt(replies.length)} times`} in a life of {fmt(rowE?.[11])} years. The first answer is shown with Flammarion, above.
+              A model was asked on her behalf {TIMES[replies.length] ?? `${fmt(replies.length)} times`} in a life of {fmt(rowE?.[11])} years.
             </p>
           )}
         </div>
       </div>
       <div className="b-minds-text prose">
         <p>
-          Which of these is Bovi? Between replies, a person in Ethosutra was a few numbers updated by rules. When a model was asked, it read a description of
+          Which of these is {name}? Between replies, a person in Ethosutra was a few numbers updated by rules. When a model was asked, it read a description of
           her situation, her household and her beliefs, and wrote a reflection, beliefs and a policy, which the engine checked and applied. Whether that is
           thinking is the same question asked one level up, of the model.
         </p>

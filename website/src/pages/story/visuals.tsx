@@ -285,25 +285,6 @@ export function ContactRing({ run, labels }: { run: RunData; labels: Record<Regi
   );
 }
 
-/** Twelve children, or none: one dot per recorded child. */
-export function ChildrenBloom({ n, color, label }: { n: number; color: string; label: string }) {
-  return (
-    <svg viewBox="-60 -60 120 120" className="bloom" role="img" aria-label={label}>
-      <circle r={9} fill={color} />
-      {Array.from({ length: n }, (_, i) => {
-        const a = (i / Math.max(1, n)) * Math.PI * 2 - Math.PI / 2;
-        return (
-          <g key={i}>
-            <line x1={0} y1={0} x2={Math.cos(a) * 40} y2={Math.sin(a) * 40} stroke={color} strokeOpacity={0.45} />
-            <circle cx={Math.cos(a) * 40} cy={Math.sin(a) * 40} r={5} fill={color} />
-          </g>
-        );
-      })}
-      {n === 0 && <circle r={40} fill="none" stroke="#a88a5a" strokeOpacity={0.7} strokeDasharray="2 4" />}
-    </svg>
-  );
-}
-
 export function BigNumber({ value, label, color }: { value: number; label: string; color?: string }) {
   return (
     <div className="big-number" style={color ? { ['--c' as string]: color } : undefined}>

@@ -55,17 +55,8 @@
       "og": "hybrid-local"
     },
     {
-      "path": "/bovi",
-      "num": "V",
-      "title": "The Butterfly Effect",
-      "nav": "Bovi",
-      "blurb": "One founder, the same education, two families: twelve children or none.",
-      "description": "Bovi received the same education in two worlds. In one she had twelve children and 123 of the 136 people alive at the end descend from her. In the other she had none.",
-      "og": "bovi"
-    },
-    {
       "path": "/people",
-      "num": "VI",
+      "num": "V",
       "title": "Hall of Individuals",
       "nav": "Individuals",
       "blurb": "Every simulated person ever born, searchable, with their recorded lives.",
@@ -74,7 +65,7 @@
     },
     {
       "path": "/findings",
-      "num": "VII",
+      "num": "VI",
       "title": "Findings",
       "nav": "Findings",
       "blurb": "What Season One established, what it did not, and why.",
@@ -83,7 +74,7 @@
     },
     {
       "path": "/methodology",
-      "num": "VIII",
+      "num": "VII",
       "title": "Method & Integrity",
       "blurb": "Pre-registration, integrity gates, comparison rules and every known defect.",
       "description": "How Ethosutra Season One was designed, pre-registered, checked and limited: runs, integrity gates, comparison rules and the documented resume defect.",
@@ -91,7 +82,7 @@
     },
     {
       "path": "/architecture",
-      "num": "IX",
+      "num": "VIII",
       "title": "Architecture",
       "blurb": "How the world, its people and their minds were built.",
       "description": "An interactive explanation of the Ethosutra engine: deterministic world, adaptive time, demography, policies, the MANAS cognitive router, Laya, the archive and replay.",
@@ -99,7 +90,7 @@
     },
     {
       "path": "/voices",
-      "num": "X",
+      "num": "IX",
       "title": "The Voices",
       "nav": "Voices",
       "blurb": "What the language models wrote when asked to decide for a simulated person, and how often.",
@@ -108,7 +99,7 @@
     },
     {
       "path": "/reproduce",
-      "num": "XI",
+      "num": "X",
       "title": "Reproduction Laboratory",
       "nav": "Lab",
       "blurb": "Replay the recorded history, run your own world, or build with your coding assistant.",
@@ -117,7 +108,7 @@
     },
     {
       "path": "/beyond",
-      "num": "XII",
+      "num": "XI",
       "title": "Beyond the World",
       "nav": "Beyond",
       "blurb": "Creators, observers and the old question of who is watching.",
@@ -126,7 +117,7 @@
     },
     {
       "path": "/archive",
-      "num": "XIII",
+      "num": "XII",
       "title": "Research Archive",
       "blurb": "The documents, datasets, checksums and citation.",
       "description": "The Ethosutra Season One research archive: final report, historical archive, timeline, protocols, architecture decisions, datasets with checksums and a recommended citation.",
@@ -134,7 +125,7 @@
     },
     {
       "path": "/about",
-      "num": "XIV",
+      "num": "XIII",
       "title": "About",
       "blurb": "Ethosutra, HimaBuilds and the making of this archive.",
       "description": "About Ethosutra and HimaBuilds: who made this artificial world, why, and the licences of its code, texts, fonts and data.",

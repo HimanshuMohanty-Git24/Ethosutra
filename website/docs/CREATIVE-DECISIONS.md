@@ -111,3 +111,13 @@ and it is always the archive's own data.**
 - **What is drawn, not recorded, says so.** Sky, sea motion, textures, lighting, relief detail and curves between
   yearly records are labelled as rendering on the page ("How this world is drawn"); nothing between monthly frames is
   invented.
+
+## After v1.0.0: the butterfly effect at region level (2026-12-13)
+
+The Butterfly Effect room (`/bovi`), which told one founder's two lives, was retired; its address now redirects to
+the parallel universes, and the rooms after it were renumbered (14 destinations, 0 and I–XIII; five social cards).
+The record states the butterfly effect best at the level of a people: region r3 read word-for-word identical inputs
+in two worlds and ended with 136 people in one and 40 in the other. Home, the century story's chapter IX, Finding D
+and Beyond now show that pair, and no exhibit gives an individual's age, partnership or number of children as a
+headline. Individual lives remain in the Hall of Individuals, as records. The mentions of Bovi's room above describe
+the editions before this change.

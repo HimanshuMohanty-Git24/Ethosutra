@@ -3,11 +3,11 @@
 import { type ReactNode } from 'react';
 import { Link } from 'react-router';
 import { Claim } from '../../components/Claim';
-import { type Reply, type RunData } from '../../lib/data';
+import { type Reply } from '../../lib/data';
 import { fmt } from '../../lib/format';
 import { RUN_BY_ID } from '../../lib/runs';
 import { ART, ArtFigure, ArtImg, Credit } from './Art';
-import { BOVI, type BeyondBundle, REGIONS, regionRange, usePersonReplies, useStudied, WORLD_RUNS, useSeen } from './data';
+import { READER, type BeyondBundle, REGIONS, regionRange, usePersonReplies, useStudied, WORLD_RUNS, useSeen } from './data';
 import { IndraNet } from './IndraNet';
 
 export function Quote({ children, cite, className = '' }: { children: ReactNode; cite: ReactNode; className?: string }) {
@@ -56,17 +56,14 @@ export function Plates({ b }: { b: BeyondBundle }) {
   const hyb = b.run['v3-null-hybrid'];
   const br = b.run['v3-chronicles-002-contact'];
   const prereg = WORLD_RUNS.filter((r) => RUN_BY_ID[r].preregistered).map((r) => b.run[r]);
-  const bovi = (d: RunData) => d.lineages.find((l) => l.founder === BOVI);
-  const boviExp = bovi(exp);
-  const boviHyb = bovi(hyb);
   const hybEnd = REGIONS.map((r) => hyb.end.population[r] ?? 0);
   const food = regionRange(b.years['v3-chronicles-local'], 'food_reserve_days');
   const raidsLocal = b.run['v3-chronicles-local'].raids.length;
   const raidsModel = exp.raids.length + hyb.raids.length;
 
   const [flamRef, flamNear] = useSeen<HTMLDivElement>('900px');
-  const { passages } = useStudied('v3-chronicles-002', 'r3', BOVI, flamNear);
-  const { replies } = usePersonReplies('v3-chronicles-002', BOVI, flamNear);
+  const { passages } = useStudied('v3-chronicles-002', 'r3', READER, flamNear);
+  const { replies } = usePersonReplies('v3-chronicles-002', READER, flamNear);
   const flam = passages?.filter((p) => p.source === 'flammarion_amateurs') ?? [];
   const earth = flam.find((p) => /^THE EARTH/i.test(p.locator)) ?? flam[0];
   const earthLines = earth ? sentences(earth.text) : [];
@@ -169,11 +166,10 @@ export function Plates({ b }: { b: BeyondBundle }) {
             breaks={
               <>
                 This site uses the word butterfly for another idea. Zhuangzi’s is about transformation; the butterfly effect, named after a 1972 talk by the
-                meteorologist Edward Lorenz, is about small differences that grow. <Link to="/bovi">Bovi</Link> belongs to the second. She was given the same four
-                passages in two worlds. On day 120 a reply in each world founded the same kind of institution; in one it also kept her seeking a partner, in the
-                other it did not. In the first she had {fmt(boviExp?.children)} children, and {fmt(boviExp?.descendants_living_at_end)} of the{' '}
-                {fmt(exp.end.population.r3)} people alive in her region at the end descend from her. In the second she had {boviHyb?.children === 0 ? 'none' : fmt(boviHyb?.children)}. The record
-                shows path dependence, not a single cause: by day 120 the two worlds had already diverged.
+                meteorologist Edward Lorenz, is about small differences that grow. <Link to="/story#butterfly">Region r3</Link> belongs to the second. Its founders
+                were given the same passages in two worlds, word for word, and the model’s replies differed from the first day. Each reply set a policy that the
+                rules carried out for years and children copied. One r3 ended the century with {fmt(exp.end.population.r3)} people, the other with{' '}
+                {fmt(hyb.end.population.r3)}. The record shows path dependence, not a single cause.
               </>
             }
           />
@@ -327,13 +323,13 @@ export function Plates({ b }: { b: BeyondBundle }) {
           </p>
           <p>
             Flammarion is inside Ethosutra too. His <i>Astronomy for Amateurs</i> is one of the three works of the control curriculum, and{' '}
-            {passages ? (WORDS[flam.length] ?? fmt(flam.length)) : '…'} of the four passages Bovi was given to study come from it. One of them:
+            {passages ? (WORDS[flam.length] ?? fmt(flam.length)) : '…'} of the four passages one founder of r3 was given to study come from it. One of them:
           </p>
           {earth && (
             <Quote
               cite={
                 <>
-                  Flammarion, {earth.work}, “{earth.locator.replace(/\s*\|\s*/g, ', ')}”, tr. {earth.translator} ({earth.published}), as studied by Bovi <Claim kind="recorded" compact />
+                  Flammarion, {earth.work}, “{earth.locator.replace(/\s*\|\s*/g, ', ')}”, tr. {earth.translator} ({earth.published}), as studied by that founder <Claim kind="recorded" compact />
                 </>
               }
             >
@@ -346,8 +342,8 @@ export function Plates({ b }: { b: BeyondBundle }) {
                 <p>{day0.reflection}</p>
               </blockquote>
               <figcaption className="micro">
-                Written by a language model on behalf of Bovi, day 0 <Claim kind="recorded" compact /> ·{' '}
-                <Link to={`/people/experiment/${BOVI}`}>her record</Link>
+                Written by a language model on behalf of that founder, day 0 <Claim kind="recorded" compact /> ·{' '}
+                <Link to={`/people/experiment/${READER}`}>her record</Link>
               </figcaption>
             </figure>
           )}

@@ -1,15 +1,15 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Link } from 'react-router';
 import { usePageMeta } from '../components/Layout';
-import { Caveat, ModelQuote, Reveal, useInView } from '../components/Bits';
+import { Caveat, Reveal, useInView } from '../components/Bits';
 import { Claim } from '../components/Claim';
 import { Cite, Evidence } from '../components/Evidence';
 import { BarRows, ChartFrame, DataTable, LegendItem, LineChart, Pyramid } from '../charts/core';
-import { populationSeries, runPath, sum, totalPopulation, useData, type AtlasData, type ConversationsFile, type PeopleIndex, type RunData, type YearsData } from '../lib/data';
+import { populationSeries, runPath, sum, totalPopulation, useData, type AtlasData, type PeopleIndex, type RunData, type YearsData } from '../lib/data';
 import { EXPERIMENT_CURRICULUM, REGION_COLOR, REGIONS, RUN_BY_ID, type Region, type RunId } from '../lib/runs';
 import { cap, fmt, pct, techName } from '../lib/format';
 import { destination } from '../lib/site';
-import { BigNumber, ChildrenBloom, ContactRing, DeathsByDecade, RegionTemplates, TechMatrix, UnitRow, WritingTimeline } from './story/visuals';
+import { BigNumber, ContactRing, DeathsByDecade, RegionTemplates, TechMatrix, UnitRow, WritingTimeline } from './story/visuals';
 import { RiverOfTime } from './story/River';
 import { Chronometer, ScrollDraw, TimeRail, useScrollTime } from './story/Rail';
 import { CHAPTER_TIME } from './story/time';
@@ -125,18 +125,12 @@ export default function Story() {
   const { data: brW } = useData<RunData>(hybW ? runPath(BR, 'run.json') : null);
   const [refYears, years] = useLazy<YearsData>(runPath(EXP, 'years.json'));
   const { data: people } = useData<PeopleIndex>(exp ? runPath(EXP, 'people/index.json') : null);
-  const [refConv, convExp] = useLazy<ConversationsFile>(runPath(EXP, 'conversations.json'));
-  const { data: convHyb } = useData<ConversationsFile>(convExp ? runPath(HYB, 'conversations.json') : null);
   const { data: v2 } = useData<V2>('findings/v2.json');
   const { data: comparison } = useData<{ data: { runs: { run: RunId; regions: Record<Region, Record<string, number | null>> }[] } }>('findings/comparison.json');
 
   const names = useMemo(() => new Map(people?.rows.map((r) => [r[0], r[1]]) ?? []), [people]);
   const firstBirth = useMemo(() => people?.rows.filter((r) => r[4] > 0).sort((a, b) => a[4] - b[4])[0], [people]);
   const firstDeath = useMemo(() => people?.rows.filter((r) => r[5] !== null).sort((a, b) => (a[5] ?? 0) - (b[5] ?? 0))[0], [people]);
-  const bovi = useMemo(() => {
-    const pick = (c?: ConversationsFile) => c?.replies.find((r) => r.person === 'r3-p0011' && r.t === 120);
-    return { exp: pick(convExp), hyb: pick(convHyb) };
-  }, [convExp, convHyb]);
 
   const policyRows = useMemo(() => {
     if (!comparison) return [];
@@ -579,65 +573,53 @@ export default function Story() {
           </Chapter>
 
           {/* IX ----------------------------------------------------------------- */}
-          <Chapter id="butterfly" num="IX" kicker="The butterfly effect" title={<>Bovi, twice.</>} tone="parchment">
-            <div ref={refConv}>
+          <Chapter id="butterfly" num="IX" kicker="The butterfly effect" title={<>One region, twice.</>}>
+            <div>
               <p className="lead prose">
-                Bovi was one of r3’s twenty founders. In both worlds she read the same four
-                passages of astronomy, so the model’s first inputs were word for word the same; its replies were worded
-                differently from the first day, as a sampled model’s are. On day 120 it was asked about founding her community’s first
-                institution, and its reply also restated her own aims. This time the difference mattered.
+                Region r3 studied the control curriculum in both model-driven worlds. Its twenty founders read the same passages
+                of astronomy, so the model’s first inputs were word for word the same; its replies were worded differently from
+                the first day, as a sampled model’s are. Each reply set a policy, the rules carried the policies out for years, and
+                children copied their elders. By the end, r3 had {exp ? exp.end.population.r3 : '…'} people in one world and{' '}
+                {hyb ? hyb.end.population.r3 : '…'} in the other.
               </p>
-              <div className="twin-lives">
-                <div className="life">
-                  <p className="eyebrow plain">
-                    <span className="dot" style={{ background: RUN_BY_ID[EXP].color }} /> The experiment · day 120
-                  </p>
-                  {bovi.exp ? (
-                    <ModelQuote id={bovi.exp.id} who="Bovi, r3" tier={bovi.exp.tier} run={EXP} seq={bovi.exp.seq}>
-                      {bovi.exp.reflection}
-                    </ModelQuote>
-                  ) : (
-                    <div className="ph short" />
-                  )}
-                  <p className="policy-line">
-                    Seeks a partner: <b>{String(bovi.exp?.policy.seek_partner ?? '…')}</b>
-                  </p>
-                  <ChildrenBloom n={12} color={REGION_COLOR.r3} label="Twelve children" />
-                  <p className="life-outcome">
-                    <b>Twelve children</b> with two partners. 237 descendants were born, and 123 of the 136 people alive at the
-                    end descend from her.
-                  </p>
-                </div>
-                <div className="life">
-                  <p className="eyebrow plain">
-                    <span className="dot" style={{ background: RUN_BY_ID[HYB].color }} /> The neutral world · day 120
-                  </p>
-                  {bovi.hyb ? (
-                    <ModelQuote id={bovi.hyb.id} who="Bovi, r3" tier={bovi.hyb.tier} run={HYB} seq={bovi.hyb.seq}>
-                      {bovi.hyb.reflection}
-                    </ModelQuote>
-                  ) : (
-                    <div className="ph short" />
-                  )}
-                  <p className="policy-line">
-                    Seeks a partner: <b>{String(bovi.hyb?.policy.seek_partner ?? '…')}</b>
-                  </p>
-                  <ChildrenBloom n={0} color={REGION_COLOR.r3} label="No children" />
-                  <p className="life-outcome">
-                    <b>No children.</b> She learned numeracy in year 17, never formed a union, and died at 92 in year 77. Her
-                    region ended with 40 people.
-                  </p>
-                </div>
-              </div>
+              {exp && hyb ? (
+                <ChartFrame
+                  title="Region r3 in the two model-driven worlds"
+                  sub="Population by year. The same founders, land, shocks and curriculum in both; only the model’s sampled replies, and everything that followed from them, differed."
+                  claim={<Claim kind="recorded" compact />}
+                  legend={
+                    <>
+                      {([EXP, HYB] as RunId[]).map((id) => (
+                        <LegendItem key={id} color={RUN_BY_ID[id].color} dash={RUN_BY_ID[id].dash !== 'none'} label={`${RUN_BY_ID[id].code} ${RUN_BY_ID[id].title}`} />
+                      ))}
+                    </>
+                  }
+                >
+                  <ScrollDraw>
+                    <LineChart
+                      label="Population of region r3 by year in the experiment and in the neutral world"
+                      x={YEARS}
+                      height={260}
+                      series={([EXP, HYB] as RunId[]).map((id) => {
+                        const run = id === EXP ? exp : hyb;
+                        return { id, label: RUN_BY_ID[id].code, color: RUN_BY_ID[id].color, dash: RUN_BY_ID[id].dash, values: populationSeries(run, 'r3') };
+                      })}
+                      xTicks={[0, 20, 40, 60, 80, 100]}
+                    />
+                  </ScrollDraw>
+                </ChartFrame>
+              ) : (
+                <div className="ph" />
+              )}
               <Caveat title="Path dependence, not a single cause">
                 <p>
-                  Identical beginnings met the model’s randomness and drew two different answers. One answer did not by itself
-                  decide r3’s fate: from that day the two histories drew different random numbers everywhere. What the pair
+                  Identical beginnings met the model’s randomness and drew different answers from the first day on. No single
+                  answer decided r3’s fate: from then on the two histories drew different random numbers everywhere. What the pair
                   shows is how far one world can drift from another when nothing in its inputs has changed.
                 </p>
               </Caveat>
-              <Link to="/bovi" className="btn">
-                Follow both lives in full <span className="arrow">→</span>
+              <Link to="/universes" className="btn">
+                Compare the two worlds side by side <span className="arrow">→</span>
               </Link>
             </div>
           </Chapter>

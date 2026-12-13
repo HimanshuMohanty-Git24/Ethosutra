@@ -2,7 +2,7 @@
 //   PopulationFields  one dot per person alive, year by year, in three worlds that began with the same 120 founders
 //   MeasureGrid       the fifteen pre-registered measures: 13 compatible with chance, 2 not reproduced
 //   DecidingCard      the C5 contrast: the same curricula decided by the model or by local rules
-//   BoviCard          one founder's two recorded families
+//   R3PairCard        region r3 at the end of two worlds that gave it identical inputs
 //   SaidDidCard       the blinded observer: what founders said against what they did
 
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -495,49 +495,41 @@ export function DecidingCard({ con }: { con: ContrastsFile }) {
   );
 }
 
-// ------------------------------------------------------------------------------------------------ Bovi
-export function BoviCard({ exp, hyb }: { exp: RunData; hyb: RunData }) {
-  const le = exp.lineages.find((l) => l.founder === 'r3-p0011');
-  const lh = hyb.lineages.find((l) => l.founder === 'r3-p0011');
-  if (!le || !lh) return null;
-  const kids = (n: number) =>
-    Array.from({ length: n }, (_, i) => {
-      const a = -Math.PI / 2 + ((i + 0.5) / Math.max(n, 1)) * Math.PI * 2;
-      return <circle key={i} cx={30 + Math.cos(a) * 19} cy={30 + Math.sin(a) * 19} r={3} fill={REGION_COLOR.r3} />;
-    });
+// ------------------------------------------------------------------------------------------------ the r3 pair
+export function R3PairCard({ exp, hyb }: { exp: RunData; hyb: RunData }) {
+  const e = exp.end.population.r3;
+  const h = hyb.end.population.r3;
+  const max = Math.max(e, h, 1);
+  const disc = (n: number, dashed: boolean) => (
+    <circle cx={30} cy={30} r={Math.max(2, 22 * Math.sqrt(n / max))} fill={dashed ? 'none' : REGION_COLOR.r3} fillOpacity={0.85} stroke={REGION_COLOR.r3} strokeDasharray={dashed ? '2 3' : undefined} />
+  );
   return (
-    <div className="fo-card bovi-card">
+    <div className="fo-card r3-card">
       <p className="fo-card-kicker mono">Finding D · the r3 pair</p>
-      <p className="fo-card-title">One founder, the same inputs, two families.</p>
+      <p className="fo-card-title">One region, the same inputs, two histories.</p>
       <div className="bc-pair">
         <figure>
-          <svg viewBox="0 0 60 60" role="img" aria-label={`The experiment: Bovi had ${le.children} children`}>
-            <circle cx={30} cy={30} r={19} fill="none" stroke="var(--line)" />
-            {kids(le.children)}
-            <circle cx={30} cy={30} r={5} fill="var(--ivory)" />
+          <svg viewBox="0 0 60 60" role="img" aria-label={`The experiment: region r3 ended with ${fmt(e)} people`}>
+            {disc(e, false)}
           </svg>
           <figcaption>
-            <b>{le.children} children</b>
-            <span className="micro muted">
-              {fmt(le.descendants_born)} descendants · {fmt(le.descendants_living_at_end)} of r3’s {fmt(exp.end.population.r3)} alive at the end
-            </span>
+            <b>{fmt(e)} people</b>
+            <span className="micro muted">r3 at the end of the century</span>
             <span className="micro faint">the experiment</span>
           </figcaption>
         </figure>
         <figure>
-          <svg viewBox="0 0 60 60" role="img" aria-label={`The neutral world: Bovi had ${lh.children === 0 ? 'no' : lh.children} children`}>
-            <circle cx={30} cy={30} r={19} fill="none" stroke="var(--line)" strokeDasharray="2 3" />
-            {kids(lh.children)}
-            <circle cx={30} cy={30} r={5} fill="var(--ivory)" />
+          <svg viewBox="0 0 60 60" role="img" aria-label={`The neutral world: region r3 ended with ${fmt(h)} people`}>
+            {disc(h, true)}
           </svg>
           <figcaption>
-            <b>{lh.children === 0 ? 'No children' : `${lh.children} children`}</b>
-            <span className="micro muted">r3 ended with {fmt(hyb.end.population.r3)}</span>
+            <b>{fmt(h)} people</b>
+            <span className="micro muted">r3 at the end of the century</span>
             <span className="micro faint">the neutral world</span>
           </figcaption>
         </figure>
       </div>
-      <p className="micro muted">Path dependence, not a single cause: the two histories differed in many replies from the first day.</p>
+      <p className="micro muted">Path dependence, not a single cause: the model’s replies differed from the first day, and the two histories drew different random numbers from then on.</p>
       <a href="#d" className="small">
         Finding D →
       </a>

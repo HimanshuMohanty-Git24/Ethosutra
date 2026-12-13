@@ -14,8 +14,8 @@ test('findings: the opening shows the three endings and the fifteen measures', a
   await deaths.click();
   await expect(deaths).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('region', { name: 'Measure: Deaths' })).toContainText('not reproduced by the neutral world');
-  await expect(page.locator('.bovi-card')).toContainText('12 children');
-  await expect(page.locator('.bovi-card')).toContainText('No children');
+  await expect(page.locator('.r3-card')).toContainText('136 people');
+  await expect(page.locator('.r3-card')).toContainText('40 people');
   expect(problems, problems.join('\n')).toEqual([]);
 });
 

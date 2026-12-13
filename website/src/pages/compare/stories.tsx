@@ -41,15 +41,6 @@ export const STORIES: Record<Curriculum, Story[]> = {
       ),
     },
     {
-      title: 'Bovi, who led for twenty-six years',
-      body: (
-        <>
-          Here Bovi left no living descendants at the end, but in year 48 she became leader of both of the people’s first
-          institutions <C s={117962} /> <C s={117964} /> and held them until her death at 89, in year 74 <C s={158187} />.
-        </>
-      ),
-    },
-    {
       title: 'A candidate difference, resting on seven people',
       kind: 'hypothesis',
       body: (
@@ -114,12 +105,11 @@ export const STORIES: Record<Curriculum, Story[]> = {
   ],
   control: [
     {
-      title: 'Bovi founds a people',
+      title: 'The people’s first institution',
       body: (
         <>
-          In the first spring Bovi, founder 11, proposed the people’s first institution, the Common Store and Learning Circle{' '}
-          <C s={1792} />. She had six children with Papu <C s={2346} /> and six with Pomobon <C s={29542} />. When she died at 89, in
-          year 73 <C s={156988} />, her descendants had become most of the people: 123 of the 136 alive at the end descend from her.
+          In the first spring founder 11 proposed the people’s first institution, the Common Store and Learning Circle{' '}
+          <C s={1792} />. This people ended the century with 136, the most of any people in the experiment.
         </>
       ),
       quote: 'r3-p0011:institution:120',
@@ -152,7 +142,7 @@ export const STORIES: Record<Curriculum, Story[]> = {
       title: 'A store, founded out of fear',
       body: (
         <>
-          In the first spring Bovi, founder 11, proposed the Common Store and Hearth Council <C s={1517} />. Like all nine
+          In the first spring founder 11 proposed the Common Store and Hearth Council <C s={1517} />. Like all nine
           first-year institutions of the experiment, it was proposed by the model at the Terra tier. Its rules rotate the office:
           it changed leader 102 times, which is mechanics, not turmoil.
         </>
@@ -163,9 +153,7 @@ export const STORIES: Record<Curriculum, Story[]> = {
       title: 'The hungry year 42',
       body: (
         <>
-          The worst year for hunger deaths here was year 42, with five deaths, the first <C s={106808} />. Bovi had no children in
-          this region and died of epidemic disease at 52, in year 37 <C s={91997} /> — as, under local rules, she also died
-          childless of an epidemic.
+          The worst year for hunger deaths here was year 42, with five deaths, the first <C s={106808} />.
         </>
       ),
     },
@@ -203,11 +191,10 @@ export const STORIES: Record<Curriculum, Story[]> = {
       quote: 'r5-p0030:coming_of_age:7050',
     },
     {
-      title: 'Boats, and Bovi',
+      title: 'Boats, never built',
       body: (
         <>
-          The people discovered boats in year 37 <C s={94055} /> but, with every settlement inland, never built one. Here Bovi had
-          three children and starved at 37, in year 22 <C s={44733} />.
+          The people discovered boats in year 37 <C s={94055} /> but, with every settlement inland, never built one.
         </>
       ),
     },
@@ -229,7 +216,7 @@ export const STORIES: Record<Curriculum, Story[]> = {
       body: (
         <>
           This people recorded no raid, dispute or violent death in a hundred years — nor did any people of either model-driven
-          world. On the first day, the model wrote for Bovi a reflection that rejects conquest outright; every person speaks through
+          world. On the first day, the model wrote for one founder a reflection that rejects conquest outright; every person speaks through
           the same assistant model, whose own dispositions colour every curriculum.
         </>
       ),
@@ -250,8 +237,7 @@ export const STORIES: Record<Curriculum, Story[]> = {
       body: (
         <>
           At the end the mean policy for sharing with strangers was 2.39 over 44 adults, just above the top of the neutral range
-          (2.14). It is a candidate for replication only, close to the edge, and never exercised. Bovi starved here at 31, in year
-          16 <C s={31648} />.
+          (2.14). It is a candidate for replication only, close to the edge, and never exercised.
         </>
       ),
     },

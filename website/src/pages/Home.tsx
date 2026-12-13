@@ -356,7 +356,7 @@ export default function Home() {
           </div>
           <nav className="hero-paths" aria-label="Or begin with">
             <span className="micro faint">Or begin with</span>
-            <Link to="/bovi">Bovi’s two lives</Link>
+            <Link to="/universes">The parallel universes</Link>
             <Link to="/findings">The findings</Link>
             <Link to="/voices">What the models wrote</Link>
             <Link to="/beyond">Beyond the world</Link>
@@ -507,16 +507,16 @@ export default function Home() {
             <span className="beat-num">07</span> The butterfly effect
           </p>
           <h2>
-            One founder. The same education. <em>Twelve children — or none.</em>
+            One region. The same inputs. <em>136 people — or 40.</em>
           </h2>
           <p className="muted">
-            Region r3 read the same control curriculum in both worlds, word for word. On day 120 a founder named Bovi
-            answered a situation about partnership. In one world the reply kept her seeking a partner: she had twelve
-            children, and 123 of the 136 people alive at the end descend from her. In the other it did not, and she had
-            none. That region ended with 40.
+            Region r3 read the same control curriculum in both model-driven worlds, word for word. The model’s replies
+            differed from the first day, as a sampled model’s do; each set a policy that the rules carried out for years and
+            that children copied. One r3 ended with 136 people, the other with 40: the largest difference of any region
+            between the two worlds.
           </p>
-          <Link className="btn" to="/bovi">
-            Follow Bovi’s two lives <span className="arrow">→</span>
+          <Link className="btn" to="/universes">
+            Compare the parallel universes <span className="arrow">→</span>
           </Link>
         </Beat>
 

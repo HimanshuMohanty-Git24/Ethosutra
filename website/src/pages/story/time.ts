@@ -6,7 +6,7 @@ import type { PeopleIndex, RunData } from '../../lib/data';
 import { REGIONS, type Region } from '../../lib/runs';
 import { DAYS_PER_YEAR, techName, yearOf } from '../../lib/format';
 
-export type MilestoneKind = 'origin' | 'people' | 'institution' | 'discovery' | 'writing' | 'branch' | 'bovi' | 'end';
+export type MilestoneKind = 'origin' | 'people' | 'institution' | 'discovery' | 'writing' | 'branch' | 'end';
 
 export interface Milestone {
   /** position on the year axis (day / 360) */
@@ -49,9 +49,8 @@ export function hardship(run: RunData): HardshipMark[] {
   return [...shocks, ...epi].sort((a, b) => a.x - b.x);
 }
 
-/** The recorded milestones of a run, in time order. `people` adds the first birth, the first death, the last founder and
- * the twelve children of r3's Bovi (experiment only, where she had them). */
-export function milestones(run: RunData, people?: PeopleIndex, opts: { bovi?: boolean; branchAt?: number | null } = {}): Milestone[] {
+/** The recorded milestones of a run, in time order. `people` adds the first birth, the first death and the last founder. */
+export function milestones(run: RunData, people?: PeopleIndex, opts: { branchAt?: number | null } = {}): Milestone[] {
   const out: Milestone[] = [];
   const total = (i: number) => REGIONS.reduce((s, r) => s + (i === 100 ? run.end.population[r] : (run.annual.summary[r].population[i - 1] ?? 0)), 0);
 
@@ -78,16 +77,6 @@ export function milestones(run: RunData, people?: PeopleIndex, opts: { bovi?: bo
     const last = founders[0];
     if (last && last[5] !== null && founders.length === rows.filter((r) => r[3] === 0).length)
       out.push({ x: at(last[5]), year: yearOf(last[5]), kind: 'people', label: `Year ${yearOf(last[5])} · the last of the 120 founders dies`, detail: `${last[1]} of ${last[0].slice(0, 2)}, aged ${last[11]}`, region: last[0].slice(0, 2) as Region, major: true });
-    if (opts.bovi) {
-      const kids = rows.filter((r) => r[7] === 'r3-p0011' || r[8] === 'r3-p0011').sort((a, b) => a[4] - b[4]);
-      if (kids.length) {
-        out.push({ x: at(kids[0]![4]), year: yearOf(kids[0]![4]), kind: 'bovi', label: `Year ${yearOf(kids[0]![4])} · Bovi of r3 has her first child, ${kids[0]![1]}`, region: 'r3', major: true });
-        const lastKid = kids[kids.length - 1]!;
-        if (kids.length > 1) out.push({ x: at(lastKid[4]), year: yearOf(lastKid[4]), kind: 'bovi', label: `Year ${yearOf(lastKid[4])} · her ${kids.length === 12 ? 'twelfth' : `${kids.length}th`} and last child, ${lastKid[1]}`, region: 'r3' });
-      }
-      const bovi = rows.find((r) => r[0] === 'r3-p0011');
-      if (bovi && bovi[5] !== null) out.push({ x: at(bovi[5]), year: yearOf(bovi[5]), kind: 'bovi', label: `Year ${yearOf(bovi[5])} · Bovi of r3 dies at ${bovi[11]}`, region: 'r3' });
-    }
   }
 
   // the first time each technology was learned anywhere in this world
@@ -134,7 +123,7 @@ export const CHAPTER_TIME: ChapterTime[] = [
   { id: 'contact', from: 59, to: 100, world: 'branch', note: 'The exploratory branch, copied from the experiment' },
   { id: 'later', from: 100, to: 100, world: 'experiment', note: 'The end state' },
   { id: 'parallel', from: 0, to: 100, world: 'neutral', note: 'The neutral world, the same century again' },
-  { id: 'butterfly', from: 0, to: 73, world: 'experiment', note: 'Bovi of r3, from arrival to her death' },
+  { id: 'butterfly', from: 0, to: 100, world: 'experiment', note: 'Region r3 over the century' },
   { id: 'intelligence', from: 0, to: 100, world: 'all', note: 'Four pre-registered worlds' },
   { id: 'learned', from: 100, to: 100, world: 'all', note: 'After the century' },
 ];

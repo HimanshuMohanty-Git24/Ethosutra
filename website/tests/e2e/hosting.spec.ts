@@ -8,7 +8,7 @@ import { scrollThrough, watchConsole } from './helpers';
 const HEADERS = readFileSync(join(import.meta.dirname, '../../public/_headers'), 'utf8');
 const CSP = /Content-Security-Policy:\s*(.+)/.exec(HEADERS)?.[1]?.trim() ?? '';
 
-const ROOMS = ['/', '/story', '/atlas', '/civilizations', '/civilizations/stoic', '/universes', '/bovi', '/people', '/people/experiment/r3-p0011', '/findings', '/methodology', '/architecture', '/voices', '/reproduce', '/beyond', '/archive', '/about', '/atlas?nowebgl=1', '/?nowebgl=1'];
+const ROOMS = ['/', '/story', '/atlas', '/civilizations', '/civilizations/stoic', '/universes', '/people', '/people/experiment/r3-p0011', '/findings', '/methodology', '/architecture', '/voices', '/reproduce', '/beyond', '/archive', '/about', '/atlas?nowebgl=1', '/?nowebgl=1'];
 
 test.describe('under the production Content Security Policy', () => {
   test.skip(({ isMobile }) => isMobile, 'the policy does not depend on the screen');
@@ -47,6 +47,15 @@ test.describe('under the production Content Security Policy', () => {
     await expect(page.locator('main')).not.toContainText('could not be opened');
     expect(problems).toEqual([]);
   });
+});
+
+test('the retired Butterfly Effect room redirects permanently to the parallel universes', () => {
+  // Cloudflare Pages reads public/_redirects; `vite preview` does not, so the rule is checked as written.
+  const rules = readFileSync(join(import.meta.dirname, '../../public/_redirects'), 'utf8')
+    .split('\n')
+    .filter((l) => l.trim() && !l.startsWith('#'))
+    .map((l) => l.trim().split(/\s+/));
+  for (const from of ['/bovi', '/bovi/']) expect(rules).toContainEqual([from, '/universes/', '301']);
 });
 
 test('a room that fails to load shows the museum’s error room, with its navigation intact', async ({ page }) => {
