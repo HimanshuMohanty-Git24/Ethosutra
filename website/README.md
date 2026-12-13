@@ -52,7 +52,8 @@ A unit test fails if the compiled validator is stale.
 
 ## Configuration
 
-No domain or repository URL is hard-coded. Set these only when you know them:
+The site's public address and repository URL are set in one place, `site.url` and `site.repository` in
+`src/lib/site-meta.json`, and stay empty until they are known. The variables below override them for one build:
 
 | Variable | Effect |
 |---|---|

@@ -12,7 +12,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const meta = JSON.parse(readFileSync(join(root, 'src/lib/site-meta.json'), 'utf8'));
 const base = (process.env.ETHOSUTRA_BASE ?? '/').replace(/\/?$/, '/');
-const site = (process.env.ETHOSUTRA_SITE_URL ?? '').replace(/\/$/, '');
+const site = (process.env.ETHOSUTRA_SITE_URL || meta.site.url || '').replace(/\/$/, '');
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const template = readFileSync(join(dist, 'index.html'), 'utf8');

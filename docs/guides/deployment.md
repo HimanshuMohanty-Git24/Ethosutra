@@ -23,7 +23,7 @@ Each push to `main` builds and deploys the site; pull requests get preview deplo
    | Build command | `npm run build` |
    | Build output directory | `dist` |
    | Root directory (advanced) → Path | `website` |
-   | Environment variable `ETHOSUTRA_SITE_URL` | the production URL, e.g. `https://ethosutra.pages.dev` (enables canonical links, absolute Open Graph URLs and `sitemap.xml`) |
+   | Environment variables | none needed: the production URL is committed as `site.url` in `website/src/lib/site-meta.json` (canonical links, absolute Open Graph URLs and `sitemap.xml` follow it). `ETHOSUTRA_SITE_URL` overrides it for one build |
 
    Node.js is pinned by `website/.nvmrc`, which Pages reads from the root directory. `npm ci` runs automatically
    because `website/package-lock.json` is present.
@@ -41,7 +41,8 @@ with `not_found_handling = "404-page"`, but this guide covers Pages.)
   which is why the dynamic routes are listed explicitly.
 - `website/public/_headers`: security headers (a Content Security Policy that allows only the site's own scripts,
   styles, fonts, images, data and WebGL workers; `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`,
-  framing protection) and caching (`/assets/*` is content-hashed and immutable).
+  framing protection) and caching (the content-hashed files directly under `/assets/` are immutable for a year;
+  `/data/*` and the credits register revalidate after an hour).
 
 ### Free-plan limits and this site
 

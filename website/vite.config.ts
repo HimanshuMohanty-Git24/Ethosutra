@@ -1,15 +1,18 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import { readFileSync } from 'node:fs';
 
 // The public URL base is configurable for static hosting under a sub-path (e.g. GitHub Pages):
 //   ETHOSUTRA_BASE=/ethosutra/ npm run build
-// No domain is hard-coded anywhere; canonical URLs are emitted only when ETHOSUTRA_SITE_URL is set.
+// The public addresses come from ETHOSUTRA_SITE_URL / ETHOSUTRA_REPO_URL, else from site.url / site.repository in
+// src/lib/site-meta.json (empty until known); canonical URLs and repository links appear only once one is set.
 const base = process.env.ETHOSUTRA_BASE ?? '/';
 
 // The page code reads public URLs from VITE_-prefixed variables; accept the ETHOSUTRA_ names used by the build scripts.
-process.env.VITE_ETHOSUTRA_SITE_URL ??= process.env.ETHOSUTRA_SITE_URL ?? '';
-process.env.VITE_ETHOSUTRA_REPO_URL ??= process.env.ETHOSUTRA_REPO_URL ?? '';
+const meta = JSON.parse(readFileSync(new URL('./src/lib/site-meta.json', import.meta.url), 'utf8')) as { site: { url?: string; repository?: string } };
+process.env.VITE_ETHOSUTRA_SITE_URL ||= process.env.ETHOSUTRA_SITE_URL || meta.site.url || '';
+process.env.VITE_ETHOSUTRA_REPO_URL ||= process.env.ETHOSUTRA_REPO_URL || meta.site.repository || '';
 
 export default defineConfig({
   base,
