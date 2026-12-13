@@ -6,7 +6,8 @@ they are listed where they happened and are never changed afterwards.
 
 ## [1.0.0] — 2026-12-13 — Season One: Genesis
 
-The first public release: the engine, the recorded results of Season One, and the public website.
+The first public release: the engine, the recorded results of Season One, and the public website, The Living
+Archive, at https://ethosutra.pages.dev. Release report: [docs/release/release-report.md](docs/release/release-report.md).
 
 ### Research (recorded 2026-12-09 → 2026-12-11; unchanged in this release)
 

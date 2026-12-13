@@ -36,7 +36,7 @@ One warning applies everywhere. When I quote a simulated person, I am quoting wh
 
 ![The home page of the Ethosutra website, a dark page introducing Season One.](../media/screenshots/home.webp)
 
-*The Season One website, an exhibition of the recorded worlds: {{SITE_URL}}*
+*The Season One website, an exhibition of the recorded worlds: https://ethosutra.pages.dev*
 
 ## 2. Creating artificial individuals
 
@@ -96,7 +96,7 @@ All of it ran on one Windows laptop with 15.7 GB of memory; the experiment took 
 
 ![The atlas page of the Ethosutra website, showing the six regions of the world.](../media/screenshots/atlas.webp)
 
-*The atlas on the website; its landscapes are an artistic rendering of the recorded terrain: {{SITE_URL}}/atlas*
+*The atlas on the website; its landscapes are an artistic rendering of the recorded terrain: https://ethosutra.pages.dev/atlas*
 
 ## 5. The unexpected civilizations
 
@@ -144,7 +144,7 @@ What survives? Three values met all three pre-registered conditions for a candid
 
 ![The findings page of the Ethosutra website, listing the pre-registered comparisons.](../media/screenshots/findings.webp)
 
-*Every comparison, including the ones that found nothing: {{SITE_URL}}/findings*
+*Every comparison, including the ones that found nothing: https://ethosutra.pages.dev/findings*
 
 ## 7. The intelligence paradox
 
@@ -182,7 +182,7 @@ What it does show is how sampling enters history: a reply sets a policy, rules c
 
 ![The Bovi page of the Ethosutra website, comparing her two lives side by side.](../media/screenshots/bovi.webp)
 
-*Bovi's two lives, cited event by event: {{SITE_URL}}/bovi*
+*Bovi's two lives, cited event by event: https://ethosutra.pages.dev/bovi*
 
 ## 9. What this means for philosophy
 
@@ -221,11 +221,11 @@ What it is not: AGI. It says nothing about consciousness; these agents have no e
 
 Season One is open. The code (engine, cognition, gateway and website) is under the Apache License 2.0 at [github.com/HimanshuMohanty-Git24/Ethosutra](https://github.com/HimanshuMohanty-Git24/Ethosutra), with the protocols, the reports, the evidence pack behind every number here, and a historical archive in which every fact cites the event that records it. The raw SQLite archives (about 1.5 GB) are not in this release; they are kept with checksums, and the published data records their hashes. Laya's weights come from their publisher.
 
-The website is at {{SITE_URL}}: Bovi's two lives at {{SITE_URL}}/bovi, every comparison at {{SITE_URL}}/findings, and how to run your own world at {{SITE_URL}}/reproduce. A world on local rules needs no model and no account. A world run with your own model client is a new experiment, not a reproduction of mine.
+The website is at https://ethosutra.pages.dev: Bovi's two lives at https://ethosutra.pages.dev/bovi, every comparison at https://ethosutra.pages.dev/findings, and how to run your own world at https://ethosutra.pages.dev/reproduce. A world on local rules needs no model and no account. A world run with your own model client is a new experiment, not a reproduction of mine.
 
 ![The reproduce page of the Ethosutra website, with step-by-step instructions and commands.](../media/screenshots/reproduce.webp)
 
-*Run your own world: {{SITE_URL}}/reproduce*
+*Run your own world: https://ethosutra.pages.dev/reproduce*
 
 What comes next is more worlds: several neutral worlds or seeds, so that chance has a distribution rather than a single draw. Only then can anyone say whether a curriculum changed a society's history.
 

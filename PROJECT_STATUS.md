@@ -1,8 +1,40 @@
 # PROJECT_STATUS — Ethosutra
 
-_Last updated: 2026-12-12 (public website, second edition, local only)._
+_Last updated: 2026-12-13 (v1.0.0 — Season One: Genesis released; repository private for now)._
 
 ## Current milestone
+
+**v1.0.0 — Season One: Genesis is released (2026-12-13).** Report: [docs/release/release-report.md](docs/release/release-report.md).
+
+- **Website:** https://ethosutra.pages.dev, a Cloudflare Pages project named `ethosutra` on the project's
+  Cloudflare account, deployed by Direct Upload with Wrangler from the public repository's `v1.0.0` tag
+  ([docs/guides/deployment.md](docs/guides/deployment.md)).
+- **Repository:** https://github.com/HimanshuMohanty-Git24/Ethosutra, **private for now**. Its history is fresh: it
+  is exported from this research repository by `scripts/public_release.py` ([provenance](docs/release/provenance.md)).
+  Release `v1.0.0` carries the evidence pack, the built website and their checksums. CI (Python on Linux and
+  Windows, website build) passes.
+- **Article:** [docs/article/](docs/article/medium-article.md), ready for Medium; not yet published.
+- **Research is unchanged.** No archive, protocol, decision, finding or event was altered, and no simulation or model
+  request was run during the release. The research tag `season-one` is untouched.
+
+### Still to do (owner)
+
+1. Make the GitHub repository public when ready. Then set `site.repository` in `website/src/lib/site-meta.json` to the
+   repository URL, export, push and redeploy, so the site's source paths become links.
+2. Publish the article on Medium (`docs/article/publication-notes.md`) and add its URL to the README and the site.
+3. Review Dependabot's pull requests.
+
+### Resume: releasing a change
+
+1. Commit in this research repository.
+2. Run `uv run python scripts/public_release.py --out <public checkout>`, then review, commit and push there.
+3. Build `website/` from a clean clone of the public commit, then deploy with
+   `wrangler pages deploy dist --project-name ethosutra --branch main --commit-hash <sha>`. Set
+   `CLOUDFLARE_ACCOUNT_ID` to the project's account, and use the separate Wrangler login (`XDG_CONFIG_HOME`) kept
+   for this project.
+4. Check the live routes and headers ([deployment guide](docs/guides/deployment.md#checking-a-deployment)).
+
+## Previous milestone
 
 **The website's second edition is built and runs locally (2026-12-12). Not published or deployed.**
 - **What changed.** The first edition, below, was reworked into an exhibition with 15 rooms. Each room now opens with its

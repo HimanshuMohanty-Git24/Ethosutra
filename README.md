@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="{{SITE_URL}}"><b>Website</b></a> ·
+  <a href="https://ethosutra.pages.dev"><b>Website</b></a> ·
   <a href="docs/article/medium-article.md"><b>Research article</b></a> ·
   <a href="research/season-one/final-report.md"><b>Findings</b></a> ·
   <a href="#quickstart"><b>Quickstart</b></a> ·

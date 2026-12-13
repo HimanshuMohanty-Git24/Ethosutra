@@ -19,6 +19,7 @@ version: 1.0.0
 date-released: 2026-12-13
 license: Apache-2.0
 repository-code: "https://github.com/HimanshuMohanty-Git24/Ethosutra"
+url: "https://ethosutra.pages.dev"
 keywords:
   - artificial life
   - agent-based modeling

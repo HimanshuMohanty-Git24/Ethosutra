@@ -2,8 +2,9 @@
 
 The website (`website/`) is a static build: HTML, JavaScript, fonts, textures and JSON datasets. It needs no server
 code, no database, no environment secrets and no access to the run archives, because every dataset it reads is
-committed under `website/public/data/`. Any static host works; the project's own deployment uses **Cloudflare
-Pages** with Git integration. Facts below were checked against Cloudflare's documentation on 2026-12-13.
+committed under `website/public/data/`. Any static host works. The project's own site, https://ethosutra.pages.dev,
+is a **Cloudflare Pages** project deployed by Direct Upload with Wrangler (below); Git integration is documented
+first because it suits a fork best. Facts below were checked against Cloudflare's documentation on 2026-12-13.
 
 ## Cloudflare Pages (Git integration)
 
@@ -67,19 +68,30 @@ curl -sI https://<your-site>/no-such-page             # 404
 Then open every room in a browser (desktop and mobile) and check the console for errors and Content Security Policy
 violations.
 
-## Direct Upload (alternative)
+## Direct Upload (how the project's site is deployed)
 
-If Git integration is not wanted, build locally and upload with Wrangler:
+Build from a clean checkout of the commit being released, then upload with Wrangler:
 
 ```bash
 cd website
-ETHOSUTRA_SITE_URL=https://<your-site> npm run build
-npx wrangler pages project create ethosutra --production-branch main
-npx wrangler pages deploy dist --project-name ethosutra --branch main --commit-hash "$(git rev-parse HEAD)"
+npm ci && npm run build          # the site URL comes from src/lib/site-meta.json
+npx wrangler pages project create ethosutra --production-branch main    # once
+npx wrangler pages deploy dist --project-name ethosutra --branch main \
+  --commit-hash "$(git rev-parse HEAD)" --commit-dirty=false
 ```
 
-When the signed-in Cloudflare user belongs to several accounts, set `CLOUDFLARE_ACCOUNT_ID` to the account that
-should own the project, and check it with `npx wrangler whoami` before deploying.
+- **Account.** When the signed-in Cloudflare user belongs to several accounts, set `CLOUDFLARE_ACCOUNT_ID` to the
+  account that should own the project and check it with `npx wrangler whoami` before deploying. A login that only
+  this project uses can be kept apart from other Wrangler logins by setting `XDG_CONFIG_HOME` to a separate folder,
+  and limited to what deploying needs: `wrangler login --scopes account:read user:read pages:write`.
+- **Workers delegation.** Wrangler 4.17x, when it detects that an AI coding agent is running it, turns
+  `pages project create` (and a first `pages deploy`) for a *new* project into a Workers deployment: it adds packages
+  and a `wrangler.jsonc` to the project and deploys a Worker. The hidden `--force` flag on `pages project create`
+  keeps the project on Pages. Once the Pages project exists, later deploys go to Pages without it.
+- **Upload failures.** `Failed to upload files` with `ECONNRESET` or connect timeouts in the log is a network
+  problem; run the deploy again: files already uploaded are skipped.
+- A Direct Upload project cannot later be switched to Git integration; a Git-integrated project would be a new
+  project.
 
 ## Other static hosts
 
