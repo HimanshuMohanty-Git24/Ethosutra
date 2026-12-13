@@ -87,6 +87,12 @@ CI never runs a simulation or calls a model.
 
 - **Recovery point.** Before any change the research repository was tagged `pre-release-2026-12-13` and bundled
   (all refs), and the bundle was verified. The Season One snapshot was not touched.
+- **Archives unchanged.** After the release, the Season One snapshot still verifies (8 of 8 files). Of the 354 run
+  files whose hashes the snapshot recorded, 353 still match byte for byte. The one difference is
+  `v3-null-hybrid/archive.sqlite-shm`, SQLite's shared-memory index, which SQLite rewrites when an archive is opened,
+  even read-only, as it was to recount the event records. That archive's database and write-ahead log match.
+- **Final backup.** Bundles of both repositories (all refs, verified) and the release assets, with checksums, are kept
+  outside the repositories.
 - **Secret scanning** with gitleaks 8.30.1, locally: the full research history (78 commits, all refs) and the working
   tree: no leaks in tracked files. The exported public tree: no leaks. Nothing was sent to an external scanner.
 - **Publication scope.** The research history contains material that is not for publication (the private agent
