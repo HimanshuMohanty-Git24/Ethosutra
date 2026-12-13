@@ -289,7 +289,7 @@ export default function Bovi() {
             </h1>
           </div>
           <p className="bh-lead">
-            Aged {ageDay0} on the first day, Bovi was one of the twenty founders of region r3. Two universes gave her the same four
+            Bovi was one of the twenty founders of region r3. Two universes gave her the same four
             passages. In one she had {f.de.children.length} children, and {f.livingDesc} of the {f.r3EndE} people alive in r3 at
             the end descend from her. In the other she had none. <span className="bh-play">Play the century, or drag the year.</span>
           </p>

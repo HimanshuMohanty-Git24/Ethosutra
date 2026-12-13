@@ -137,7 +137,7 @@ Event citations such as `[002 #1792]` are event sequence numbers in the named ru
 
 | Where | Claim in the article | Value | Source |
 |---|---|---|---|
-| Prologue, 8 | Bovi is founder 11, aged 16 at the founding | 11; 16 | HA §1 |
+| Prologue | Bovi is founder 11 of r3's twenty | 11 | HA §1 |
 | Prologue, 8 | First institution on day 120, "Common Store and Learning Circle" | day 120 | HA §1, §10.1 [002 #1792, HYB #1698] |
 | Prologue | Union with Papu 90 days later, on day 210; in the neutral world Papu united with Zonal the same day | day 210 | HA §10.1 [002 #2346, HYB #2261] |
 | Prologue, 8, 12 | 12 children; 123 of the 136 alive in r3 at the end descend from her | 12; 123/136 | HA §1, §10.1 |

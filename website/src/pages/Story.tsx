@@ -582,7 +582,7 @@ export default function Story() {
           <Chapter id="butterfly" num="IX" kicker="The butterfly effect" title={<>Bovi, twice.</>} tone="parchment">
             <div ref={refConv}>
               <p className="lead prose">
-                Bovi was one of r3’s twenty founders. She was sixteen on the first day. In both worlds she read the same four
+                Bovi was one of r3’s twenty founders. In both worlds she read the same four
                 passages of astronomy, so the model’s first inputs were word for word the same; its replies were worded
                 differently from the first day, as a sampled model’s are. On day 120 it was asked about founding her community’s first
                 institution, and its reply also restated her own aims. This time the difference mattered.

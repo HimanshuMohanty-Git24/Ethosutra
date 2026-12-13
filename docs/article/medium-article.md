@@ -12,7 +12,7 @@ By Hima (HimaBuilds)
 
 On the 120th day of the first year, a language model was asked to decide something for a woman who does not exist.
 
-Her name is Bovi. She is sixteen, founder number 11 of a camp of twenty, on land that exists only as a seed number on my laptop. Plain rules run most of her days. But a few times in her life, the simulation stops and asks a model to choose for her.
+Her name is Bovi, founder number 11 of a camp of twenty, on land that exists only as a seed number on my laptop. Plain rules run most of her days. But a few times in her life, the simulation stops and asks a model to choose for her.
 
 That morning her people had founded their first institution, a "Common Store and Learning Circle". What would Bovi make of it?
 
