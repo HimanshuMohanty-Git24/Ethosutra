@@ -1,0 +1,25 @@
+# Genuine provider smoke test (V2): one universe on Codex, every society on the same model.
+# Small on purpose: it validates the gateway, schemas, routines, pause and resume end to end and measures
+# allowance use per request before the six-civilization experiment is sized. Engineering test data.
+experiment:
+  id: smoke-codex
+  description: "V2 smoke: Codex gpt-5.6-luna, routines on"
+  universe: A
+  seed: 20261208
+  societies:
+    - {treatment: dharmic}
+    - {treatment: control}
+  founders_per_society: 1
+  horizon_days: 1
+  cognition:
+    policy: llm
+    model:
+      provider: codex
+      model_id: gpt-5.6-luna
+      reasoning_effort: low
+    routines: {enabled: true}
+    education:
+      enabled: true
+      passages_per_founder: 1
+      synthesis: false
+  engineering_test_data: true

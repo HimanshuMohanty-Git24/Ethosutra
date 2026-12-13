@@ -1,0 +1,17 @@
+name: Idea or improvement
+description: A feature, a new analysis or a change to the world or the website.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and why?
+    validations:
+      required: true
+  - type: checkboxes
+    id: neutrality
+    attributes:
+      label: Neutrality
+      options:
+        - label: The idea does not give any curriculum or society different rules, prompts, parameters or budgets (AGENTS.md, rule 1).
+          required: true

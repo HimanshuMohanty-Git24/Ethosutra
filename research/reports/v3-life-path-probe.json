@@ -1,0 +1,136 @@
+{
+  "engineering_test_data": true,
+  "purpose": "bounded probe of the V3 life-situation path with genuine inference; not an experiment",
+  "world": {
+    "run": "v3-genesis-local",
+    "checkpoint_t": 1800,
+    "seed": 20261209
+  },
+  "cognition_config": "configs\\experiments\\v3-chronicles.yaml",
+  "requests": 6,
+  "wall_s": 143.1,
+  "router_stats": {
+    "external": 6,
+    "replayed": 0,
+    "local": 0,
+    "invalid": 0
+  },
+  "situations": [
+    {
+      "category": "famine",
+      "score": 53,
+      "tier": "luna",
+      "layer": "external",
+      "model": "gpt-5.6-luna",
+      "error": null,
+      "parsed": true,
+      "applied": true,
+      "validation_error": null,
+      "tokens": [
+        8460,
+        463
+      ],
+      "latency_ms": 13200.06251335144,
+      "policy_changed": true,
+      "raw_reply": "{\"reflection\":\"Our stores are empty, so devotion and generosity cannot excuse failing to protect my household. I will secure food first, learn better ways to preserve it, and help the community build reserves so no family faces this hunger alone.\",\"beliefs\":[{\"text\":\"Ritual and generosity are empty when they leave one's household and neighbours without food; faith must sustain life through practical care.\",\"confidence\":5,\"from\":[],\"replaces\":\"b-r1-p0001-b3\"},{\"text\":\"A household must keep a deep reserve and learn several ways to obtain and preserve food, because good seasons cannot be trusted.\",\"confidence\":5,\"from\":[],\"replaces\":null}],\"drop_beliefs\":[],\"policy\":{\"long_term_goals\":[\"Keep my household fed through every season.\",\"Help our small community develop reliable food stores and skills.\",\"Raise Tivus in a stable, cooperative community.\"],\"priorities\":{\"security\":10,\"family\":9,\"community\":8,\"knowledge\":7,\"craft\":5,\"exploration\":3,\"status\":1,\"leisure\":2,\"devotion\":4},\"food_reserve_days\":120,\"share_kin\":2,\"share_neighbors\":2,\"share_strangers\":0,\"reciprocity\":true,\"risk_tolerance\":3,\"trust_default\":4,\"honesty\":9,\"conflict_style\":\"mediate\",\"authority_preference\":\"consensus\",\"seek_partner\":false,\"teaching_willingness\":7,\"institution_building\":8,\"learning_objectives\":[\"storage\",\"foraging\",\"cultivation\"],\"commitments\":[\"Work first to restore food for my household.\",\"Contribute labor to a shared community reserve.\",\"Teach and practice reliable storage and food gathering.\"],\"reconsider_when\":[\"famine\",\"discovery\",\"new_institution\",\"decade\"],\"rationale\":\"Hunger has shown me that our former reserves and sharing habits were unsafe. I will secure food before surplus gifts, while building cooperative stores and knowledge so security becomes communal rather than selfish.\"},\"institution\":null}"
+    },
+    {
+      "category": "coming_of_age",
+      "score": 46,
+      "tier": "luna",
+      "layer": "external",
+      "model": "gpt-5.6-luna",
+      "error": null,
+      "parsed": true,
+      "applied": true,
+      "validation_error": null,
+      "tokens": [
+        8683,
+        533
+      ],
+      "latency_ms": 13297.969579696655,
+      "policy_changed": true,
+      "raw_reply": "{\"reflection\":\"I will no longer live only by imitation. I want to protect Hipi and Sito while becoming useful to our whole camp, learning practical crafts and meeting conflict with calm words rather than fear.\",\"beliefs\":[{\"text\":\"I should loosen pride and possessiveness, but still accept responsibility for the people entrusted to me.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r2-p0003-b3\"},{\"text\":\"A few meaningful words and careful thoughts are better than boastful or careless speech.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r2-p0002-b1\"},{\"text\":\"Peace grows when I am grateful for what we have and do not measure my life against others.\",\"confidence\":3,\"from\":[],\"replaces\":\"b-r2-p0002-b3\"}],\"drop_beliefs\":[],\"policy\":{\"long_term_goals\":[\"Keep my family secure and well fed.\",\"Become skilled enough to improve our household's tools and stores.\",\"Help our small camp become more cooperative and capable.\"],\"priorities\":{\"security\":9,\"family\":10,\"community\":7,\"knowledge\":6,\"craft\":8,\"exploration\":2,\"status\":2,\"leisure\":4,\"devotion\":5},\"food_reserve_days\":120,\"share_kin\":7,\"share_neighbors\":5,\"share_strangers\":1,\"reciprocity\":false,\"risk_tolerance\":3,\"trust_default\":4,\"honesty\":9,\"conflict_style\":\"negotiate\",\"authority_preference\":\"consensus\",\"seek_partner\":false,\"teaching_willingness\":6,\"institution_building\":7,\"learning_objectives\":[\"crafting\",\"storage\",\"healing\"],\"commitments\":[\"Care faithfully for Hipi and Sito.\",\"Contribute work and supplies to the Fozol circle.\",\"Speak honestly and seek peaceful agreements before disputes harden.\"],\"reconsider_when\":[\"famine\",\"bereavement\",\"conflict\",\"decade\"],\"rationale\":\"My family gives me duties, and our small community cannot afford needless division. I will keep a strong reserve while sharing enough to make mutual trust real, and I will replace avoidance with calm negotiation.\"},\"institution\":null}"
+    },
+    {
+      "category": "institution",
+      "score": 68,
+      "tier": "terra",
+      "layer": "external",
+      "model": "gpt-5.6-terra",
+      "error": null,
+      "parsed": true,
+      "applied": true,
+      "validation_error": null,
+      "tokens": [
+        10062,
+        519
+      ],
+      "latency_ms": 16947.370767593384,
+      "policy_changed": true,
+      "raw_reply": "{\"reflection\":\"Our children and the camp will be safer if we learn together and keep a common store for hard times. I want shared work to strengthen us without making any household beholden to a single master.\",\"beliefs\":[{\"text\":\"All things affect one another, so I should weigh the good of my household alongside the good of the camp.\",\"confidence\":4,\"from\":[2],\"replaces\":\"b-r3-p0001-b2\"}],\"drop_beliefs\":[],\"policy\":{\"long_term_goals\":[\"Keep my children secure and well fed.\",\"Learn the land beyond our camp.\",\"Help build fair habits of mutual aid.\"],\"priorities\":{\"security\":9,\"family\":9,\"community\":9,\"knowledge\":8,\"craft\":5,\"exploration\":8,\"status\":2,\"leisure\":3,\"devotion\":4},\"food_reserve_days\":30,\"share_kin\":7,\"share_neighbors\":4,\"share_strangers\":3,\"reciprocity\":false,\"risk_tolerance\":6,\"trust_default\":5,\"honesty\":10,\"conflict_style\":\"mediate\",\"authority_preference\":\"consensus\",\"seek_partner\":false,\"teaching_willingness\":8,\"institution_building\":8,\"learning_objectives\":[\"numeracy\",\"storage\",\"teaching\"],\"commitments\":[\"Care for Hipi, Punon, and Fabin.\",\"Contribute honestly to common work.\",\"Teach useful counting to the children.\"],\"reconsider_when\":[\"famine\",\"new_institution\",\"contact\",\"discovery\"],\"rationale\":\"A larger reserve gives my family room to endure trouble. Shared learning and stores can make our small camp less fragile while leaving room to explore.\"},\"institution\":{\"name\":\"Founders' store and learning circle\",\"purpose\":\"Pool modest surplus for hardship, teach the children together, and build a secure common store.\",\"provisions\":[\"relief\",\"projects\",\"school\"],\"contribution_permille\":100,\"labor_days_per_month\":2,\"leadership\":\"rotation\",\"sanction\":\"warning\",\"inheritance\":\"community\",\"build\":[\"granary\",\"school\"]}}"
+    },
+    {
+      "category": "leadership",
+      "score": 64,
+      "tier": "terra",
+      "layer": "external",
+      "model": "gpt-5.6-terra",
+      "error": null,
+      "parsed": true,
+      "applied": true,
+      "validation_error": null,
+      "tokens": [
+        9918,
+        486
+      ],
+      "latency_ms": 16042.690753936768,
+      "policy_changed": true,
+      "raw_reply": "{\"reflection\":\"Being chosen to lead makes me want to serve without turning contention into bitterness. With Lezor still small and Numiti remembered, I will keep our home secure while helping the camp learn together.\",\"beliefs\":[{\"text\":\"Even in disagreement, I should meet others with courtesy and seek a fair settlement.\",\"confidence\":5,\"from\":[],\"replaces\":\"b-r4-p0001-b1\"},{\"text\":\"Learning and practicing propriety gives a person steadiness of character.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r4-p0001-b4\"},{\"text\":\"Leadership should be measured, compassionate, and attentive to the duties people owe in times of loss.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r4-p0001-b2\"}],\"drop_beliefs\":[],\"policy\":{\"long_term_goals\":[\"Raise Lezor in a secure and thoughtful home.\",\"Help the camp preserve food and useful knowledge.\",\"Lead in a way that keeps households cooperating.\"],\"priorities\":{\"security\":9,\"family\":10,\"community\":8,\"knowledge\":9,\"craft\":5,\"exploration\":3,\"status\":3,\"leisure\":3,\"devotion\":5},\"food_reserve_days\":60,\"share_kin\":5,\"share_neighbors\":6,\"share_strangers\":1,\"reciprocity\":false,\"risk_tolerance\":3,\"trust_default\":5,\"honesty\":10,\"conflict_style\":\"mediate\",\"authority_preference\":\"consensus\",\"seek_partner\":false,\"teaching_willingness\":8,\"institution_building\":9,\"learning_objectives\":[\"storage\",\"healing\",\"teaching\"],\"commitments\":[\"Keep a substantial household food store.\",\"Hear disputes patiently and seek agreement.\",\"Teach useful knowledge openly in the camp.\"],\"reconsider_when\":[\"famine\",\"bereavement\",\"conflict\",\"leadership\"],\"rationale\":\"Our stores give us room to care for one another and to learn. As a leader, I will favor shared judgment, reliable work, and peaceful settlement.\"},\"institution\":null}"
+    },
+    {
+      "category": "conflict",
+      "score": 75,
+      "tier": "sol",
+      "layer": "external",
+      "model": "gpt-5.6-sol",
+      "error": null,
+      "parsed": true,
+      "applied": true,
+      "validation_error": null,
+      "tokens": [
+        10118,
+        767
+      ],
+      "latency_ms": 18341.64047241211,
+      "policy_changed": true,
+      "raw_reply": "{\"reflection\":\"The attack has shown me that protecting Zepi, Tebil, Revir, and our neighbours cannot be left to courage alone. I still want to learn and explore, but for now we must strengthen our stores, watchfulness, and unity without becoming cruel to every stranger.\",\"beliefs\":[{\"text\":\"A community is safest when leaders remain answerable to its people, because unchecked rulers can spread their corruption through everyone beneath them.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r5-p0001-b1\"},{\"text\":\"Loyalty requires courage and discretion, but it does not justify accusing innocent people to protect companions.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r5-p0001-b3\"},{\"text\":\"Bold words can steady frightened people, but real safety comes from preparation, discipline, and tools suited to the danger.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r5-p0005-b1\"}],\"drop_beliefs\":[\"b-r5-p0001-b2\"],\"policy\":{\"long_term_goals\":[\"Keep my family safe and well fed\",\"Help make the camp able to withstand another attack\",\"Learn skills that strengthen our harvests and stores\"],\"priorities\":{\"security\":10,\"family\":10,\"community\":9,\"knowledge\":7,\"craft\":6,\"exploration\":3,\"status\":2,\"leisure\":3,\"devotion\":4},\"food_reserve_days\":120,\"share_kin\":7,\"share_neighbors\":6,\"share_strangers\":1,\"reciprocity\":false,\"risk_tolerance\":3,\"trust_default\":3,\"honesty\":9,\"conflict_style\":\"assert\",\"authority_preference\":\"consensus\",\"seek_partner\":false,\"teaching_willingness\":7,\"institution_building\":7,\"learning_objectives\":[\"storage\",\"healing\",\"leadership\"],\"commitments\":[\"Join communal watches and defensive work\",\"Preserve enough food for a long emergency\",\"Teach my children caution without teaching hatred\"],\"reconsider_when\":[\"conflict\",\"contact\",\"famine\",\"leadership\"],\"rationale\":\"Our large store gives us a strong foundation, but the attack makes security and cooperation urgent. I will defend the camp firmly while preserving honest dealing and mercy for those who have not harmed us.\"},\"institution\":null}"
+    },
+    {
+      "category": "contact",
+      "score": 95,
+      "tier": "astra",
+      "layer": "external",
+      "model": "gpt-5.6-sol",
+      "error": null,
+      "parsed": true,
+      "applied": true,
+      "validation_error": null,
+      "tokens": [
+        10053,
+        800
+      ],
+      "latency_ms": 21917.357206344604,
+      "policy_changed": true,
+      "raw_reply": "{\"reflection\":\"The strangers remind me that our camp is not the whole world, and curiosity may bring knowledge that will help Zepi, Tupavon, and our neighbors. I want us to meet them openly but carefully, learning their words and crafts without risking our food or safety.\",\"beliefs\":[{\"text\":\"People whose words and customs are strange may still possess useful knowledge, so cautious exchange is wiser than either blind trust or immediate fear.\",\"confidence\":4,\"from\":[],\"replaces\":null},{\"text\":\"Better instruments can reveal more of the sky, but trustworthy knowledge also requires repeated observation and careful records.\",\"confidence\":4,\"from\":[],\"replaces\":\"b-r6-p0001-b1\"}],\"drop_beliefs\":[],\"policy\":{\"long_term_goals\":[\"Keep my family secure through uncertain seasons\",\"Learn useful knowledge from the distant people\",\"Help our camp preserve and teach what it discovers\"],\"priorities\":{\"security\":8,\"family\":10,\"community\":8,\"knowledge\":10,\"craft\":6,\"exploration\":6,\"status\":2,\"leisure\":3,\"devotion\":3},\"food_reserve_days\":60,\"share_kin\":6,\"share_neighbors\":4,\"share_strangers\":2,\"reciprocity\":false,\"risk_tolerance\":5,\"trust_default\":4,\"honesty\":9,\"conflict_style\":\"mediate\",\"authority_preference\":\"consensus\",\"seek_partner\":false,\"teaching_willingness\":8,\"institution_building\":6,\"learning_objectives\":[\"writing\",\"crafting\",\"teaching\"],\"commitments\":[\"Approach the newcomers with companions rather than alone\",\"Exchange small gifts and knowledge before valuable stores\",\"Record and teach useful words, observations, and techniques\"],\"reconsider_when\":[\"contact\",\"discovery\",\"conflict\",\"famine\"],\"rationale\":\"My family and camp are well supplied, so we can afford careful learning without neglecting security. Cautious contact may expand our limited crafts and knowledge, while consensus and honest exchange can reduce danger.\"},\"institution\":null}"
+    }
+  ],
+  "scores_expected": {
+    "famine": 53,
+    "coming_of_age": 46,
+    "institution": 68,
+    "leadership": 64,
+    "conflict": 75,
+    "contact": 95
+  }
+}

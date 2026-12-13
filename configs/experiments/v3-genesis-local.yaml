@@ -1,0 +1,9 @@
+# V3 accelerated local verification: the full world for 25 years with local cognition only (no provider).
+# Engineering test data. A different seed from the Chronicles run, so tuning never sees the experiment's world.
+run_id: v3-genesis-local
+profile: genesis
+seed: 20261209
+founders_per_society: 20
+horizon_years: 25
+engineering_test_data: true
+cognition: {mode: local_only, laya_enabled: false}

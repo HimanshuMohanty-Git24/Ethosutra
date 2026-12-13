@@ -1,0 +1,32 @@
+# Operational settings of the CLI intelligence providers (docs/decisions/0007-cli-intelligence-gateway.md).
+# They decide how fast and how far a universe may run, not what its agents experience, so they are not part
+# of an experiment's config hash. Eligibility decisions live in src/ethosutra/gateway/eligibility.py.
+providers:
+  codex:
+    timeout_s: 180
+    concurrency: 2          # parallel `codex exec` processes (results are applied in a fixed order)
+    min_interval_s: 24.0    # the pace that ran without HTTP 429 on 2026-12-08 (3, 6 and 12 s were throttled)
+    throttle_retries: 3     # consecutive 429 cool-downs (60 s, 180 s, 540 s) before the universe pauses
+    throttle_cooldown_s: 60
+    transient_retries: 1
+    max_requests: 2500      # hard cap per process session, a second guard besides the plan's own limits
+    use_output_schema: true
+    guard:
+      max_primary_used_percent: 80     # pause before the 5-hour window reaches this
+      max_secondary_used_percent: 60   # pause before the weekly window reaches this
+      pause_if_credits_present: true   # Codex may spend purchased credits automatically: never allow that
+      require_limits: true             # pause if the allowance cannot be read
+      check_interval_s: 120
+      check_every_requests: 30
+  opencode:
+    timeout_s: 180
+    concurrency: 1
+    min_interval_s: 3.0
+    throttle_retries: 0     # a free-limit reply is an exhausted allowance: pause until retryAfter
+    transient_retries: 1
+    max_requests: 1500
+  antigravity:              # prohibited as an inference backend; readiness checks only
+    timeout_s: 60
+    concurrency: 1
+    transient_retries: 0
+    max_requests: 0

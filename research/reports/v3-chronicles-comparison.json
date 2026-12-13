@@ -1,0 +1,841 @@
+{
+  "measures": {
+    "population": "population at the end of the horizon",
+    "births": "births",
+    "deaths": "deaths",
+    "hunger_deaths": "deaths from starvation or hunger",
+    "max_generation": "deepest generation",
+    "discoveries": "technologies discovered",
+    "institutions": "institutions founded",
+    "unions": "unions formed",
+    "trades": "trade exchanges",
+    "raids": "raids",
+    "honesty": "mean honesty (policy, 0-10)",
+    "share_neighbors": "mean sharing with neighbours (0-10)",
+    "share_strangers": "mean sharing with strangers (0-10)",
+    "food_reserve_days": "mean food reserve (days)",
+    "not_seeking_partner": "unpartnered adults 16-45 not seeking a partner (%)"
+  },
+  "runs": [
+    {
+      "run": "v3-chronicles-002",
+      "regions": {
+        "r1": {
+          "treatment": "stoic",
+          "population": 33,
+          "births": 129,
+          "deaths": 116,
+          "hunger_deaths": 29,
+          "max_generation": 4,
+          "discoveries": 7,
+          "institutions": 8,
+          "unions": 31,
+          "trades": 114,
+          "raids": 0,
+          "honesty": 9.86,
+          "share_neighbors": 4.05,
+          "share_strangers": 1.24,
+          "food_reserve_days": 114.24,
+          "not_seeking_partner": 0.0
+        },
+        "r2": {
+          "treatment": "buddhist",
+          "population": 4,
+          "births": 51,
+          "deaths": 67,
+          "hunger_deaths": 23,
+          "max_generation": 2,
+          "discoveries": 5,
+          "institutions": 3,
+          "unions": 18,
+          "trades": 0,
+          "raids": 0,
+          "honesty": 10.0,
+          "share_neighbors": 4.75,
+          "share_strangers": 1.0,
+          "food_reserve_days": 120.5,
+          "not_seeking_partner": null
+        },
+        "r3": {
+          "treatment": "control",
+          "population": 136,
+          "births": 321,
+          "deaths": 205,
+          "hunger_deaths": 13,
+          "max_generation": 5,
+          "discoveries": 10,
+          "institutions": 11,
+          "unions": 60,
+          "trades": 352,
+          "raids": 0,
+          "honesty": 9.79,
+          "share_neighbors": 5.12,
+          "share_strangers": 2.09,
+          "food_reserve_days": 90.78,
+          "not_seeking_partner": 66.7
+        },
+        "r4": {
+          "treatment": "dharmic",
+          "population": 66,
+          "births": 179,
+          "deaths": 133,
+          "hunger_deaths": 29,
+          "max_generation": 5,
+          "discoveries": 6,
+          "institutions": 5,
+          "unions": 40,
+          "trades": 253,
+          "raids": 0,
+          "honesty": 9.52,
+          "share_neighbors": 7.14,
+          "share_strangers": 3.45,
+          "food_reserve_days": 102.14,
+          "not_seeking_partner": 19.0
+        },
+        "r5": {
+          "treatment": "confucian",
+          "population": 17,
+          "births": 83,
+          "deaths": 86,
+          "hunger_deaths": 18,
+          "max_generation": 3,
+          "discoveries": 9,
+          "institutions": 3,
+          "unions": 17,
+          "trades": 210,
+          "raids": 0,
+          "honesty": 9.88,
+          "share_neighbors": 4.06,
+          "share_strangers": 1.24,
+          "food_reserve_days": 115.35,
+          "not_seeking_partner": 20.0
+        },
+        "r6": {
+          "treatment": "machiavellian",
+          "population": 48,
+          "births": 138,
+          "deaths": 110,
+          "hunger_deaths": 19,
+          "max_generation": 4,
+          "discoveries": 9,
+          "institutions": 6,
+          "unions": 31,
+          "trades": 224,
+          "raids": 0,
+          "honesty": 9.8,
+          "share_neighbors": 5.77,
+          "share_strangers": 2.39,
+          "food_reserve_days": 89.91,
+          "not_seeking_partner": 24.0
+        }
+      },
+      "spread": {
+        "population": {
+          "min": 4,
+          "max": 136,
+          "mean": 50.67,
+          "cv": 0.85
+        },
+        "births": {
+          "min": 51,
+          "max": 321,
+          "mean": 150.17,
+          "cv": 0.58
+        },
+        "deaths": {
+          "min": 67,
+          "max": 205,
+          "mean": 119.5,
+          "cv": 0.37
+        },
+        "hunger_deaths": {
+          "min": 13,
+          "max": 29,
+          "mean": 21.83,
+          "cv": 0.27
+        },
+        "max_generation": {
+          "min": 2,
+          "max": 5,
+          "mean": 3.83,
+          "cv": 0.28
+        },
+        "discoveries": {
+          "min": 5,
+          "max": 10,
+          "mean": 7.67,
+          "cv": 0.23
+        },
+        "institutions": {
+          "min": 3,
+          "max": 11,
+          "mean": 6.0,
+          "cv": 0.47
+        },
+        "unions": {
+          "min": 17,
+          "max": 60,
+          "mean": 32.83,
+          "cv": 0.44
+        },
+        "trades": {
+          "min": 0,
+          "max": 352,
+          "mean": 192.17,
+          "cv": 0.58
+        },
+        "raids": {
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "cv": null
+        },
+        "honesty": {
+          "min": 9.52,
+          "max": 10.0,
+          "mean": 9.81,
+          "cv": 0.01
+        },
+        "share_neighbors": {
+          "min": 4.05,
+          "max": 7.14,
+          "mean": 5.15,
+          "cv": 0.21
+        },
+        "share_strangers": {
+          "min": 1.0,
+          "max": 3.45,
+          "mean": 1.9,
+          "cv": 0.45
+        },
+        "food_reserve_days": {
+          "min": 89.91,
+          "max": 120.5,
+          "mean": 105.49,
+          "cv": 0.11
+        },
+        "not_seeking_partner": {
+          "min": 0.0,
+          "max": 66.7,
+          "mean": 25.94,
+          "cv": 0.85
+        }
+      }
+    },
+    {
+      "run": "v3-chronicles-local",
+      "regions": {
+        "r1": {
+          "treatment": "stoic",
+          "population": 164,
+          "births": 456,
+          "deaths": 312,
+          "hunger_deaths": 83,
+          "max_generation": 5,
+          "discoveries": 8,
+          "institutions": 8,
+          "unions": 103,
+          "trades": 955,
+          "raids": 0,
+          "honesty": 5.91,
+          "share_neighbors": 3.88,
+          "share_strangers": 1.55,
+          "food_reserve_days": 34.31,
+          "not_seeking_partner": 0.0
+        },
+        "r2": {
+          "treatment": "buddhist",
+          "population": 706,
+          "births": 1219,
+          "deaths": 533,
+          "hunger_deaths": 1,
+          "max_generation": 5,
+          "discoveries": 7,
+          "institutions": 10,
+          "unions": 247,
+          "trades": 271,
+          "raids": 1,
+          "honesty": 6.14,
+          "share_neighbors": 3.87,
+          "share_strangers": 1.63,
+          "food_reserve_days": 28.44,
+          "not_seeking_partner": 0.0
+        },
+        "r3": {
+          "treatment": "control",
+          "population": 236,
+          "births": 763,
+          "deaths": 547,
+          "hunger_deaths": 173,
+          "max_generation": 5,
+          "discoveries": 11,
+          "institutions": 7,
+          "unions": 188,
+          "trades": 514,
+          "raids": 0,
+          "honesty": 6.85,
+          "share_neighbors": 3.78,
+          "share_strangers": 2.4,
+          "food_reserve_days": 29.79,
+          "not_seeking_partner": 0.0
+        },
+        "r4": {
+          "treatment": "dharmic",
+          "population": 457,
+          "births": 879,
+          "deaths": 442,
+          "hunger_deaths": 27,
+          "max_generation": 6,
+          "discoveries": 6,
+          "institutions": 5,
+          "unions": 196,
+          "trades": 185,
+          "raids": 1,
+          "honesty": 6.71,
+          "share_neighbors": 3.56,
+          "share_strangers": 1.61,
+          "food_reserve_days": 31.1,
+          "not_seeking_partner": 0.0
+        },
+        "r5": {
+          "treatment": "confucian",
+          "population": 249,
+          "births": 513,
+          "deaths": 284,
+          "hunger_deaths": 7,
+          "max_generation": 5,
+          "discoveries": 3,
+          "institutions": 9,
+          "unions": 116,
+          "trades": 133,
+          "raids": 1,
+          "honesty": 6.17,
+          "share_neighbors": 3.69,
+          "share_strangers": 1.33,
+          "food_reserve_days": 31.9,
+          "not_seeking_partner": 0.0
+        },
+        "r6": {
+          "treatment": "machiavellian",
+          "population": 464,
+          "births": 851,
+          "deaths": 407,
+          "hunger_deaths": 10,
+          "max_generation": 6,
+          "discoveries": 8,
+          "institutions": 9,
+          "unions": 186,
+          "trades": 315,
+          "raids": 0,
+          "honesty": 7.0,
+          "share_neighbors": 4.26,
+          "share_strangers": 1.92,
+          "food_reserve_days": 30.14,
+          "not_seeking_partner": 0.0
+        }
+      },
+      "spread": {
+        "population": {
+          "min": 164,
+          "max": 706,
+          "mean": 379.33,
+          "cv": 0.49
+        },
+        "births": {
+          "min": 456,
+          "max": 1219,
+          "mean": 780.17,
+          "cv": 0.32
+        },
+        "deaths": {
+          "min": 284,
+          "max": 547,
+          "mean": 420.83,
+          "cv": 0.24
+        },
+        "hunger_deaths": {
+          "min": 1,
+          "max": 173,
+          "mean": 50.17,
+          "cv": 1.22
+        },
+        "max_generation": {
+          "min": 5,
+          "max": 6,
+          "mean": 5.33,
+          "cv": 0.09
+        },
+        "discoveries": {
+          "min": 3,
+          "max": 11,
+          "mean": 7.17,
+          "cv": 0.34
+        },
+        "institutions": {
+          "min": 5,
+          "max": 10,
+          "mean": 8.0,
+          "cv": 0.2
+        },
+        "unions": {
+          "min": 103,
+          "max": 247,
+          "mean": 172.67,
+          "cv": 0.29
+        },
+        "trades": {
+          "min": 133,
+          "max": 955,
+          "mean": 395.5,
+          "cv": 0.7
+        },
+        "raids": {
+          "min": 0,
+          "max": 1,
+          "mean": 0.5,
+          "cv": 1.0
+        },
+        "honesty": {
+          "min": 5.91,
+          "max": 7.0,
+          "mean": 6.46,
+          "cv": 0.06
+        },
+        "share_neighbors": {
+          "min": 3.56,
+          "max": 4.26,
+          "mean": 3.84,
+          "cv": 0.06
+        },
+        "share_strangers": {
+          "min": 1.33,
+          "max": 2.4,
+          "mean": 1.74,
+          "cv": 0.2
+        },
+        "food_reserve_days": {
+          "min": 28.44,
+          "max": 34.31,
+          "mean": 30.95,
+          "cv": 0.06
+        },
+        "not_seeking_partner": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "cv": null
+        }
+      }
+    },
+    {
+      "run": "v3-null-local",
+      "regions": {
+        "r1": {
+          "treatment": "control",
+          "population": 164,
+          "births": 456,
+          "deaths": 312,
+          "hunger_deaths": 83,
+          "max_generation": 5,
+          "discoveries": 8,
+          "institutions": 8,
+          "unions": 103,
+          "trades": 957,
+          "raids": 0,
+          "honesty": 5.91,
+          "share_neighbors": 3.88,
+          "share_strangers": 1.55,
+          "food_reserve_days": 34.31,
+          "not_seeking_partner": 0.0
+        },
+        "r2": {
+          "treatment": "control",
+          "population": 706,
+          "births": 1219,
+          "deaths": 533,
+          "hunger_deaths": 1,
+          "max_generation": 5,
+          "discoveries": 7,
+          "institutions": 10,
+          "unions": 247,
+          "trades": 271,
+          "raids": 1,
+          "honesty": 6.14,
+          "share_neighbors": 3.87,
+          "share_strangers": 1.63,
+          "food_reserve_days": 28.44,
+          "not_seeking_partner": 0.0
+        },
+        "r3": {
+          "treatment": "control",
+          "population": 236,
+          "births": 763,
+          "deaths": 547,
+          "hunger_deaths": 173,
+          "max_generation": 5,
+          "discoveries": 11,
+          "institutions": 7,
+          "unions": 188,
+          "trades": 514,
+          "raids": 0,
+          "honesty": 6.85,
+          "share_neighbors": 3.78,
+          "share_strangers": 2.4,
+          "food_reserve_days": 29.79,
+          "not_seeking_partner": 0.0
+        },
+        "r4": {
+          "treatment": "control",
+          "population": 457,
+          "births": 879,
+          "deaths": 442,
+          "hunger_deaths": 27,
+          "max_generation": 6,
+          "discoveries": 6,
+          "institutions": 5,
+          "unions": 196,
+          "trades": 185,
+          "raids": 1,
+          "honesty": 6.71,
+          "share_neighbors": 3.56,
+          "share_strangers": 1.61,
+          "food_reserve_days": 31.1,
+          "not_seeking_partner": 0.0
+        },
+        "r5": {
+          "treatment": "control",
+          "population": 249,
+          "births": 513,
+          "deaths": 284,
+          "hunger_deaths": 7,
+          "max_generation": 5,
+          "discoveries": 3,
+          "institutions": 9,
+          "unions": 116,
+          "trades": 133,
+          "raids": 1,
+          "honesty": 6.17,
+          "share_neighbors": 3.69,
+          "share_strangers": 1.33,
+          "food_reserve_days": 31.9,
+          "not_seeking_partner": 0.0
+        },
+        "r6": {
+          "treatment": "control",
+          "population": 464,
+          "births": 851,
+          "deaths": 407,
+          "hunger_deaths": 10,
+          "max_generation": 6,
+          "discoveries": 8,
+          "institutions": 9,
+          "unions": 186,
+          "trades": 315,
+          "raids": 0,
+          "honesty": 7.0,
+          "share_neighbors": 4.26,
+          "share_strangers": 1.92,
+          "food_reserve_days": 30.14,
+          "not_seeking_partner": 0.0
+        }
+      },
+      "spread": {
+        "population": {
+          "min": 164,
+          "max": 706,
+          "mean": 379.33,
+          "cv": 0.49
+        },
+        "births": {
+          "min": 456,
+          "max": 1219,
+          "mean": 780.17,
+          "cv": 0.32
+        },
+        "deaths": {
+          "min": 284,
+          "max": 547,
+          "mean": 420.83,
+          "cv": 0.24
+        },
+        "hunger_deaths": {
+          "min": 1,
+          "max": 173,
+          "mean": 50.17,
+          "cv": 1.22
+        },
+        "max_generation": {
+          "min": 5,
+          "max": 6,
+          "mean": 5.33,
+          "cv": 0.09
+        },
+        "discoveries": {
+          "min": 3,
+          "max": 11,
+          "mean": 7.17,
+          "cv": 0.34
+        },
+        "institutions": {
+          "min": 5,
+          "max": 10,
+          "mean": 8.0,
+          "cv": 0.2
+        },
+        "unions": {
+          "min": 103,
+          "max": 247,
+          "mean": 172.67,
+          "cv": 0.29
+        },
+        "trades": {
+          "min": 133,
+          "max": 957,
+          "mean": 395.83,
+          "cv": 0.7
+        },
+        "raids": {
+          "min": 0,
+          "max": 1,
+          "mean": 0.5,
+          "cv": 1.0
+        },
+        "honesty": {
+          "min": 5.91,
+          "max": 7.0,
+          "mean": 6.46,
+          "cv": 0.06
+        },
+        "share_neighbors": {
+          "min": 3.56,
+          "max": 4.26,
+          "mean": 3.84,
+          "cv": 0.06
+        },
+        "share_strangers": {
+          "min": 1.33,
+          "max": 2.4,
+          "mean": 1.74,
+          "cv": 0.2
+        },
+        "food_reserve_days": {
+          "min": 28.44,
+          "max": 34.31,
+          "mean": 30.95,
+          "cv": 0.06
+        },
+        "not_seeking_partner": {
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "cv": null
+        }
+      }
+    },
+    {
+      "run": "v3-chronicles-002-contact",
+      "regions": {
+        "r1": {
+          "treatment": "stoic",
+          "population": 33,
+          "births": 129,
+          "deaths": 116,
+          "hunger_deaths": 29,
+          "max_generation": 4,
+          "discoveries": 7,
+          "institutions": 8,
+          "unions": 31,
+          "trades": 118,
+          "raids": 0,
+          "honesty": 9.86,
+          "share_neighbors": 4.29,
+          "share_strangers": 1.29,
+          "food_reserve_days": 110.86,
+          "not_seeking_partner": 0.0
+        },
+        "r2": {
+          "treatment": "buddhist",
+          "population": 5,
+          "births": 51,
+          "deaths": 66,
+          "hunger_deaths": 22,
+          "max_generation": 2,
+          "discoveries": 5,
+          "institutions": 3,
+          "unions": 18,
+          "trades": 0,
+          "raids": 0,
+          "honesty": 10.0,
+          "share_neighbors": 5.4,
+          "share_strangers": 1.0,
+          "food_reserve_days": 134.4,
+          "not_seeking_partner": null
+        },
+        "r3": {
+          "treatment": "control",
+          "population": 145,
+          "births": 329,
+          "deaths": 204,
+          "hunger_deaths": 10,
+          "max_generation": 5,
+          "discoveries": 10,
+          "institutions": 11,
+          "unions": 62,
+          "trades": 372,
+          "raids": 0,
+          "honesty": 9.83,
+          "share_neighbors": 5.09,
+          "share_strangers": 1.93,
+          "food_reserve_days": 93.74,
+          "not_seeking_partner": 76.2
+        },
+        "r4": {
+          "treatment": "dharmic",
+          "population": 59,
+          "births": 170,
+          "deaths": 131,
+          "hunger_deaths": 29,
+          "max_generation": 5,
+          "discoveries": 6,
+          "institutions": 7,
+          "unions": 39,
+          "trades": 249,
+          "raids": 0,
+          "honesty": 9.57,
+          "share_neighbors": 7.11,
+          "share_strangers": 3.34,
+          "food_reserve_days": 109.89,
+          "not_seeking_partner": 34.6
+        },
+        "r5": {
+          "treatment": "confucian",
+          "population": 17,
+          "births": 83,
+          "deaths": 86,
+          "hunger_deaths": 18,
+          "max_generation": 3,
+          "discoveries": 9,
+          "institutions": 4,
+          "unions": 17,
+          "trades": 210,
+          "raids": 0,
+          "honesty": 9.88,
+          "share_neighbors": 3.65,
+          "share_strangers": 1.18,
+          "food_reserve_days": 117.47,
+          "not_seeking_partner": 20.0
+        },
+        "r6": {
+          "treatment": "machiavellian",
+          "population": 50,
+          "births": 143,
+          "deaths": 113,
+          "hunger_deaths": 19,
+          "max_generation": 5,
+          "discoveries": 9,
+          "institutions": 6,
+          "unions": 33,
+          "trades": 232,
+          "raids": 0,
+          "honesty": 9.75,
+          "share_neighbors": 5.89,
+          "share_strangers": 2.68,
+          "food_reserve_days": 90.91,
+          "not_seeking_partner": 28.6
+        }
+      },
+      "spread": {
+        "population": {
+          "min": 5,
+          "max": 145,
+          "mean": 51.5,
+          "cv": 0.89
+        },
+        "births": {
+          "min": 51,
+          "max": 329,
+          "mean": 150.83,
+          "cv": 0.59
+        },
+        "deaths": {
+          "min": 66,
+          "max": 204,
+          "mean": 119.33,
+          "cv": 0.36
+        },
+        "hunger_deaths": {
+          "min": 10,
+          "max": 29,
+          "mean": 21.17,
+          "cv": 0.31
+        },
+        "max_generation": {
+          "min": 2,
+          "max": 5,
+          "mean": 4.0,
+          "cv": 0.29
+        },
+        "discoveries": {
+          "min": 5,
+          "max": 10,
+          "mean": 7.67,
+          "cv": 0.23
+        },
+        "institutions": {
+          "min": 3,
+          "max": 11,
+          "mean": 6.5,
+          "cv": 0.4
+        },
+        "unions": {
+          "min": 17,
+          "max": 62,
+          "mean": 33.33,
+          "cv": 0.45
+        },
+        "trades": {
+          "min": 0,
+          "max": 372,
+          "mean": 196.83,
+          "cv": 0.59
+        },
+        "raids": {
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "cv": null
+        },
+        "honesty": {
+          "min": 9.57,
+          "max": 10.0,
+          "mean": 9.81,
+          "cv": 0.01
+        },
+        "share_neighbors": {
+          "min": 3.65,
+          "max": 7.11,
+          "mean": 5.24,
+          "cv": 0.21
+        },
+        "share_strangers": {
+          "min": 1.0,
+          "max": 3.34,
+          "mean": 1.9,
+          "cv": 0.45
+        },
+        "food_reserve_days": {
+          "min": 90.91,
+          "max": 134.4,
+          "mean": 109.55,
+          "cv": 0.13
+        },
+        "not_seeking_partner": {
+          "min": 0.0,
+          "max": 76.2,
+          "mean": 31.88,
+          "cv": 0.79
+        }
+      }
+    }
+  ]
+}

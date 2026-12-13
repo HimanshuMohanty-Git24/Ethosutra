@@ -1,0 +1,43 @@
+# V3 Chronicles, exploratory contact branch (ADR 0013; protocol change log). NOT part of the pre-registered design.
+# Created with: ethosutra chronicles branch v3-chronicles-002 configs/experiments/v3-chronicles-002-contact.yaml --at-year 60
+# It shares v3-chronicles-002's recorded history up to the start of year 60 and differs only in
+# world.atlas.contact_introduction (and run_id, notes): when the links open, each living settlement learns of its
+# nearest foreign settlement, by the same rule for every people. Everything after that follows the ordinary rules.
+# Six matched regions, one per treatment; the only treatment-dependent input is each society's curriculum.
+# Treatment -> region assignment: treatments sorted by sha256("v3-chronicles-assignment:<seed>:<treatment>").
+run_id: v3-chronicles-002-contact
+profile: chronicles
+seed: 20261213
+treatments: [stoic, buddhist, control, dharmic, confucian, machiavellian]
+founders_per_society: 20
+horizon_years: 100
+time_mode: adaptive
+checkpoint_every_years: 1
+frame_every_days: 30
+cognition:
+  mode: external
+  provider: codex
+  tiers:
+    luna: {model: gpt-5.6-luna, reasoning_effort: low}
+    terra: {model: gpt-5.6-terra, reasoning_effort: low}
+    sol: {model: gpt-5.6-sol, reasoning_effort: medium}
+    astra: {model: gpt-5.6-sol, reasoning_effort: high}
+  external_budget: 600
+  education_passages: 4
+  contact_reserve_per_society: 10
+  laya_enabled: true
+  laya_categories: [conflict_response]
+  laya_shadow: true
+  laya_min_confidence_permille: 600
+  # temperatures selected by the evaluation's pre-specified refit (research/reports/laya-evaluation.json)
+  laya_temperature_permille: {conflict_response: 500, belief_stance: 500}
+world:
+  atlas:
+    contact_year: 60
+    contact_introduction: nearest
+notes: >
+  Exploratory branch of v3-chronicles-002 at year 60 (ADR 0013), not pre-registered: the source run's peoples never
+  met, because no settlement lay on a coast (boats need one) and exploration had stopped. Otherwise as the source:
+  Laya acts only on conflict_response, which passed the four pre-specified criteria (no
+  treatment-sensitivity probe was run for it); belief_stance also passed them but is scored in shadow only,
+  because the probe found a treatment-correlated accept rate.

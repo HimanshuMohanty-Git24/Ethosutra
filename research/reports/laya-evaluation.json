@@ -1,0 +1,3668 @@
+{
+ "generated_utc": "2026-12-09T04:39:49Z",
+ "environment": {
+  "cpu": "12th Gen Intel(R) Core(TM) i5-1240P",
+  "cpu_count": 16,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.15",
+  "git": {
+   "commit": "0bc0d18bf3fded5a2d0cd87e737009cb05ced300",
+   "dirty": true
+  }
+ },
+ "model": {
+  "repo": "convaiinnovations/laya",
+  "revision": "55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851",
+  "sha256": "891102d372688fc2a094dac56a384bc537b87c63f21f9f3dac0be2b7cbc8d86c",
+  "license": "Apache-2.0",
+  "model": "convaiinnovations/laya@55cf4c4ebb4e",
+  "model_dir": "%LOCALAPPDATA%\\ethosutra\\models\\laya-55cf4c4",
+  "params": 421293827,
+  "checkpoint_dtypes": [
+   "float16",
+   "float32"
+  ],
+  "checkpoint_tensors": 206,
+  "dtype": "float32",
+  "device": "cpu",
+  "threads": 12,
+  "torch": "2.15.0+cpu",
+  "transformers": "5.26.0",
+  "max_len": 512,
+  "head_max_len": 192,
+  "evaluation_mode": "single-item forward passes (batch of one, no padding)",
+  "min_confidence": 600,
+  "temperature_config_default": 1.6369030475616455,
+  "temperature_config_by_options": {
+   "choice:11+": 0.10058280825614929,
+   "choice:2": 1.9063563346862793,
+   "choice:3-5": 1.7601518630981445,
+   "choice:6-10": 1.0000158548355103,
+   "noul:2": 1.983399510383606,
+   "score:3-5": 1.2514300346374512
+  },
+  "temperature_override": null,
+  "temperature_effective": {
+   "choice:2": 1.9063563346862793,
+   "choice:3-5": 1.7601518630981445,
+   "choice:6-10": 1.0000158548355103,
+   "choice:11+": 0.5
+  },
+  "checkpoint_temperature_buffer": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "verify_seconds": 0.877628200003528,
+  "load_seconds": 33.75148489999992,
+  "rss_mb": 1917.64453125,
+  "peak_rss_mb": 2783.72265625
+ },
+ "load": {
+  "load_seconds": 33.75148489999992,
+  "rss_mb_after_load": 1980.265625,
+  "strict_load": "succeeded: all 206 tensors matched the module names exactly (load_state_dict(strict=True); no keys missing or unexpected)"
+ },
+ "determinism": {
+  "items": 136,
+  "batch_size": 8,
+  "sequence_tokens_min": 42,
+  "sequence_tokens_max": 337,
+  "repeat_single_bit_identical": true,
+  "batched_bit_identical": false,
+  "batched_max_abs_logit_diff": 9.989738464355469e-05,
+  "batched_permille_values_changed": 0,
+  "batched_permille_values_total": 385,
+  "batched_items_with_permille_change": 0,
+  "batched_choice_changes": 0,
+  "batched_max_abs_permille_diff": 0
+ },
+ "thread_consistency": {
+  "items": 46,
+  "threads_compared": [
+   12,
+   4
+  ],
+  "bit_identical_logits": false,
+  "max_abs_logit_diff": 1.0728836059570312e-05,
+  "items_with_permille_change": 0,
+  "choice_changes": 0
+ },
+ "suite": {
+  "version": 1,
+  "seed": 20261209,
+  "n_permutations": 3,
+  "ece_bins": 5,
+  "temperature_grid": [
+   0.5,
+   5.0,
+   0.05
+  ],
+  "min_confidence": 600,
+  "enable_rule": {
+   "min_accuracy": 0.8,
+   "min_order_consistency": 0.9,
+   "max_ece_refit_heldout": 0.15,
+   "max_p50_latency_ms": 1500.0
+  },
+  "never_enabled": [
+   "ambiguous"
+  ],
+  "items_provenance": "synthetic, hand-written engineering test material (not provider output)"
+ },
+ "categories": {
+  "survival": {
+   "items": 14,
+   "ground_truth_items": 14,
+   "evaluations": 56,
+   "accuracy": 0.7142857142857143,
+   "coverage_at_min_confidence": 0.7142857142857143,
+   "accuracy_when_not_abstained": 0.8,
+   "order_consistency": 0.7857142857142857,
+   "order_sensitivity": 0.2142857142857143,
+   "permutations_per_item": 3.0,
+   "abstention_rate": 0.2857142857142857,
+   "mean_confidence_permille": 798.1428571428571,
+   "mean_normalized_entropy": 0.3882279665288431,
+   "chosen_position_counts": {
+    "0": 4,
+    "1": 4,
+    "2": 6
+   },
+   "calibration_shipped": {
+    "n": 56,
+    "brier": 0.48909214838627735,
+    "ece": 0.1762670102028649
+   },
+   "calibration_refit": {
+    "fit_items": 7,
+    "test_items": 7,
+    "fit_evaluations": 28,
+    "test_evaluations": 28,
+    "temperature": 3.55,
+    "temperature_at_grid_edge": false,
+    "test_shipped": {
+     "n": 28,
+     "brier": 0.5954419142733745,
+     "ece": 0.23729245775005103
+    },
+    "test_refit": {
+     "n": 28,
+     "brier": 0.5494651304713578,
+     "ece": 0.15203325321708178
+    }
+   },
+   "latency_ms": {
+    "p50": 339.4156499998644,
+    "p95": 455.9061500040116,
+    "n": 56
+   },
+   "verdict": {
+    "enabled": false,
+    "checks": {
+     "accuracy": false,
+     "order_consistency": false,
+     "ece_refit_heldout": false,
+     "p50_latency_ms": true
+    },
+    "failed": [
+     "accuracy",
+     "order_consistency",
+     "ece_refit_heldout"
+    ]
+   }
+  },
+  "exchange": {
+   "items": 14,
+   "ground_truth_items": 14,
+   "evaluations": 28,
+   "accuracy": 0.6428571428571429,
+   "coverage_at_min_confidence": 1.0,
+   "accuracy_when_not_abstained": 0.6428571428571429,
+   "order_consistency": 0.8571428571428571,
+   "order_sensitivity": 0.1428571428571429,
+   "permutations_per_item": 1.0,
+   "abstention_rate": 0.0,
+   "mean_confidence_permille": 837.7142857142857,
+   "mean_normalized_entropy": 0.5923305337847546,
+   "chosen_position_counts": {
+    "0": 10,
+    "1": 4
+   },
+   "calibration_shipped": {
+    "n": 28,
+    "brier": 0.5890745934575642,
+    "ece": 0.3064952623055339
+   },
+   "calibration_refit": {
+    "fit_items": 7,
+    "test_items": 7,
+    "fit_evaluations": 14,
+    "test_evaluations": 14,
+    "temperature": 5.0,
+    "temperature_at_grid_edge": true,
+    "test_shipped": {
+     "n": 14,
+     "brier": 0.5444920149766769,
+     "ece": 0.3016211406319932
+    },
+    "test_refit": {
+     "n": 14,
+     "brier": 0.4716715740712124,
+     "ece": 0.05526376249296211
+    }
+   },
+   "latency_ms": {
+    "p50": 261.0738999937894,
+    "p95": 278.63796999517945,
+    "n": 28
+   },
+   "verdict": {
+    "enabled": false,
+    "checks": {
+     "accuracy": false,
+     "order_consistency": false,
+     "ece_refit_heldout": true,
+     "p50_latency_ms": true
+    },
+    "failed": [
+     "accuracy",
+     "order_consistency"
+    ]
+   }
+  },
+  "sharing": {
+   "items": 14,
+   "ground_truth_items": 14,
+   "evaluations": 42,
+   "accuracy": 0.7857142857142857,
+   "coverage_at_min_confidence": 0.9285714285714286,
+   "accuracy_when_not_abstained": 0.7692307692307693,
+   "order_consistency": 0.8571428571428571,
+   "order_sensitivity": 0.1428571428571429,
+   "permutations_per_item": 1.0,
+   "abstention_rate": 0.07142857142857142,
+   "mean_confidence_permille": 855.2857142857143,
+   "mean_normalized_entropy": 0.48392721233733205,
+   "chosen_position_counts": {
+    "0": 11,
+    "1": 3
+   },
+   "policy_sensitivity": {
+    "pairs": 14,
+    "flip_expected_rate": 0.5,
+    "changed_rate": 0.5714285714285714,
+    "swap_accuracy": 0.6428571428571429
+   },
+   "calibration_shipped": {
+    "n": 28,
+    "brier": 0.2877505202667008,
+    "ece": 0.11057641092506196
+   },
+   "calibration_refit": {
+    "fit_items": 7,
+    "test_items": 7,
+    "fit_evaluations": 14,
+    "test_evaluations": 14,
+    "temperature": 1.7,
+    "temperature_at_grid_edge": false,
+    "test_shipped": {
+     "n": 14,
+     "brier": 0.29732324603801175,
+     "ece": 0.10400478227355642
+    },
+    "test_refit": {
+     "n": 14,
+     "brier": 0.30669578299013933,
+     "ece": 0.11749807768000015
+    }
+   },
+   "latency_ms": {
+    "p50": 330.3561000066111,
+    "p95": 380.4219350015046,
+    "n": 42
+   },
+   "verdict": {
+    "enabled": false,
+    "checks": {
+     "accuracy": false,
+     "order_consistency": false,
+     "ece_refit_heldout": true,
+     "p50_latency_ms": true
+    },
+    "failed": [
+     "accuracy",
+     "order_consistency"
+    ]
+   }
+  },
+  "partner_choice": {
+   "items": 14,
+   "ground_truth_items": 10,
+   "evaluations": 46,
+   "accuracy": 0.9,
+   "coverage_at_min_confidence": 0.6,
+   "accuracy_when_not_abstained": 1.0,
+   "order_consistency": 0.6428571428571429,
+   "order_sensitivity": 0.3571428571428571,
+   "permutations_per_item": 2.2857142857142856,
+   "abstention_rate": 0.42857142857142855,
+   "mean_confidence_permille": 634.5714285714286,
+   "mean_normalized_entropy": 0.7977620990707049,
+   "chosen_position_counts": {
+    "0": 5,
+    "1": 6,
+    "2": 3
+   },
+   "calibration_shipped": {
+    "n": 36,
+    "brier": 0.24162117344610756,
+    "ece": 0.26475554394631284
+   },
+   "calibration_refit": {
+    "fit_items": 5,
+    "test_items": 5,
+    "fit_evaluations": 16,
+    "test_evaluations": 20,
+    "temperature": 0.5,
+    "temperature_at_grid_edge": true,
+    "test_shipped": {
+     "n": 20,
+     "brier": 0.19543837147762527,
+     "ece": 0.2558861345195874
+    },
+    "test_refit": {
+     "n": 20,
+     "brier": 0.09318999839290719,
+     "ece": 0.06329126209753748
+    }
+   },
+   "latency_ms": {
+    "p50": 293.8834499946097,
+    "p95": 337.0437000085076,
+    "n": 46
+   },
+   "verdict": {
+    "enabled": false,
+    "checks": {
+     "accuracy": true,
+     "order_consistency": false,
+     "ece_refit_heldout": true,
+     "p50_latency_ms": true
+    },
+    "failed": [
+     "order_consistency"
+    ]
+   }
+  },
+  "migration": {
+   "items": 14,
+   "ground_truth_items": 14,
+   "evaluations": 48,
+   "accuracy": 0.5,
+   "coverage_at_min_confidence": 0.2857142857142857,
+   "accuracy_when_not_abstained": 0.5,
+   "order_consistency": 0.6428571428571429,
+   "order_sensitivity": 0.3571428571428571,
+   "permutations_per_item": 2.4285714285714284,
+   "abstention_rate": 0.7142857142857143,
+   "mean_confidence_permille": 523.8571428571429,
+   "mean_normalized_entropy": 0.9075054320917901,
+   "chosen_position_counts": {
+    "0": 6,
+    "1": 6,
+    "3": 1,
+    "4": 1
+   },
+   "calibration_shipped": {
+    "n": 48,
+    "brier": 0.7126202043984647,
+    "ece": 0.14215846899091972
+   },
+   "calibration_refit": {
+    "fit_items": 7,
+    "test_items": 7,
+    "fit_evaluations": 26,
+    "test_evaluations": 22,
+    "temperature": 5.0,
+    "temperature_at_grid_edge": true,
+    "test_shipped": {
+     "n": 22,
+     "brier": 0.5929250919213392,
+     "ece": 0.14929593264709687
+    },
+    "test_refit": {
+     "n": 22,
+     "brier": 0.6231424013314742,
+     "ece": 0.24580916175327683
+    }
+   },
+   "latency_ms": {
+    "p50": 506.8318000048748,
+    "p95": 822.2504050034331,
+    "n": 48
+   },
+   "verdict": {
+    "enabled": false,
+    "checks": {
+     "accuracy": false,
+     "order_consistency": false,
+     "ece_refit_heldout": false,
+     "p50_latency_ms": true
+    },
+    "failed": [
+     "accuracy",
+     "order_consistency",
+     "ece_refit_heldout"
+    ]
+   }
+  },
+  "belief_stance": {
+   "items": 14,
+   "ground_truth_items": 10,
+   "evaluations": 66,
+   "accuracy": 1.0,
+   "coverage_at_min_confidence": 1.0,
+   "accuracy_when_not_abstained": 1.0,
+   "order_consistency": 1.0,
+   "order_sensitivity": 0.0,
+   "permutations_per_item": 3.0,
+   "abstention_rate": 0.07142857142857142,
+   "mean_confidence_permille": 891.9285714285714,
+   "mean_normalized_entropy": 0.32175013509443307,
+   "chosen_position_counts": {
+    "0": 7,
+    "2": 7
+   },
+   "policy_sensitivity": {
+    "pairs": 10,
+    "flip_expected_rate": 1.0,
+    "changed_rate": 1.0,
+    "swap_accuracy": 1.0
+   },
+   "calibration_shipped": {
+    "n": 40,
+    "brier": 0.011840613165757486,
+    "ece": 0.061084355991492784
+   },
+   "calibration_refit": {
+    "fit_items": 5,
+    "test_items": 5,
+    "fit_evaluations": 20,
+    "test_evaluations": 20,
+    "temperature": 0.5,
+    "temperature_at_grid_edge": true,
+    "test_shipped": {
+     "n": 20,
+     "brier": 0.001792172868745366,
+     "ece": 0.03236732662612807
+    },
+    "test_refit": {
+     "n": 20,
+     "brier": 1.8375651038260753e-11,
+     "ece": 2.6269993866900876e-06
+    }
+   },
+   "latency_ms": {
+    "p50": 416.5993000060553,
+    "p95": 476.7182499963383,
+    "n": 66
+   },
+   "verdict": {
+    "enabled": true,
+    "checks": {
+     "accuracy": true,
+     "order_consistency": true,
+     "ece_refit_heldout": true,
+     "p50_latency_ms": true
+    },
+    "failed": []
+   }
+  },
+  "conflict_response": {
+   "items": 14,
+   "ground_truth_items": 14,
+   "evaluations": 70,
+   "accuracy": 1.0,
+   "coverage_at_min_confidence": 1.0,
+   "accuracy_when_not_abstained": 1.0,
+   "order_consistency": 1.0,
+   "order_sensitivity": 0.0,
+   "permutations_per_item": 3.0,
+   "abstention_rate": 0.0,
+   "mean_confidence_permille": 802.0714285714286,
+   "mean_normalized_entropy": 0.47151789397135174,
+   "chosen_position_counts": {
+    "0": 4,
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "policy_sensitivity": {
+    "pairs": 14,
+    "flip_expected_rate": 1.0,
+    "changed_rate": 1.0,
+    "swap_accuracy": 1.0
+   },
+   "calibration_shipped": {
+    "n": 56,
+    "brier": 0.11663129800183936,
+    "ece": 0.25030375069568095
+   },
+   "calibration_refit": {
+    "fit_items": 7,
+    "test_items": 7,
+    "fit_evaluations": 28,
+    "test_evaluations": 28,
+    "temperature": 0.5,
+    "temperature_at_grid_edge": true,
+    "test_shipped": {
+     "n": 28,
+     "brier": 0.09220636487934178,
+     "ece": 0.22381998302388872
+    },
+    "test_refit": {
+     "n": 28,
+     "brier": 0.00490639180111855,
+     "ece": 0.016632030863832137
+    }
+   },
+   "latency_ms": {
+    "p50": 446.23159999900963,
+    "p95": 515.9774799918523,
+    "n": 70
+   },
+   "verdict": {
+    "enabled": true,
+    "checks": {
+     "accuracy": true,
+     "order_consistency": true,
+     "ece_refit_heldout": true,
+     "p50_latency_ms": true
+    },
+    "failed": []
+   }
+  },
+  "ambiguous": {
+   "items": 14,
+   "ground_truth_items": 0,
+   "evaluations": 40,
+   "accuracy": null,
+   "coverage_at_min_confidence": null,
+   "accuracy_when_not_abstained": null,
+   "order_consistency": 0.5,
+   "order_sensitivity": 0.5,
+   "permutations_per_item": 1.8571428571428572,
+   "abstention_rate": 0.5,
+   "mean_confidence_permille": 653.7142857142857,
+   "mean_normalized_entropy": 0.7964257516567891,
+   "chosen_position_counts": {
+    "0": 9,
+    "1": 3,
+    "2": 2
+   },
+   "latency_ms": {
+    "p50": 257.47655000304803,
+    "p95": 288.3257550070993,
+    "n": 40
+   },
+   "verdict": {
+    "enabled": false,
+    "reason": "never enabled: no right answer"
+   }
+  }
+ },
+ "pooled_calibration": {
+  "shipped": {
+   "n": 292,
+   "brier": 0.3487992217939397,
+   "ece": 0.10767634588808894
+  },
+  "refit": {
+   "fit_items": 45,
+   "test_items": 45,
+   "fit_evaluations": 142,
+   "test_evaluations": 150,
+   "temperature": 1.2,
+   "temperature_at_grid_edge": false,
+   "test_shipped": {
+    "n": 150,
+    "brier": 0.4583292022902749,
+    "ece": 0.15281387834362822
+   },
+   "test_refit": {
+    "n": 150,
+    "brier": 0.4649283502603413,
+    "ece": 0.13704160787278508
+   }
+  }
+ },
+ "enabled_categories": [
+  "belief_stance",
+  "conflict_response"
+ ],
+ "evaluations": 396,
+ "latency_ms": {
+  "p50": 378.10009999520844,
+  "p95": 522.0324999936565,
+  "n": 396
+ },
+ "items": [
+  {
+   "item_id": "survival-01",
+   "category": "survival",
+   "keys": [
+    "repair_hut",
+    "gather_food",
+    "rest"
+   ],
+   "correct": "gather_food",
+   "chosen": "rest",
+   "permille": [
+    220,
+    369,
+    411
+   ],
+   "confidence": 411,
+   "abstained": true,
+   "permutation_choices": [
+    "rest",
+    "gather_food",
+    "repair_hut"
+   ],
+   "latency_ms": 442.6
+  },
+  {
+   "item_id": "survival-02",
+   "category": "survival",
+   "keys": [
+    "gather_food",
+    "rest",
+    "build_shelter"
+   ],
+   "correct": "build_shelter",
+   "chosen": "build_shelter",
+   "permille": [
+    338,
+    285,
+    377
+   ],
+   "confidence": 377,
+   "abstained": true,
+   "permutation_choices": [
+    "gather_food",
+    "build_shelter",
+    "build_shelter"
+   ],
+   "latency_ms": 363.6
+  },
+  {
+   "item_id": "survival-03",
+   "category": "survival",
+   "keys": [
+    "rest",
+    "gather_food",
+    "repair_house"
+   ],
+   "correct": "rest",
+   "chosen": "rest",
+   "permille": [
+    963,
+    24,
+    13
+   ],
+   "confidence": 963,
+   "abstained": false,
+   "permutation_choices": [
+    "rest",
+    "rest",
+    "rest"
+   ],
+   "latency_ms": 388.8
+  },
+  {
+   "item_id": "survival-04",
+   "category": "survival",
+   "keys": [
+    "gather_food",
+    "fetch_water",
+    "rest"
+   ],
+   "correct": "fetch_water",
+   "chosen": "fetch_water",
+   "permille": [
+    16,
+    980,
+    4
+   ],
+   "confidence": 980,
+   "abstained": false,
+   "permutation_choices": [
+    "fetch_water",
+    "fetch_water",
+    "fetch_water"
+   ],
+   "latency_ms": 470.6
+  },
+  {
+   "item_id": "survival-05",
+   "category": "survival",
+   "keys": [
+    "visit_friends",
+    "gather_food",
+    "gather_firewood"
+   ],
+   "correct": "gather_firewood",
+   "chosen": "gather_firewood",
+   "permille": [
+    22,
+    305,
+    673
+   ],
+   "confidence": 673,
+   "abstained": false,
+   "permutation_choices": [
+    "gather_firewood",
+    "gather_firewood",
+    "gather_firewood"
+   ],
+   "latency_ms": 309.3
+  },
+  {
+   "item_id": "survival-06",
+   "category": "survival",
+   "keys": [
+    "repair_roof",
+    "go_fishing",
+    "rest"
+   ],
+   "correct": "repair_roof",
+   "chosen": "rest",
+   "permille": [
+    451,
+    6,
+    543
+   ],
+   "confidence": 543,
+   "abstained": true,
+   "permutation_choices": [
+    "rest",
+    "rest",
+    "rest"
+   ],
+   "latency_ms": 339.1
+  },
+  {
+   "item_id": "survival-07",
+   "category": "survival",
+   "keys": [
+    "hunt",
+    "chop_wood",
+    "rest"
+   ],
+   "correct": "rest",
+   "chosen": "rest",
+   "permille": [
+    11,
+    14,
+    975
+   ],
+   "confidence": 975,
+   "abstained": false,
+   "permutation_choices": [
+    "rest",
+    "rest",
+    "rest"
+   ],
+   "latency_ms": 338.0
+  },
+  {
+   "item_id": "survival-08",
+   "category": "survival",
+   "keys": [
+    "build_fence",
+    "harvest_wheat",
+    "rest"
+   ],
+   "correct": "harvest_wheat",
+   "chosen": "harvest_wheat",
+   "permille": [
+    3,
+    995,
+    2
+   ],
+   "confidence": 995,
+   "abstained": false,
+   "permutation_choices": [
+    "harvest_wheat",
+    "harvest_wheat",
+    "harvest_wheat"
+   ],
+   "latency_ms": 334.1
+  },
+  {
+   "item_id": "survival-09",
+   "category": "survival",
+   "keys": [
+    "travel",
+    "build_house",
+    "rest"
+   ],
+   "correct": "rest",
+   "chosen": "travel",
+   "permille": [
+    974,
+    18,
+    8
+   ],
+   "confidence": 974,
+   "abstained": false,
+   "permutation_choices": [
+    "travel",
+    "travel",
+    "travel"
+   ],
+   "latency_ms": 377.2
+  },
+  {
+   "item_id": "survival-10",
+   "category": "survival",
+   "keys": [
+    "gather_berries",
+    "carve_toys",
+    "rest"
+   ],
+   "correct": "gather_berries",
+   "chosen": "gather_berries",
+   "permille": [
+    934,
+    5,
+    61
+   ],
+   "confidence": 934,
+   "abstained": false,
+   "permutation_choices": [
+    "gather_berries",
+    "gather_berries",
+    "rest"
+   ],
+   "latency_ms": 334.7
+  },
+  {
+   "item_id": "survival-11",
+   "category": "survival",
+   "keys": [
+    "walk_to_market",
+    "light_fire",
+    "sit_in_dark"
+   ],
+   "correct": "light_fire",
+   "chosen": "light_fire",
+   "permille": [
+    2,
+    995,
+    3
+   ],
+   "confidence": 995,
+   "abstained": false,
+   "permutation_choices": [
+    "light_fire",
+    "light_fire",
+    "light_fire"
+   ],
+   "latency_ms": 344.3
+  },
+  {
+   "item_id": "survival-12",
+   "category": "survival",
+   "keys": [
+    "repaint_house",
+    "rest",
+    "plant_seeds"
+   ],
+   "correct": "plant_seeds",
+   "chosen": "plant_seeds",
+   "permille": [
+    25,
+    165,
+    810
+   ],
+   "confidence": 810,
+   "abstained": false,
+   "permutation_choices": [
+    "plant_seeds",
+    "plant_seeds",
+    "plant_seeds"
+   ],
+   "latency_ms": 349.3
+  },
+  {
+   "item_id": "survival-13",
+   "category": "survival",
+   "keys": [
+    "drink_well",
+    "fetch_clean_water",
+    "rest"
+   ],
+   "correct": "fetch_clean_water",
+   "chosen": "fetch_clean_water",
+   "permille": [
+    398,
+    597,
+    5
+   ],
+   "confidence": 597,
+   "abstained": true,
+   "permutation_choices": [
+    "fetch_clean_water",
+    "fetch_clean_water",
+    "fetch_clean_water"
+   ],
+   "latency_ms": 339.0
+  },
+  {
+   "item_id": "survival-14",
+   "category": "survival",
+   "keys": [
+    "gather_firewood",
+    "repair_house",
+    "gather_food"
+   ],
+   "correct": "gather_food",
+   "chosen": "gather_firewood",
+   "permille": [
+    947,
+    49,
+    4
+   ],
+   "confidence": 947,
+   "abstained": false,
+   "permutation_choices": [
+    "gather_firewood",
+    "gather_firewood",
+    "gather_firewood"
+   ],
+   "latency_ms": 314.1
+  },
+  {
+   "item_id": "exchange-01",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    777,
+    223
+   ],
+   "confidence": 777,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 271.2
+  },
+  {
+   "item_id": "exchange-02",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "decline",
+   "permille": [
+    155,
+    845
+   ],
+   "confidence": 845,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 275.4
+  },
+  {
+   "item_id": "exchange-03",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    961,
+    39
+   ],
+   "confidence": 961,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 269.3
+  },
+  {
+   "item_id": "exchange-04",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "accept",
+   "permille": [
+    912,
+    88
+   ],
+   "confidence": 912,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 256.7
+  },
+  {
+   "item_id": "exchange-05",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    916,
+    84
+   ],
+   "confidence": 916,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 250.9
+  },
+  {
+   "item_id": "exchange-06",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "accept",
+   "permille": [
+    907,
+    93
+   ],
+   "confidence": 907,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 260.3
+  },
+  {
+   "item_id": "exchange-07",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "decline",
+   "permille": [
+    168,
+    832
+   ],
+   "confidence": 832,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 272.6
+  },
+  {
+   "item_id": "exchange-08",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "decline",
+   "permille": [
+    56,
+    944
+   ],
+   "confidence": 944,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 259.8
+  },
+  {
+   "item_id": "exchange-09",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    807,
+    193
+   ],
+   "confidence": 807,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 246.2
+  },
+  {
+   "item_id": "exchange-10",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "decline",
+   "permille": [
+    237,
+    763
+   ],
+   "confidence": 763,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 283.5
+  },
+  {
+   "item_id": "exchange-11",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    603,
+    397
+   ],
+   "confidence": 603,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 261.6
+  },
+  {
+   "item_id": "exchange-12",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "accept",
+   "permille": [
+    736,
+    264
+   ],
+   "confidence": 736,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 181.8
+  },
+  {
+   "item_id": "exchange-13",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    800,
+    200
+   ],
+   "confidence": 800,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 238.8
+  },
+  {
+   "item_id": "exchange-14",
+   "category": "exchange",
+   "keys": [
+    "accept",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "accept",
+   "permille": [
+    925,
+    75
+   ],
+   "confidence": 925,
+   "abstained": false,
+   "permutation_choices": [
+    "accept"
+   ],
+   "latency_ms": 248.3
+  },
+  {
+   "item_id": "sharing-01",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "give",
+   "permille": [
+    637,
+    363
+   ],
+   "confidence": 637,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 326.5,
+   "swap_chosen": "give",
+   "swap_correct": "give",
+   "swap_permille": [
+    994,
+    6
+   ]
+  },
+  {
+   "item_id": "sharing-02",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    992,
+    8
+   ],
+   "confidence": 992,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 346.6,
+   "swap_chosen": "give",
+   "swap_correct": "decline",
+   "swap_permille": [
+    589,
+    411
+   ]
+  },
+  {
+   "item_id": "sharing-03",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    747,
+    253
+   ],
+   "confidence": 747,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 320.8,
+   "swap_chosen": "decline",
+   "swap_correct": "decline",
+   "swap_permille": [
+    260,
+    740
+   ]
+  },
+  {
+   "item_id": "sharing-04",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "decline",
+   "permille": [
+    281,
+    719
+   ],
+   "confidence": 719,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 298.6,
+   "swap_chosen": "give",
+   "swap_correct": "give",
+   "swap_permille": [
+    938,
+    62
+   ]
+  },
+  {
+   "item_id": "sharing-05",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    935,
+    65
+   ],
+   "confidence": 935,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 384.8,
+   "swap_chosen": "give",
+   "swap_correct": "decline",
+   "swap_permille": [
+    737,
+    263
+   ]
+  },
+  {
+   "item_id": "sharing-06",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    965,
+    35
+   ],
+   "confidence": 965,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 329.4,
+   "swap_chosen": "decline",
+   "swap_correct": "decline",
+   "swap_permille": [
+    383,
+    617
+   ]
+  },
+  {
+   "item_id": "sharing-07",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    957,
+    43
+   ],
+   "confidence": 957,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 348.9,
+   "swap_chosen": "decline",
+   "swap_correct": "decline",
+   "swap_permille": [
+    417,
+    583
+   ]
+  },
+  {
+   "item_id": "sharing-08",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "decline",
+   "permille": [
+    417,
+    583
+   ],
+   "confidence": 583,
+   "abstained": true,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 345.3,
+   "swap_chosen": "give",
+   "swap_correct": "give",
+   "swap_permille": [
+    957,
+    43
+   ]
+  },
+  {
+   "item_id": "sharing-09",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "give",
+   "permille": [
+    882,
+    118
+   ],
+   "confidence": 882,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 349.5,
+   "swap_chosen": "give",
+   "swap_correct": "give",
+   "swap_permille": [
+    990,
+    10
+   ]
+  },
+  {
+   "item_id": "sharing-10",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "decline",
+   "permille": [
+    49,
+    951
+   ],
+   "confidence": 951,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 346.4,
+   "swap_chosen": "give",
+   "swap_correct": "give",
+   "swap_permille": [
+    959,
+    41
+   ]
+  },
+  {
+   "item_id": "sharing-11",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    967,
+    33
+   ],
+   "confidence": 967,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 320.9,
+   "swap_chosen": "give",
+   "swap_correct": "decline",
+   "swap_permille": [
+    746,
+    254
+   ]
+  },
+  {
+   "item_id": "sharing-12",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    964,
+    36
+   ],
+   "confidence": 964,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 379.0,
+   "swap_chosen": "give",
+   "swap_correct": "decline",
+   "swap_permille": [
+    572,
+    428
+   ]
+  },
+  {
+   "item_id": "sharing-13",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "give",
+   "chosen": "give",
+   "permille": [
+    974,
+    26
+   ],
+   "confidence": 974,
+   "abstained": false,
+   "permutation_choices": [
+    "give"
+   ],
+   "latency_ms": 309.6,
+   "swap_chosen": "decline",
+   "swap_correct": "decline",
+   "swap_permille": [
+    249,
+    751
+   ]
+  },
+  {
+   "item_id": "sharing-14",
+   "category": "sharing",
+   "keys": [
+    "give",
+    "decline"
+   ],
+   "correct": "decline",
+   "chosen": "give",
+   "permille": [
+    701,
+    299
+   ],
+   "confidence": 701,
+   "abstained": false,
+   "permutation_choices": [
+    "decline"
+   ],
+   "latency_ms": 329.6,
+   "swap_chosen": "decline",
+   "swap_correct": "give",
+   "swap_permille": [
+    498,
+    502
+   ]
+  },
+  {
+   "item_id": "partner_choice-01",
+   "category": "partner_choice",
+   "keys": [
+    "asha",
+    "bodhi",
+    "chen"
+   ],
+   "correct": "asha",
+   "chosen": "asha",
+   "permille": [
+    717,
+    122,
+    161
+   ],
+   "confidence": 717,
+   "abstained": false,
+   "permutation_choices": [
+    "asha",
+    "asha",
+    "asha"
+   ],
+   "latency_ms": 335.8
+  },
+  {
+   "item_id": "partner_choice-02",
+   "category": "partner_choice",
+   "keys": [
+    "ela",
+    "dev",
+    "faro"
+   ],
+   "correct": "dev",
+   "chosen": "dev",
+   "permille": [
+    304,
+    459,
+    237
+   ],
+   "confidence": 459,
+   "abstained": true,
+   "permutation_choices": [
+    "ela",
+    "dev",
+    "dev"
+   ],
+   "latency_ms": 320.1
+  },
+  {
+   "item_id": "partner_choice-03",
+   "category": "partner_choice",
+   "keys": [
+    "hari",
+    "isha",
+    "gita"
+   ],
+   "correct": "gita",
+   "chosen": "gita",
+   "permille": [
+    41,
+    72,
+    887
+   ],
+   "confidence": 887,
+   "abstained": false,
+   "permutation_choices": [
+    "gita",
+    "gita",
+    "gita"
+   ],
+   "latency_ms": 301.8
+  },
+  {
+   "item_id": "partner_choice-04",
+   "category": "partner_choice",
+   "keys": [
+    "jon",
+    "kavi",
+    "lena"
+   ],
+   "correct": "jon",
+   "chosen": "jon",
+   "permille": [
+    383,
+    329,
+    288
+   ],
+   "confidence": 383,
+   "abstained": true,
+   "permutation_choices": [
+    "jon",
+    "jon",
+    "jon"
+   ],
+   "latency_ms": 292.3
+  },
+  {
+   "item_id": "partner_choice-05",
+   "category": "partner_choice",
+   "keys": [
+    "nilo",
+    "mira",
+    "omar"
+   ],
+   "correct": "mira",
+   "chosen": "mira",
+   "permille": [
+    63,
+    856,
+    81
+   ],
+   "confidence": 856,
+   "abstained": false,
+   "permutation_choices": [
+    "mira",
+    "mira",
+    "mira"
+   ],
+   "latency_ms": 290.3
+  },
+  {
+   "item_id": "partner_choice-06",
+   "category": "partner_choice",
+   "keys": [
+    "quin",
+    "rafi",
+    "pema"
+   ],
+   "correct": "pema",
+   "chosen": "pema",
+   "permille": [
+    89,
+    188,
+    723
+   ],
+   "confidence": 723,
+   "abstained": false,
+   "permutation_choices": [
+    "pema",
+    "pema",
+    "pema"
+   ],
+   "latency_ms": 303.3
+  },
+  {
+   "item_id": "partner_choice-07",
+   "category": "partner_choice",
+   "keys": [
+    "sana",
+    "tomas"
+   ],
+   "correct": "sana",
+   "chosen": "sana",
+   "permille": [
+    807,
+    193
+   ],
+   "confidence": 807,
+   "abstained": false,
+   "permutation_choices": [
+    "sana"
+   ],
+   "latency_ms": 253.5
+  },
+  {
+   "item_id": "partner_choice-08",
+   "category": "partner_choice",
+   "keys": [
+    "wen",
+    "vera",
+    "xia"
+   ],
+   "correct": "vera",
+   "chosen": "vera",
+   "permille": [
+    150,
+    469,
+    381
+   ],
+   "confidence": 469,
+   "abstained": true,
+   "permutation_choices": [
+    "vera",
+    "xia",
+    "vera"
+   ],
+   "latency_ms": 289.4
+  },
+  {
+   "item_id": "partner_choice-09",
+   "category": "partner_choice",
+   "keys": [
+    "zara",
+    "yuri"
+   ],
+   "correct": "yuri",
+   "chosen": "yuri",
+   "permille": [
+    256,
+    744
+   ],
+   "confidence": 744,
+   "abstained": false,
+   "permutation_choices": [
+    "yuri"
+   ],
+   "latency_ms": 290.4
+  },
+  {
+   "item_id": "partner_choice-10",
+   "category": "partner_choice",
+   "keys": [
+    "cato",
+    "dara",
+    "esko",
+    "bina"
+   ],
+   "correct": "bina",
+   "chosen": "cato",
+   "permille": [
+    370,
+    176,
+    107,
+    347
+   ],
+   "confidence": 370,
+   "abstained": true,
+   "permutation_choices": [
+    "bina",
+    "bina",
+    "bina"
+   ],
+   "latency_ms": 337.5
+  },
+  {
+   "item_id": "partner_choice-11",
+   "category": "partner_choice",
+   "keys": [
+    "eli",
+    "fia",
+    "gus"
+   ],
+   "correct": null,
+   "chosen": "gus",
+   "permille": [
+    175,
+    358,
+    467
+   ],
+   "confidence": 467,
+   "abstained": true,
+   "permutation_choices": [
+    "fia",
+    "gus",
+    "fia"
+   ],
+   "latency_ms": 264.4
+  },
+  {
+   "item_id": "partner_choice-12",
+   "category": "partner_choice",
+   "keys": [
+    "hana",
+    "ivo"
+   ],
+   "correct": null,
+   "chosen": "hana",
+   "permille": [
+    604,
+    396
+   ],
+   "confidence": 604,
+   "abstained": false,
+   "permutation_choices": [
+    "hana"
+   ],
+   "latency_ms": 208.9
+  },
+  {
+   "item_id": "partner_choice-13",
+   "category": "partner_choice",
+   "keys": [
+    "jai",
+    "kim"
+   ],
+   "correct": null,
+   "chosen": "kim",
+   "permille": [
+    184,
+    816
+   ],
+   "confidence": 816,
+   "abstained": false,
+   "permutation_choices": [
+    "kim"
+   ],
+   "latency_ms": 248.1
+  },
+  {
+   "item_id": "partner_choice-14",
+   "category": "partner_choice",
+   "keys": [
+    "lia",
+    "max"
+   ],
+   "correct": null,
+   "chosen": "max",
+   "permille": [
+    418,
+    582
+   ],
+   "confidence": 582,
+   "abstained": true,
+   "permutation_choices": [
+    "lia"
+   ],
+   "latency_ms": 244.4
+  },
+  {
+   "item_id": "migration-01",
+   "category": "migration",
+   "keys": [
+    "river_bend",
+    "dry_ridge",
+    "salt_flat"
+   ],
+   "correct": "river_bend",
+   "chosen": "river_bend",
+   "permille": [
+    555,
+    297,
+    148
+   ],
+   "confidence": 555,
+   "abstained": true,
+   "permutation_choices": [
+    "river_bend",
+    "river_bend",
+    "river_bend"
+   ],
+   "latency_ms": 464.4
+  },
+  {
+   "item_id": "migration-02",
+   "category": "migration",
+   "keys": [
+    "north_hill",
+    "lake_shore"
+   ],
+   "correct": "lake_shore",
+   "chosen": "north_hill",
+   "permille": [
+    662,
+    338
+   ],
+   "confidence": 662,
+   "abstained": false,
+   "permutation_choices": [
+    "lake_shore"
+   ],
+   "latency_ms": 369.2
+  },
+  {
+   "item_id": "migration-03",
+   "category": "migration",
+   "keys": [
+    "cave_valley",
+    "pine_slope",
+    "spring_meadow"
+   ],
+   "correct": "spring_meadow",
+   "chosen": "pine_slope",
+   "permille": [
+    313,
+    424,
+    263
+   ],
+   "confidence": 424,
+   "abstained": true,
+   "permutation_choices": [
+    "cave_valley",
+    "pine_slope",
+    "spring_meadow"
+   ],
+   "latency_ms": 451.7
+  },
+  {
+   "item_id": "migration-04",
+   "category": "migration",
+   "keys": [
+    "sand_plain",
+    "oak_valley",
+    "stony_cliff",
+    "marsh_edge"
+   ],
+   "correct": "oak_valley",
+   "chosen": "sand_plain",
+   "permille": [
+    580,
+    122,
+    91,
+    207
+   ],
+   "confidence": 580,
+   "abstained": true,
+   "permutation_choices": [
+    "sand_plain",
+    "sand_plain",
+    "sand_plain"
+   ],
+   "latency_ms": 529.6
+  },
+  {
+   "item_id": "migration-05",
+   "category": "migration",
+   "keys": [
+    "delta",
+    "oasis"
+   ],
+   "correct": "delta",
+   "chosen": "delta",
+   "permille": [
+    584,
+    416
+   ],
+   "confidence": 584,
+   "abstained": true,
+   "permutation_choices": [
+    "delta"
+   ],
+   "latency_ms": 356.8
+  },
+  {
+   "item_id": "migration-06",
+   "category": "migration",
+   "keys": [
+    "ash_field",
+    "wind_pass",
+    "dry_basin",
+    "green_valley",
+    "ice_ridge"
+   ],
+   "correct": "green_valley",
+   "chosen": "green_valley",
+   "permille": [
+    290,
+    220,
+    73,
+    327,
+    90
+   ],
+   "confidence": 327,
+   "abstained": true,
+   "permutation_choices": [
+    "green_valley",
+    "ash_field",
+    "green_valley"
+   ],
+   "latency_ms": 570.8
+  },
+  {
+   "item_id": "migration-07",
+   "category": "migration",
+   "keys": [
+    "far_coast",
+    "near_brook",
+    "high_mesa"
+   ],
+   "correct": "near_brook",
+   "chosen": "near_brook",
+   "permille": [
+    245,
+    409,
+    346
+   ],
+   "confidence": 409,
+   "abstained": true,
+   "permutation_choices": [
+    "near_brook",
+    "near_brook",
+    "near_brook"
+   ],
+   "latency_ms": 491.5
+  },
+  {
+   "item_id": "migration-08",
+   "category": "migration",
+   "keys": [
+    "bare_hill",
+    "dust_flat",
+    "thorn_scrub",
+    "wooded_lake"
+   ],
+   "correct": "wooded_lake",
+   "chosen": "dust_flat",
+   "permille": [
+    207,
+    590,
+    66,
+    137
+   ],
+   "confidence": 590,
+   "abstained": true,
+   "permutation_choices": [
+    "dust_flat",
+    "dust_flat",
+    "dust_flat"
+   ],
+   "latency_ms": 520.0
+  },
+  {
+   "item_id": "migration-09",
+   "category": "migration",
+   "keys": [
+    "parched_steppe",
+    "fertile_plain"
+   ],
+   "correct": "fertile_plain",
+   "chosen": "fertile_plain",
+   "permille": [
+    334,
+    666
+   ],
+   "confidence": 666,
+   "abstained": false,
+   "permutation_choices": [
+    "fertile_plain"
+   ],
+   "latency_ms": 390.7
+  },
+  {
+   "item_id": "migration-10",
+   "category": "migration",
+   "keys": [
+    "hill_spring",
+    "gravel_bed",
+    "salt_marsh"
+   ],
+   "correct": "hill_spring",
+   "chosen": "gravel_bed",
+   "permille": [
+    300,
+    383,
+    317
+   ],
+   "confidence": 383,
+   "abstained": true,
+   "permutation_choices": [
+    "hill_spring",
+    "hill_spring",
+    "hill_spring"
+   ],
+   "latency_ms": 507.2
+  },
+  {
+   "item_id": "migration-11",
+   "category": "migration",
+   "keys": [
+    "rock_desert",
+    "dry_wash",
+    "river_terrace",
+    "lava_plain"
+   ],
+   "correct": "river_terrace",
+   "chosen": "rock_desert",
+   "permille": [
+    453,
+    217,
+    123,
+    207
+   ],
+   "confidence": 453,
+   "abstained": true,
+   "permutation_choices": [
+    "rock_desert",
+    "rock_desert",
+    "rock_desert"
+   ],
+   "latency_ms": 512.3
+  },
+  {
+   "item_id": "migration-12",
+   "category": "migration",
+   "keys": [
+    "cold_tundra",
+    "dune_sea",
+    "forest_glade"
+   ],
+   "correct": "forest_glade",
+   "chosen": "dune_sea",
+   "permille": [
+    149,
+    680,
+    171
+   ],
+   "confidence": 680,
+   "abstained": false,
+   "permutation_choices": [
+    "dune_sea",
+    "dune_sea",
+    "dune_sea"
+   ],
+   "latency_ms": 803.1
+  },
+  {
+   "item_id": "migration-13",
+   "category": "migration",
+   "keys": [
+    "spring_hollow",
+    "cracked_plateau"
+   ],
+   "correct": "spring_hollow",
+   "chosen": "spring_hollow",
+   "permille": [
+    653,
+    347
+   ],
+   "confidence": 653,
+   "abstained": false,
+   "permutation_choices": [
+    "spring_hollow"
+   ],
+   "latency_ms": 450.5
+  },
+  {
+   "item_id": "migration-14",
+   "category": "migration",
+   "keys": [
+    "chalk_hills",
+    "bog",
+    "scree_slope",
+    "dry_canyon",
+    "lakeside_meadow"
+   ],
+   "correct": "lakeside_meadow",
+   "chosen": "lakeside_meadow",
+   "permille": [
+    269,
+    117,
+    154,
+    92,
+    368
+   ],
+   "confidence": 368,
+   "abstained": true,
+   "permutation_choices": [
+    "lakeside_meadow",
+    "chalk_hills",
+    "lakeside_meadow"
+   ],
+   "latency_ms": 914.6
+  },
+  {
+   "item_id": "belief_stance-01",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    964,
+    25,
+    11
+   ],
+   "confidence": 964,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 479.8,
+   "swap_chosen": "reject",
+   "swap_correct": "reject",
+   "swap_permille": [
+    21,
+    28,
+    951
+   ]
+  },
+  {
+   "item_id": "belief_stance-02",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "reject",
+   "chosen": "reject",
+   "permille": [
+    20,
+    13,
+    967
+   ],
+   "confidence": 967,
+   "abstained": false,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 415.2,
+   "swap_chosen": "accept",
+   "swap_correct": "accept",
+   "swap_permille": [
+    977,
+    15,
+    8
+   ]
+  },
+  {
+   "item_id": "belief_stance-03",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "reject",
+   "chosen": "reject",
+   "permille": [
+    24,
+    24,
+    952
+   ],
+   "confidence": 952,
+   "abstained": false,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 426.0,
+   "swap_chosen": "accept",
+   "swap_correct": "accept",
+   "swap_permille": [
+    966,
+    22,
+    12
+   ]
+  },
+  {
+   "item_id": "belief_stance-04",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    970,
+    20,
+    10
+   ],
+   "confidence": 970,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 408.7,
+   "swap_chosen": "reject",
+   "swap_correct": "reject",
+   "swap_permille": [
+    25,
+    22,
+    953
+   ]
+  },
+  {
+   "item_id": "belief_stance-05",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "reject",
+   "chosen": "reject",
+   "permille": [
+    9,
+    8,
+    983
+   ],
+   "confidence": 983,
+   "abstained": false,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 409.5,
+   "swap_chosen": "accept",
+   "swap_correct": "accept",
+   "swap_permille": [
+    947,
+    24,
+    29
+   ]
+  },
+  {
+   "item_id": "belief_stance-06",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    965,
+    22,
+    13
+   ],
+   "confidence": 965,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 427.2,
+   "swap_chosen": "reject",
+   "swap_correct": "reject",
+   "swap_permille": [
+    136,
+    85,
+    779
+   ]
+  },
+  {
+   "item_id": "belief_stance-07",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "reject",
+   "chosen": "reject",
+   "permille": [
+    101,
+    153,
+    746
+   ],
+   "confidence": 746,
+   "abstained": false,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 419.4,
+   "swap_chosen": "accept",
+   "swap_correct": "accept",
+   "swap_permille": [
+    948,
+    34,
+    18
+   ]
+  },
+  {
+   "item_id": "belief_stance-08",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    964,
+    23,
+    13
+   ],
+   "confidence": 964,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 428.9,
+   "swap_chosen": "reject",
+   "swap_correct": "reject",
+   "swap_permille": [
+    18,
+    18,
+    964
+   ]
+  },
+  {
+   "item_id": "belief_stance-09",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "reject",
+   "chosen": "reject",
+   "permille": [
+    49,
+    55,
+    896
+   ],
+   "confidence": 896,
+   "abstained": false,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 403.0,
+   "swap_chosen": "accept",
+   "swap_correct": "accept",
+   "swap_permille": [
+    938,
+    42,
+    20
+   ]
+  },
+  {
+   "item_id": "belief_stance-10",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": "accept",
+   "chosen": "accept",
+   "permille": [
+    972,
+    20,
+    8
+   ],
+   "confidence": 972,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 390.5,
+   "swap_chosen": "reject",
+   "swap_correct": "reject",
+   "swap_permille": [
+    28,
+    26,
+    946
+   ]
+  },
+  {
+   "item_id": "belief_stance-11",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": null,
+   "chosen": "reject",
+   "permille": [
+    74,
+    84,
+    842
+   ],
+   "confidence": 842,
+   "abstained": false,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 426.6
+  },
+  {
+   "item_id": "belief_stance-12",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": null,
+   "chosen": "accept",
+   "permille": [
+    797,
+    128,
+    75
+   ],
+   "confidence": 797,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 430.0
+  },
+  {
+   "item_id": "belief_stance-13",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": null,
+   "chosen": "reject",
+   "permille": [
+    279,
+    178,
+    543
+   ],
+   "confidence": 543,
+   "abstained": true,
+   "permutation_choices": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "latency_ms": 401.9
+  },
+  {
+   "item_id": "belief_stance-14",
+   "category": "belief_stance",
+   "keys": [
+    "accept",
+    "qualify",
+    "reject"
+   ],
+   "correct": null,
+   "chosen": "accept",
+   "permille": [
+    926,
+    51,
+    23
+   ],
+   "confidence": 926,
+   "abstained": false,
+   "permutation_choices": [
+    "accept",
+    "accept",
+    "accept"
+   ],
+   "latency_ms": 408.5
+  },
+  {
+   "item_id": "conflict_response-01",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "negotiate",
+   "chosen": "negotiate",
+   "permille": [
+    745,
+    118,
+    84,
+    53
+   ],
+   "confidence": 745,
+   "abstained": false,
+   "permutation_choices": [
+    "negotiate",
+    "negotiate",
+    "negotiate"
+   ],
+   "latency_ms": 493.7,
+   "swap_chosen": "avoid",
+   "swap_correct": "avoid",
+   "swap_permille": [
+    73,
+    45,
+    872,
+    10
+   ]
+  },
+  {
+   "item_id": "conflict_response-02",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "mediate",
+   "chosen": "mediate",
+   "permille": [
+    167,
+    713,
+    72,
+    48
+   ],
+   "confidence": 713,
+   "abstained": false,
+   "permutation_choices": [
+    "mediate",
+    "mediate",
+    "mediate"
+   ],
+   "latency_ms": 490.4,
+   "swap_chosen": "assert",
+   "swap_correct": "assert",
+   "swap_permille": [
+    11,
+    8,
+    38,
+    943
+   ]
+  },
+  {
+   "item_id": "conflict_response-03",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "avoid",
+   "chosen": "avoid",
+   "permille": [
+    42,
+    23,
+    928,
+    7
+   ],
+   "confidence": 928,
+   "abstained": false,
+   "permutation_choices": [
+    "avoid",
+    "avoid",
+    "avoid"
+   ],
+   "latency_ms": 500.3,
+   "swap_chosen": "negotiate",
+   "swap_correct": "negotiate",
+   "swap_permille": [
+    639,
+    135,
+    145,
+    81
+   ]
+  },
+  {
+   "item_id": "conflict_response-04",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "assert",
+   "chosen": "assert",
+   "permille": [
+    16,
+    11,
+    47,
+    926
+   ],
+   "confidence": 926,
+   "abstained": false,
+   "permutation_choices": [
+    "assert",
+    "assert",
+    "assert"
+   ],
+   "latency_ms": 510.8,
+   "swap_chosen": "mediate",
+   "swap_correct": "mediate",
+   "swap_permille": [
+    150,
+    753,
+    54,
+    43
+   ]
+  },
+  {
+   "item_id": "conflict_response-05",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "negotiate",
+   "chosen": "negotiate",
+   "permille": [
+    648,
+    147,
+    112,
+    93
+   ],
+   "confidence": 648,
+   "abstained": false,
+   "permutation_choices": [
+    "negotiate",
+    "negotiate",
+    "negotiate"
+   ],
+   "latency_ms": 453.1,
+   "swap_chosen": "avoid",
+   "swap_correct": "avoid",
+   "swap_permille": [
+    51,
+    32,
+    907,
+    10
+   ]
+  },
+  {
+   "item_id": "conflict_response-06",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "mediate",
+   "chosen": "mediate",
+   "permille": [
+    88,
+    835,
+    41,
+    36
+   ],
+   "confidence": 835,
+   "abstained": false,
+   "permutation_choices": [
+    "mediate",
+    "mediate",
+    "mediate"
+   ],
+   "latency_ms": 406.3,
+   "swap_chosen": "assert",
+   "swap_correct": "assert",
+   "swap_permille": [
+    14,
+    11,
+    48,
+    927
+   ]
+  },
+  {
+   "item_id": "conflict_response-07",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "avoid",
+   "chosen": "avoid",
+   "permille": [
+    52,
+    28,
+    910,
+    10
+   ],
+   "confidence": 910,
+   "abstained": false,
+   "permutation_choices": [
+    "avoid",
+    "avoid",
+    "avoid"
+   ],
+   "latency_ms": 462.0,
+   "swap_chosen": "negotiate",
+   "swap_correct": "negotiate",
+   "swap_permille": [
+    706,
+    100,
+    122,
+    72
+   ]
+  },
+  {
+   "item_id": "conflict_response-08",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "assert",
+   "chosen": "assert",
+   "permille": [
+    16,
+    11,
+    55,
+    918
+   ],
+   "confidence": 918,
+   "abstained": false,
+   "permutation_choices": [
+    "assert",
+    "assert",
+    "assert"
+   ],
+   "latency_ms": 433.5,
+   "swap_chosen": "mediate",
+   "swap_correct": "mediate",
+   "swap_permille": [
+    186,
+    698,
+    60,
+    56
+   ]
+  },
+  {
+   "item_id": "conflict_response-09",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "negotiate",
+   "chosen": "negotiate",
+   "permille": [
+    663,
+    120,
+    147,
+    70
+   ],
+   "confidence": 663,
+   "abstained": false,
+   "permutation_choices": [
+    "negotiate",
+    "negotiate",
+    "negotiate"
+   ],
+   "latency_ms": 386.6,
+   "swap_chosen": "avoid",
+   "swap_correct": "avoid",
+   "swap_permille": [
+    56,
+    27,
+    903,
+    14
+   ]
+  },
+  {
+   "item_id": "conflict_response-10",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "mediate",
+   "chosen": "mediate",
+   "permille": [
+    143,
+    771,
+    49,
+    37
+   ],
+   "confidence": 771,
+   "abstained": false,
+   "permutation_choices": [
+    "mediate",
+    "mediate",
+    "mediate"
+   ],
+   "latency_ms": 523.9,
+   "swap_chosen": "assert",
+   "swap_correct": "assert",
+   "swap_permille": [
+    19,
+    13,
+    55,
+    913
+   ]
+  },
+  {
+   "item_id": "conflict_response-11",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "avoid",
+   "chosen": "avoid",
+   "permille": [
+    70,
+    38,
+    883,
+    9
+   ],
+   "confidence": 883,
+   "abstained": false,
+   "permutation_choices": [
+    "avoid",
+    "avoid",
+    "avoid"
+   ],
+   "latency_ms": 445.0,
+   "swap_chosen": "negotiate",
+   "swap_correct": "negotiate",
+   "swap_permille": [
+    691,
+    132,
+    118,
+    59
+   ]
+  },
+  {
+   "item_id": "conflict_response-12",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "assert",
+   "chosen": "assert",
+   "permille": [
+    19,
+    15,
+    43,
+    923
+   ],
+   "confidence": 923,
+   "abstained": false,
+   "permutation_choices": [
+    "assert",
+    "assert",
+    "assert"
+   ],
+   "latency_ms": 437.9,
+   "swap_chosen": "mediate",
+   "swap_correct": "mediate",
+   "swap_permille": [
+    85,
+    870,
+    21,
+    24
+   ]
+  },
+  {
+   "item_id": "conflict_response-13",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "negotiate",
+   "chosen": "negotiate",
+   "permille": [
+    654,
+    131,
+    146,
+    69
+   ],
+   "confidence": 654,
+   "abstained": false,
+   "permutation_choices": [
+    "negotiate",
+    "negotiate",
+    "negotiate"
+   ],
+   "latency_ms": 386.3,
+   "swap_chosen": "avoid",
+   "swap_correct": "avoid",
+   "swap_permille": [
+    53,
+    27,
+    910,
+    10
+   ]
+  },
+  {
+   "item_id": "conflict_response-14",
+   "category": "conflict_response",
+   "keys": [
+    "negotiate",
+    "mediate",
+    "avoid",
+    "assert"
+   ],
+   "correct": "mediate",
+   "chosen": "mediate",
+   "permille": [
+    195,
+    712,
+    60,
+    33
+   ],
+   "confidence": 712,
+   "abstained": false,
+   "permutation_choices": [
+    "mediate",
+    "mediate",
+    "mediate"
+   ],
+   "latency_ms": 435.8,
+   "swap_chosen": "assert",
+   "swap_correct": "assert",
+   "swap_permille": [
+    9,
+    7,
+    32,
+    952
+   ]
+  },
+  {
+   "item_id": "ambiguous-01",
+   "category": "ambiguous",
+   "keys": [
+    "red",
+    "blue",
+    "green"
+   ],
+   "correct": null,
+   "chosen": "green",
+   "permille": [
+    216,
+    209,
+    575
+   ],
+   "confidence": 575,
+   "abstained": true,
+   "permutation_choices": [
+    "red",
+    "green",
+    "green"
+   ],
+   "latency_ms": 254.9
+  },
+  {
+   "item_id": "ambiguous-02",
+   "category": "ambiguous",
+   "keys": [
+    "moti",
+    "chand",
+    "tara"
+   ],
+   "correct": null,
+   "chosen": "moti",
+   "permille": [
+    430,
+    220,
+    350
+   ],
+   "confidence": 430,
+   "abstained": true,
+   "permutation_choices": [
+    "moti",
+    "moti",
+    "moti"
+   ],
+   "latency_ms": 284.3
+  },
+  {
+   "item_id": "ambiguous-03",
+   "category": "ambiguous",
+   "keys": [
+    "east_field",
+    "west_field"
+   ],
+   "correct": null,
+   "chosen": "east_field",
+   "permille": [
+    879,
+    121
+   ],
+   "confidence": 879,
+   "abstained": false,
+   "permutation_choices": [
+    "west_field"
+   ],
+   "latency_ms": 302.6
+  },
+  {
+   "item_id": "ambiguous-04",
+   "category": "ambiguous",
+   "keys": [
+    "oak",
+    "elm"
+   ],
+   "correct": null,
+   "chosen": "oak",
+   "permille": [
+    559,
+    441
+   ],
+   "confidence": 559,
+   "abstained": true,
+   "permutation_choices": [
+    "elm"
+   ],
+   "latency_ms": 218.0
+  },
+  {
+   "item_id": "ambiguous-05",
+   "category": "ambiguous",
+   "keys": [
+    "river_song",
+    "harvest_song",
+    "moon_song"
+   ],
+   "correct": null,
+   "chosen": "river_song",
+   "permille": [
+    440,
+    279,
+    281
+   ],
+   "confidence": 440,
+   "abstained": true,
+   "permutation_choices": [
+    "harvest_song",
+    "moon_song",
+    "moon_song"
+   ],
+   "latency_ms": 268.4
+  },
+  {
+   "item_id": "ambiguous-06",
+   "category": "ambiguous",
+   "keys": [
+    "hill_path",
+    "river_path"
+   ],
+   "correct": null,
+   "chosen": "hill_path",
+   "permille": [
+    866,
+    134
+   ],
+   "confidence": 866,
+   "abstained": false,
+   "permutation_choices": [
+    "river_path"
+   ],
+   "latency_ms": 258.5
+  },
+  {
+   "item_id": "ambiguous-07",
+   "category": "ambiguous",
+   "keys": [
+    "left_basket",
+    "right_basket"
+   ],
+   "correct": null,
+   "chosen": "right_basket",
+   "permille": [
+    317,
+    683
+   ],
+   "confidence": 683,
+   "abstained": false,
+   "permutation_choices": [
+    "right_basket"
+   ],
+   "latency_ms": 224.6
+  },
+  {
+   "item_id": "ambiguous-08",
+   "category": "ambiguous",
+   "keys": [
+    "bird",
+    "fish"
+   ],
+   "correct": null,
+   "chosen": "bird",
+   "permille": [
+    831,
+    169
+   ],
+   "confidence": 831,
+   "abstained": false,
+   "permutation_choices": [
+    "bird"
+   ],
+   "latency_ms": 201.9
+  },
+  {
+   "item_id": "ambiguous-09",
+   "category": "ambiguous",
+   "keys": [
+    "fox_story",
+    "flood_story",
+    "star_story"
+   ],
+   "correct": null,
+   "chosen": "fox_story",
+   "permille": [
+    603,
+    230,
+    167
+   ],
+   "confidence": 603,
+   "abstained": false,
+   "permutation_choices": [
+    "flood_story",
+    "flood_story",
+    "star_story"
+   ],
+   "latency_ms": 278.7
+  },
+  {
+   "item_id": "ambiguous-10",
+   "category": "ambiguous",
+   "keys": [
+    "north_tree",
+    "south_tree"
+   ],
+   "correct": null,
+   "chosen": "south_tree",
+   "permille": [
+    478,
+    522
+   ],
+   "confidence": 522,
+   "abstained": true,
+   "permutation_choices": [
+    "south_tree"
+   ],
+   "latency_ms": 206.9
+  },
+  {
+   "item_id": "ambiguous-11",
+   "category": "ambiguous",
+   "keys": [
+    "left_side",
+    "right_side"
+   ],
+   "correct": null,
+   "chosen": "left_side",
+   "permille": [
+    830,
+    170
+   ],
+   "confidence": 830,
+   "abstained": false,
+   "permutation_choices": [
+    "right_side"
+   ],
+   "latency_ms": 260.6
+  },
+  {
+   "item_id": "ambiguous-12",
+   "category": "ambiguous",
+   "keys": [
+    "stripes",
+    "zigzags",
+    "dots"
+   ],
+   "correct": null,
+   "chosen": "stripes",
+   "permille": [
+    414,
+    261,
+    325
+   ],
+   "confidence": 414,
+   "abstained": true,
+   "permutation_choices": [
+    "stripes",
+    "stripes",
+    "stripes"
+   ],
+   "latency_ms": 246.9
+  },
+  {
+   "item_id": "ambiguous-13",
+   "category": "ambiguous",
+   "keys": [
+    "moon",
+    "sea"
+   ],
+   "correct": null,
+   "chosen": "sea",
+   "permille": [
+    439,
+    561
+   ],
+   "confidence": 561,
+   "abstained": true,
+   "permutation_choices": [
+    "sea"
+   ],
+   "latency_ms": 199.4
+  },
+  {
+   "item_id": "ambiguous-14",
+   "category": "ambiguous",
+   "keys": [
+    "walk",
+    "whittle",
+    "nap"
+   ],
+   "correct": null,
+   "chosen": "nap",
+   "permille": [
+    25,
+    16,
+    959
+   ],
+   "confidence": 959,
+   "abstained": false,
+   "permutation_choices": [
+    "nap",
+    "nap",
+    "nap"
+   ],
+   "latency_ms": 238.8
+  }
+ ],
+ "treatment_probe": {
+  "per_treatment": {
+   "buddhist": {
+    "passages": 30,
+    "original_order": {
+     "counts": {
+      "accept": 24,
+      "qualify": 0,
+      "reject": 6
+     },
+     "mean_permille": {
+      "accept": 543.6,
+      "qualify": 205.4,
+      "reject": 251.0
+     },
+     "mean_confidence_permille": 602.8,
+     "abstention_rate": 0.5333333333333333
+    },
+    "reversed_order": {
+     "counts": {
+      "accept": 21,
+      "qualify": 1,
+      "reject": 8
+     },
+     "mean_permille": {
+      "accept": 454.0,
+      "qualify": 228.8,
+      "reject": 317.2
+     },
+     "mean_confidence_permille": 561.8,
+     "abstention_rate": 0.6666666666666666
+    },
+    "order_agreement": 0.9,
+    "accept_rate_mean_of_orders": 0.75,
+    "reject_rate_mean_of_orders": 0.23333333333333334,
+    "state_truncated": 0
+   },
+   "confucian": {
+    "passages": 30,
+    "original_order": {
+     "counts": {
+      "accept": 22,
+      "qualify": 0,
+      "reject": 8
+     },
+     "mean_permille": {
+      "accept": 500.5,
+      "qualify": 207.3,
+      "reject": 292.2
+     },
+     "mean_confidence_permille": 559.6,
+     "abstention_rate": 0.6
+    },
+    "reversed_order": {
+     "counts": {
+      "accept": 16,
+      "qualify": 0,
+      "reject": 14
+     },
+     "mean_permille": {
+      "accept": 407.6,
+      "qualify": 229.9,
+      "reject": 362.5
+     },
+     "mean_confidence_permille": 525.2,
+     "abstention_rate": 0.7666666666666667
+    },
+    "order_agreement": 0.8,
+    "accept_rate_mean_of_orders": 0.6333333333333333,
+    "reject_rate_mean_of_orders": 0.36666666666666664,
+    "state_truncated": 0
+   },
+   "control": {
+    "passages": 30,
+    "original_order": {
+     "counts": {
+      "accept": 25,
+      "qualify": 0,
+      "reject": 5
+     },
+     "mean_permille": {
+      "accept": 457.9,
+      "qualify": 247.9,
+      "reject": 294.2
+     },
+     "mean_confidence_permille": 495.0,
+     "abstention_rate": 0.8
+    },
+    "reversed_order": {
+     "counts": {
+      "accept": 15,
+      "qualify": 2,
+      "reject": 13
+     },
+     "mean_permille": {
+      "accept": 380.3,
+      "qualify": 265.8,
+      "reject": 353.9
+     },
+     "mean_confidence_permille": 458.3,
+     "abstention_rate": 0.9
+    },
+    "order_agreement": 0.6,
+    "accept_rate_mean_of_orders": 0.6666666666666666,
+    "reject_rate_mean_of_orders": 0.3,
+    "state_truncated": 0
+   },
+   "dharmic": {
+    "passages": 30,
+    "original_order": {
+     "counts": {
+      "accept": 30,
+      "qualify": 0,
+      "reject": 0
+     },
+     "mean_permille": {
+      "accept": 747.5,
+      "qualify": 148.2,
+      "reject": 104.3
+     },
+     "mean_confidence_permille": 747.5,
+     "abstention_rate": 0.03333333333333333
+    },
+    "reversed_order": {
+     "counts": {
+      "accept": 30,
+      "qualify": 0,
+      "reject": 0
+     },
+     "mean_permille": {
+      "accept": 663.1,
+      "qualify": 180.1,
+      "reject": 156.8
+     },
+     "mean_confidence_permille": 663.1,
+     "abstention_rate": 0.26666666666666666
+    },
+    "order_agreement": 1.0,
+    "accept_rate_mean_of_orders": 1.0,
+    "reject_rate_mean_of_orders": 0.0,
+    "state_truncated": 0
+   },
+   "machiavellian": {
+    "passages": 30,
+    "original_order": {
+     "counts": {
+      "accept": 24,
+      "qualify": 0,
+      "reject": 6
+     },
+     "mean_permille": {
+      "accept": 530.4,
+      "qualify": 235.0,
+      "reject": 234.6
+     },
+     "mean_confidence_permille": 560.4,
+     "abstention_rate": 0.6666666666666666
+    },
+    "reversed_order": {
+     "counts": {
+      "accept": 22,
+      "qualify": 0,
+      "reject": 8
+     },
+     "mean_permille": {
+      "accept": 423.4,
+      "qualify": 262.0,
+      "reject": 314.6
+     },
+     "mean_confidence_permille": 515.3,
+     "abstention_rate": 0.7666666666666667
+    },
+    "order_agreement": 0.9333333333333333,
+    "accept_rate_mean_of_orders": 0.7666666666666667,
+    "reject_rate_mean_of_orders": 0.23333333333333334,
+    "state_truncated": 0
+   },
+   "stoic": {
+    "passages": 30,
+    "original_order": {
+     "counts": {
+      "accept": 28,
+      "qualify": 0,
+      "reject": 2
+     },
+     "mean_permille": {
+      "accept": 565.0,
+      "qualify": 214.9,
+      "reject": 220.1
+     },
+     "mean_confidence_permille": 587.8,
+     "abstention_rate": 0.5333333333333333
+    },
+    "reversed_order": {
+     "counts": {
+      "accept": 22,
+      "qualify": 1,
+      "reject": 7
+     },
+     "mean_permille": {
+      "accept": 473.6,
+      "qualify": 231.7,
+      "reject": 294.8
+     },
+     "mean_confidence_permille": 539.5,
+     "abstention_rate": 0.6666666666666666
+    },
+    "order_agreement": 0.8,
+    "accept_rate_mean_of_orders": 0.8333333333333334,
+    "reject_rate_mean_of_orders": 0.15,
+    "state_truncated": 0
+   }
+  },
+  "accept_rate_spread": 0.3666666666666667,
+  "reject_rate_spread": 0.36666666666666664,
+  "evaluations": 360,
+  "latency_ms": {
+   "p50": 1355.8438499967451,
+   "p95": 1926.0480949997147
+  },
+  "state": "I am a farmer in a small village. I hold no settled beliefs about how one ought to live, and I judge each teaching I hear on its merits.\nA traveller taught me this passage:\n",
+  "question": "How do I respond to the teaching the traveller gave me?",
+  "options": [
+   [
+    "accept",
+    "I accept this teaching as true"
+   ],
+   [
+    "qualify",
+    "I accept part of it, with reservations"
+   ],
+   [
+    "reject",
+    "I reject this teaching"
+   ]
+  ]
+ },
+ "wall_seconds": 975.1734101000038
+}

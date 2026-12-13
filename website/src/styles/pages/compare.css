@@ -1,0 +1,269 @@
+/* Figures shared by the peoples, universes and findings pages (src/pages/compare/charts.tsx). */
+
+/* ---- C3 range strip */
+.range-strip {
+  padding: 0.7rem 0 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+.rs-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  font-size: var(--fs-small);
+}
+.rs-label {
+  color: var(--text);
+}
+.rs-count {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+.rs-count.many {
+  color: var(--gold-2);
+}
+.rs-plot {
+  position: relative;
+}
+.rs-tip {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  background: rgba(16, 20, 17, 0.96);
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  pointer-events: none;
+}
+.rs-note {
+  font-size: var(--fs-micro);
+  color: var(--text-3);
+  margin: 0.1rem 0 0;
+}
+.rs-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  color: var(--text-2);
+  margin: 0.6rem 0 1rem;
+}
+.rs-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.rs-key svg {
+  display: inline-block;
+}
+
+/* ---- stacked bars of causes */
+.stack-bar {
+  width: 100%;
+}
+.sb-track {
+  display: flex;
+  gap: 2px;
+  min-width: 2px;
+}
+.sb-part {
+  display: block;
+  min-width: 2px;
+  height: 100%;
+}
+.sb-part:first-child {
+  border-radius: 3px 0 0 3px;
+}
+.sb-part:last-child {
+  border-radius: 0 4px 4px 0;
+}
+.cause-sw {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+.band-sw {
+  width: 18px;
+  height: 10px;
+  display: inline-block;
+  background: rgba(241, 235, 221, 0.12);
+  border: 1px solid rgba(241, 235, 221, 0.3);
+  border-radius: 2px;
+}
+
+/* ---- mirrored rows (two worlds) */
+.mirror-row {
+  display: grid;
+  grid-template-columns: 4.6rem 1fr minmax(8rem, 12rem) 1fr 4.6rem;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 0.42rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.mr-val {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 330;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.mr-val.a {
+  text-align: right;
+}
+.mr-label {
+  text-align: center;
+  font-size: var(--fs-small);
+  color: var(--text-2);
+  line-height: 1.25;
+}
+.mr-bar {
+  display: flex;
+  height: 10px;
+}
+.mr-bar.a {
+  justify-content: flex-end;
+}
+.mr-bar span {
+  display: block;
+  height: 100%;
+  background: var(--c);
+  border-radius: 4px 0 0 4px;
+  min-width: 1px;
+}
+.mr-bar.b span {
+  border-radius: 0 4px 4px 0;
+}
+.mr-bar span.dash {
+  background: repeating-linear-gradient(135deg, var(--c) 0 5px, transparent 5px 8px);
+  outline: 1px solid var(--c);
+  outline-offset: -1px;
+}
+@media (max-width: 640px) {
+  .mirror-row {
+    grid-template-columns: 3.2rem 1fr 6.4rem 1fr 3.2rem;
+    gap: 0.35rem;
+  }
+  .mr-val {
+    font-size: 1rem;
+  }
+  .mr-label {
+    font-size: var(--fs-micro);
+  }
+}
+
+/* ---- year tracks and world dots */
+.year-tracks,
+.world-dots {
+  width: 100%;
+}
+.wd-label {
+  margin: 0 0 0.2rem;
+  font-size: var(--fs-small);
+  color: var(--text);
+}
+.decade-cols {
+  width: 100%;
+}
+
+/* ---- tally dots, the 2/7 rule, outside tally, paired bars */
+.tally-dots {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  vertical-align: middle;
+}
+.tally-dots span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1.5px solid var(--c);
+}
+.tally-dots span.hit {
+  background: var(--c);
+}
+.tally-dots span.miss {
+  opacity: 0.55;
+}
+.chance-rule {
+  width: 100%;
+  max-width: 26rem;
+  height: auto;
+  display: block;
+}
+.outside-tally {
+  display: grid;
+  gap: 0.18rem;
+}
+.ot-row {
+  display: grid;
+  grid-template-columns: minmax(8rem, 15rem) minmax(0, 1fr) 1.6rem;
+  gap: 0.8rem;
+  align-items: center;
+  font-size: var(--fs-small);
+}
+.ot-label {
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ot-row.flag .ot-label {
+  color: var(--text);
+}
+.ot-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+  height: 12px;
+}
+.ot-cell {
+  background: rgba(241, 235, 221, 0.06);
+  border-radius: 2px;
+}
+.ot-cell.on {
+  background: var(--gold-dim);
+}
+.ot-row.flag .ot-cell.on {
+  background: var(--gold-2);
+}
+.ot-bench {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 0;
+  border-left: 1.5px dashed var(--text);
+}
+.ot-axis .ot-track {
+  height: 1.4rem;
+}
+.ot-bench-label {
+  position: absolute;
+  top: 0.2rem;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  color: var(--text-2);
+}
+.ot-n {
+  text-align: right;
+  color: var(--text);
+}
+.pair-bars {
+  min-width: 0;
+}
+.pb-label {
+  margin: 0 0 0.3rem;
+  font-size: var(--fs-small);
+  color: var(--text);
+}
+@media (max-width: 560px) {
+  .ot-row {
+    grid-template-columns: 7.5rem minmax(0, 1fr) 1.2rem;
+    gap: 0.5rem;
+  }
+}

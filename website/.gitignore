@@ -1,0 +1,4 @@
+.scratch/
+test-results/
+playwright-report/
+screenshots/

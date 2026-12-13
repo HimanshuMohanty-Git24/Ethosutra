@@ -1,0 +1,166 @@
+/* Shared page-level pieces. Page-specific styles live in styles/pages/<page>.css, imported by each page. */
+
+.nf-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  columns: 2 18rem;
+  column-gap: 3rem;
+}
+.nf-list li {
+  border-top: 1px solid var(--line);
+  break-inside: avoid;
+}
+.nf-list a {
+  display: block;
+  padding: 0.8rem 0;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: var(--text);
+}
+.nf-list a:hover {
+  color: var(--gold-2);
+}
+
+/* world canvas containers */
+.world-canvas,
+.ring2d {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.world-canvas canvas {
+  display: block;
+  touch-action: none;
+}
+.ring2d {
+  display: grid;
+  place-items: center;
+}
+.scene-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  white-space: nowrap;
+  padding: 0.2em 0.6em;
+  border-radius: 999px;
+  background: rgba(10, 13, 11, 0.72);
+  border: 1px solid color-mix(in srgb, var(--c) 60%, transparent);
+  user-select: none;
+}
+.scene-label::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--c);
+  margin-right: 0.5em;
+  vertical-align: 1px;
+}
+
+/* bars */
+.bar-rows {
+  display: grid;
+  gap: 0.55rem;
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr minmax(4.5rem, auto);
+  gap: 0.9rem;
+  align-items: center;
+  font-size: var(--fs-small);
+}
+.bar-label {
+  color: var(--text-2);
+  min-width: 0;
+}
+.bar-track {
+  position: relative;
+  height: 14px;
+}
+.bar-fill {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  bottom: 2px;
+  background: var(--c);
+  border-radius: 0 4px 4px 0;
+}
+.bar-fill.dash {
+  background: repeating-linear-gradient(135deg, var(--c) 0 5px, transparent 5px 8px);
+  outline: 1px solid var(--c);
+  outline-offset: -1px;
+}
+.bar-range {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  background: rgba(241, 235, 221, 0.09);
+  border-left: 1px solid rgba(241, 235, 221, 0.35);
+  border-right: 1px solid rgba(241, 235, 221, 0.35);
+}
+.bar-value {
+  text-align: right;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+.bar-note {
+  display: block;
+  color: var(--text-3);
+  font-size: 0.66rem;
+}
+.bar-range-key {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.4rem 0 0;
+}
+.bar-range-swatch {
+  width: 18px;
+  height: 10px;
+  background: rgba(241, 235, 221, 0.09);
+  border-left: 1px solid rgba(241, 235, 221, 0.35);
+  border-right: 1px solid rgba(241, 235, 221, 0.35);
+}
+.pyramid {
+  width: 100%;
+  height: auto;
+}
+.spark {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* a quiet card */
+.card {
+  background: linear-gradient(180deg, var(--surface), var(--bg-raise));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2);
+  padding: clamp(1.1rem, 0.8rem + 1vw, 1.6rem);
+}
+.card.link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition:
+    border-color var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
+}
+.card.link:hover {
+  border-color: var(--line-gold);
+  transform: translateY(-2px);
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 1.6rem 2rem;
+}

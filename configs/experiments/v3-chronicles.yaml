@@ -1,0 +1,36 @@
+# V3 Chronicles (MasterPromptV3.md; protocol research/protocols/v3-chronicles.md).
+# Six matched regions, one per treatment; the only treatment-dependent input is each society's curriculum.
+# Treatment -> region assignment: treatments sorted by sha256("v3-chronicles-assignment:<seed>:<treatment>").
+run_id: v3-chronicles-002  # -001 was stopped on day 30 before any life history (protocol change log)
+profile: chronicles
+seed: 20261213
+treatments: [stoic, buddhist, control, dharmic, confucian, machiavellian]
+founders_per_society: 20
+horizon_years: 100
+time_mode: adaptive
+checkpoint_every_years: 1
+frame_every_days: 30
+cognition:
+  mode: external
+  provider: codex
+  tiers:
+    luna: {model: gpt-5.6-luna, reasoning_effort: low}
+    terra: {model: gpt-5.6-terra, reasoning_effort: low}
+    sol: {model: gpt-5.6-sol, reasoning_effort: medium}
+    astra: {model: gpt-5.6-sol, reasoning_effort: high}
+  external_budget: 600
+  education_passages: 4
+  contact_reserve_per_society: 10
+  laya_enabled: true
+  laya_categories: [conflict_response]
+  laya_shadow: true
+  laya_min_confidence_permille: 600
+  # temperatures selected by the evaluation's pre-specified refit (research/reports/laya-evaluation.json)
+  laya_temperature_permille: {conflict_response: 500, belief_stance: 500}
+world:
+  atlas:
+    contact_year: 60
+notes: >
+  Pre-registered. Laya acts only on conflict_response, which passed the four pre-specified criteria (no
+  treatment-sensitivity probe was run for it); belief_stance also passed them but is scored in shadow only,
+  because the probe found a treatment-correlated accept rate.

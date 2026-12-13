@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use Ethosutra, its datasets or its findings, please cite it as below. Ethosutra is an exploratory
+  computational artificial-life experiment; it has not been peer-reviewed.
+title: "Ethosutra — Season One: Genesis"
+abstract: >-
+  Ethosutra is an open-source computational artificial life experiment investigating how philosophical education,
+  cognitive architecture and chance shape the development of simulated societies across generations. In Season One,
+  six founding populations of twenty individuals, each educated with a different curriculum (Stoic, Buddhist,
+  Dharmic, Confucian, Machiavellian, and a neutral control), lived one hundred simulated years in an event-sourced,
+  deterministic world, with a language model deciding scored situations and local rules deciding the rest. The
+  release contains the engine, the research protocols and reports, the evidence derived from five recorded
+  histories, and the public website.
+type: software
+authors:
+  - given-names: Hima
+    alias: HimaBuilds
+version: 1.0.0
+date-released: 2026-12-13
+license: Apache-2.0
+repository-code: "https://github.com/HimanshuMohanty-Git24/Ethosutra"
+keywords:
+  - artificial life
+  - agent-based modeling
+  - multi-agent systems
+  - large language models
+  - computational social science
+  - philosophy
+  - event sourcing
+  - simulation

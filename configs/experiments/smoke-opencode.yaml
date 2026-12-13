@@ -1,0 +1,23 @@
+# Genuine provider smoke test (V2) for OpenCode with a free model: gateway, schemas, isolation, routines,
+# pause and resume end to end, before Universe C. Same shape as smoke-codex. Engineering test data.
+experiment:
+  id: smoke-opencode
+  description: "V2 smoke: OpenCode deepseek-v4.1-flash-free, routines on"
+  universe: C
+  seed: 20261208
+  societies:
+    - {treatment: dharmic}
+    - {treatment: control}
+  founders_per_society: 1
+  horizon_days: 1
+  cognition:
+    policy: llm
+    model:
+      provider: opencode
+      model_id: opencode/deepseek-v4.1-flash-free
+    routines: {enabled: true}
+    education:
+      enabled: true
+      passages_per_founder: 1
+      synthesis: false
+  engineering_test_data: true

@@ -1,0 +1,19 @@
+# Stages B + C validation run on Kaggle (research/protocols/staged-validation.md).
+# Experiment definition: configs/legacy/kaggle/val-001.yaml (embedded into the job at submission).
+# Expected cost: 18 agents x 3 days; ~600-900 decisions + 126 education + ~54 reflection calls.
+# The run ends when the 3-day horizon completes; wall_seconds is only the chunk ceiling.
+# Weights: the pinned, hash-verified Hugging Face snapshot is fetched by the job itself (ADR 0006);
+# attaching the fetch job's output instead cost 27 min of reading in bench-001. If ADR 0007 selects a
+# Kaggle Models checkpoint, replace fetch_specs with its model_sources and set internet: false.
+kind: simulate
+purpose: "Stages B+C validation: 6 societies x 3 founders, 3 days, real LLM"
+gpu: true
+internet: true
+wall_seconds: 3000
+model_sources: []
+payload:
+  fetch_specs:
+    - configs/remote/fetch-qwen3-4b-2507.yaml
+  config_file: configs/legacy/kaggle/val-001.yaml
+  resume: false
+  margin_seconds: 600

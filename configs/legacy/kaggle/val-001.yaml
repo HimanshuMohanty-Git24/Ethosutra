@@ -1,0 +1,37 @@
+# Stages B + C combined validation run (research/protocols/staged-validation.md).
+# Genuine LLM-driven agents; NOT engineering test data. One society per locked treatment,
+# 3 founders each, 3 simulated days, education on, daily reflection (validation-only deviation).
+# The model block is fixed by ADR 0006 (model selection) after bench-001.
+experiment:
+  id: val-001
+  description: "Stages B+C: autonomy and philosophical grounding validation, 6 x 3 founders, 3 days"
+  seed: 20261208
+  societies:
+    - {treatment: dharmic}
+    - {treatment: buddhist}
+    - {treatment: stoic}
+    - {treatment: confucian}
+    - {treatment: machiavellian}
+    - {treatment: control}
+  founders_per_society: 3
+  horizon_days: 3
+  cognition:
+    policy: llm
+    reflection_interval_days: 1
+    model:
+      provider: transformers
+      model_id: Qwen3-4B-Instruct-2507
+      extra: {variation: qwen3-4b-instruct-2507}
+      devices: [0, 1]
+      dtype: float16
+      batch_size: 8
+      max_batch_tokens: 36000
+      max_new_tokens: 350
+      temperature: 0.7
+      top_p: 0.9
+    education:
+      enabled: true
+      passages_per_founder: 6
+      synthesis: true
+      anonymize_names: false
+  engineering_test_data: false

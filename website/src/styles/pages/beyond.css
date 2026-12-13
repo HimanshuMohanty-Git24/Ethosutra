@@ -1,0 +1,1159 @@
+/* ------------------------------------------------------------ XI · Beyond the World
+   A film and a gallery: one full-bleed opening, then rooms of plates. Dark ground, muted gold, the images carry it. */
+.beyond {
+  background: var(--ink-0);
+}
+.beyond .gold {
+  color: var(--gold-2);
+}
+
+/* ---------- the firmament */
+.b-hero {
+  position: relative;
+  min-height: calc(100svh - var(--header-h));
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  isolation: isolate;
+  border-bottom: 1px solid var(--line);
+}
+.b-hero-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.b-hero-sky img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% 12%;
+  transform-origin: 64% 20%;
+  animation: b-drift 90s var(--ease-in-out) infinite alternate;
+  filter: saturate(0.85) brightness(0.92);
+}
+.b-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(10, 13, 11, 0.35) 0%, rgba(10, 13, 11, 0.05) 30%, rgba(10, 13, 11, 0.72) 68%, var(--ink-0) 100%),
+    linear-gradient(90deg, rgba(10, 13, 11, 0.75) 0%, rgba(10, 13, 11, 0) 60%);
+}
+@keyframes b-drift {
+  from {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(-2.5%, 1.5%, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .b-hero-sky img {
+    animation: none;
+  }
+}
+html.no-motion .b-hero-sky img {
+  animation: none;
+}
+.b-hero-body {
+  padding-block: clamp(5rem, 3rem + 10vh, 12rem) clamp(2.5rem, 1.5rem + 4vh, 5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  grid-template-areas:
+    'eyebrow eyebrow'
+    'title title'
+    'lead epigraph'
+    'nav nav';
+  column-gap: clamp(2rem, 1rem + 5vw, 8rem);
+  align-items: end;
+}
+.b-hero-body .eyebrow {
+  grid-area: eyebrow;
+}
+.b-hero-title {
+  grid-area: title;
+  font-size: var(--fs-colossal);
+  line-height: 0.88;
+  letter-spacing: -0.035em;
+  margin: 1rem 0 clamp(1.2rem, 1rem + 1.5vw, 2.4rem);
+  font-weight: 300;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.5);
+}
+.b-hero-title em {
+  color: var(--gold-2);
+  font-style: italic;
+}
+.b-hero-lead {
+  grid-area: lead;
+  max-width: 40rem;
+  margin: 0;
+  color: var(--text);
+}
+.b-epigraph {
+  grid-area: epigraph;
+  margin: 0;
+  max-width: 28rem;
+  justify-self: end;
+}
+.b-hero-nav {
+  grid-area: nav;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+  margin-top: clamp(2rem, 1rem + 3vh, 3.5rem);
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.b-hero-nav a {
+  color: var(--text-2);
+  text-decoration: none;
+}
+.b-hero-nav a:hover,
+.b-hero-nav a:focus-visible {
+  color: var(--gold-2);
+}
+.b-hero-credit {
+  position: absolute;
+  right: var(--gutter);
+  top: 1rem;
+  margin: 0;
+  max-width: 34rem;
+  text-align: right;
+  color: var(--text-3);
+}
+.b-hero-credit a {
+  color: inherit;
+}
+
+/* ---------- quotations */
+.b-quote {
+  margin: 1.6rem 0;
+  padding-left: 1.2rem;
+  border-left: 1px solid var(--line-gold);
+}
+.b-quote blockquote {
+  margin: 0;
+}
+.b-quote p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 350;
+  font-size: clamp(1.1rem, 0.95rem + 0.45vw, 1.4rem);
+  line-height: 1.45;
+  color: var(--ivory);
+}
+.b-quote figcaption {
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: 0.04em;
+  color: var(--text-3);
+}
+.b-quote--large p {
+  font-size: clamp(1.45rem, 1rem + 1.6vw, 2.5rem);
+  line-height: 1.3;
+}
+.b-epigraph p {
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.3rem);
+}
+
+/* ---------- section heads */
+.b-act {
+  position: relative;
+}
+.b-sechead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 1rem clamp(2rem, 1rem + 4vw, 6rem);
+  align-items: end;
+  margin-bottom: clamp(2rem, 1rem + 3vw, 4rem);
+}
+.b-sechead .section-title {
+  margin-bottom: 0;
+}
+.b-intro {
+  margin: 0 0 0.3rem;
+  color: var(--text-2);
+}
+
+/* ---------- art */
+.b-art {
+  margin: 0;
+}
+.b-art-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.9);
+}
+.b-art-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.b-credit {
+  margin-top: 0.6rem;
+  font-size: var(--fs-micro);
+  line-height: 1.5;
+  color: var(--text-3);
+  max-width: 60rem;
+}
+.b-credit a {
+  color: var(--text-2);
+}
+.b-credit-lead {
+  color: var(--text-2);
+}
+
+/* ---------- Act I: the seat outside */
+.b-seat {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 2.6fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: start;
+}
+.b-seat-art .b-art-frame img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 55% 45%;
+}
+.b-seat-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.2rem, 0.8rem + 2vw, 3rem);
+}
+.b-col-h {
+  font-size: var(--fs-h3);
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line-gold);
+  color: var(--ivory);
+}
+.b-ledger {
+  margin: 0;
+  display: grid;
+  gap: 1.3rem;
+}
+.b-ledger dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+.b-ledger dd {
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: 1.6;
+  color: var(--text-2);
+}
+.b-ledger dd .numeral {
+  font-size: 1.6rem;
+  color: var(--ivory);
+}
+.b-ledger dd .faint {
+  display: block;
+  margin-top: 0.35rem;
+}
+
+/* ---------- Act II: the plates */
+.b-plates {
+  display: grid;
+  gap: clamp(5rem, 3rem + 7vw, 11rem);
+}
+.b-plate {
+  width: 100%;
+  max-width: var(--full);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.b-plate-head {
+  margin-bottom: 1.1rem;
+}
+.b-plate-num {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 0 0 0.6rem;
+}
+.b-plate-num .numeral {
+  font-size: clamp(2.4rem, 1.6rem + 2vw, 4rem);
+  color: var(--gold-2);
+  font-style: italic;
+}
+.b-plate-num .micro {
+  font-family: var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.b-plate-head h3 {
+  font-size: clamp(2rem, 1.3rem + 2.2vw, 3.6rem);
+  line-height: 1;
+  margin: 0;
+  font-weight: 350;
+  color: var(--ivory);
+}
+.b-plate-text > p,
+.b-cols > div > p {
+  color: var(--text-2);
+  line-height: 1.7;
+  max-width: 40rem;
+}
+.b-fit {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 2rem;
+  margin: 1.8rem 0 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+.b-fit dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.45rem;
+}
+.b-fit > div + div dt {
+  color: var(--text-3);
+}
+.b-fit dd {
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: 1.65;
+  color: var(--text-2);
+}
+.b-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: end;
+}
+.b-cols .b-fit {
+  grid-template-columns: 1fr;
+  margin-top: 0;
+}
+
+/* I · cave and VIII · edge: image left, text right */
+.b-plate--cave,
+.b-plate--flammarion {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: center;
+}
+.b-plate--flammarion {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: start;
+}
+.b-plate--flammarion .b-plate-media {
+  position: sticky;
+  top: calc(var(--header-h) + 1.5rem);
+}
+
+/* II · the dreamer: a wide band, text beneath */
+.b-plate--vishnu {
+  max-width: none;
+  padding-inline: 0;
+}
+.b-bleed {
+  margin-bottom: clamp(2rem, 1rem + 3vw, 4rem);
+}
+.b-bleed .b-art-frame {
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.b-bleed .b-art-frame img {
+  max-height: min(82vh, 70rem);
+  width: auto;
+  max-width: min(100% - 2 * var(--gutter), var(--full));
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+  box-shadow: 0 40px 120px -40px rgba(0, 0, 0, 0.95);
+}
+.b-bleed .b-credit {
+  max-width: var(--full);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.b-plate--vishnu > .b-plate-text {
+  max-width: var(--full);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* III · the butterfly: text left, painting right */
+.b-plate--butterfly {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: center;
+}
+
+/* IV · Indra's net */
+.b-indra {
+  margin: clamp(1.5rem, 1rem + 2vw, 3rem) 0 0;
+}
+.b-indra-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem 1.5rem;
+  margin-bottom: 0.8rem;
+}
+.b-indra-head p {
+  margin: 0;
+}
+.b-indra-stage {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2);
+  background: radial-gradient(70% 70% at 50% 50%, rgba(29, 53, 66, 0.35), transparent 75%), var(--ink-0);
+}
+.b-indra-stage canvas {
+  display: block;
+  width: 100%;
+}
+.b-indra-cap p {
+  margin: 0.9rem 0 0;
+  max-width: 60rem;
+  font-size: var(--fs-small);
+  color: var(--text-2);
+}
+.b-indra-cap b {
+  color: var(--ivory);
+  font-weight: 500;
+}
+
+/* V · the compass: two Blakes */
+.b-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.3fr);
+  gap: clamp(1rem, 0.6rem + 1.5vw, 2.5rem);
+  align-items: end;
+  margin-bottom: clamp(2rem, 1rem + 3vw, 4rem);
+}
+
+/* VI · Laplace: the deep field behind the words */
+.b-plate--laplace {
+  max-width: none;
+  position: relative;
+  padding-block: clamp(5rem, 3rem + 8vw, 12rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+.b-laplace-field {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.b-laplace-field img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.b-laplace-field::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 70% at 50% 50%, rgba(10, 13, 11, 0.82), rgba(10, 13, 11, 0.35) 80%), linear-gradient(180deg, var(--ink-0), transparent 18%, transparent 82%, var(--ink-0));
+}
+.b-laplace-body {
+  max-width: 62rem;
+  margin-inline: auto;
+}
+.b-laplace-body .b-plate-head {
+  text-align: center;
+}
+.b-laplace-body .b-plate-num {
+  justify-content: center;
+}
+.b-laplace-body .b-quote {
+  border-left: 0;
+  padding-left: 0;
+  text-align: center;
+  margin: 2.2rem auto;
+}
+.b-plate--laplace > .b-credit {
+  position: absolute;
+  bottom: 1rem;
+  right: var(--gutter);
+  max-width: 34rem;
+  text-align: right;
+}
+
+/* VII · five possible worlds */
+.b-worlds {
+  list-style: none;
+  margin: clamp(2rem, 1rem + 3vw, 4rem) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--line-2);
+}
+.b-worlds li {
+  display: grid;
+  align-content: start;
+  gap: 0.4rem;
+  padding: 1.4rem 1rem 1.2rem 0;
+  border-right: 1px solid var(--line);
+  padding-left: 1rem;
+  position: relative;
+}
+.b-worlds li:first-child {
+  padding-left: 0;
+}
+.b-worlds li:last-child {
+  border-right: 0;
+}
+.b-worlds li::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--c);
+}
+.b-worlds li.is-branch::before {
+  background: repeating-linear-gradient(90deg, var(--c) 0 7px, transparent 7px 11px);
+}
+.b-world-n {
+  font-size: clamp(2.6rem, 1.6rem + 3vw, 5.4rem);
+  color: var(--ivory);
+}
+.b-world-t {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--text);
+}
+.b-worlds-note {
+  margin-top: 0.8rem;
+}
+
+/* VIII · Flammarion: Bovi's reply */
+.b-reply {
+  margin: 1.2rem 0;
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius-2);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.b-reply blockquote {
+  margin: 0;
+}
+.b-reply p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+.b-reply figcaption {
+  margin-top: 0.6rem;
+  color: var(--text-3);
+}
+
+/* IX · the modern versions */
+.b-plate--modern {
+  max-width: var(--wide);
+}
+.b-modern {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 0.6rem + 2vw, 3rem);
+}
+.b-modern li {
+  border-top: 1px solid var(--line-2);
+  padding-top: 1rem;
+}
+.b-modern-y {
+  font-size: clamp(2rem, 1.4rem + 1.6vw, 3.2rem);
+  color: var(--gold-2);
+}
+.b-modern p {
+  font-size: var(--fs-small);
+  line-height: 1.65;
+  color: var(--text-2);
+}
+.b-modern b {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ---------- Act III: alignment in miniature */
+.b-mirror {
+  display: grid;
+  gap: clamp(3rem, 2rem + 4vw, 6rem);
+}
+.b-mirror-a {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: center;
+}
+.b-matrix {
+  display: grid;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-2);
+  overflow: hidden;
+}
+.b-mx-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) repeat(2, minmax(0, 1fr));
+}
+.b-mx-row + .b-mx-row {
+  border-top: 1px solid var(--line);
+}
+.b-mx-row > span {
+  padding: 1rem 1.1rem;
+  display: grid;
+  gap: 0.3rem;
+  align-content: start;
+}
+.b-mx-row > span + span {
+  border-left: 1px solid var(--line);
+}
+.b-mx-head > span {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg-raise);
+}
+.b-mx-corner {
+  color: var(--text-3) !important;
+  font-family: var(--font-mono) !important;
+  font-size: var(--fs-micro) !important;
+  letter-spacing: 0.06em;
+  align-content: end !important;
+}
+.b-mx-row [role='rowheader'] {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--text);
+  background: var(--bg-raise);
+}
+.b-mx-cell {
+  position: relative;
+  padding-block: 1.6rem 1.2rem !important;
+}
+.b-mx-cell::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--c);
+  opacity: 0.85;
+}
+.b-mx-cell .numeral {
+  font-size: clamp(2.8rem, 1.8rem + 3vw, 5.2rem);
+  color: var(--ivory);
+}
+.b-mx-cell .micro {
+  color: var(--text-3);
+}
+.b-mirror-read p {
+  color: var(--text-2);
+}
+.b-mirror-read b {
+  color: var(--ivory);
+  font-weight: 500;
+}
+.b-sub {
+  font-size: var(--fs-h3);
+  margin: 0 0 0.4rem;
+  color: var(--ivory);
+}
+.b-sub-lead {
+  margin: 0 0 1.6rem;
+  max-width: 48rem;
+}
+.b-strips {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 1rem + 2vw, 3.5rem);
+}
+.b-strip {
+  margin: 0;
+}
+.b-strip figcaption {
+  display: grid;
+  gap: 0.2rem;
+  margin-bottom: 0.8rem;
+  min-height: 3.2em;
+}
+.b-strip figcaption b {
+  font-weight: 500;
+  color: var(--text);
+  font-size: var(--fs-small);
+}
+.b-strip-row {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr) 5.6rem;
+  align-items: center;
+  gap: 0.6rem;
+  height: 1.9rem;
+}
+.b-strip-code {
+  font-family: var(--font-mono);
+  color: var(--c);
+}
+.b-strip-track,
+.b-said-track {
+  position: relative;
+  height: 100%;
+  border-bottom: 1px solid var(--line);
+}
+.b-tick {
+  position: absolute;
+  top: 15%;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+}
+.b-range {
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--c);
+  opacity: 0.35;
+}
+.b-dot {
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: var(--c);
+  border: 1.5px solid var(--ink-0);
+}
+.b-strip-val {
+  text-align: right;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+.b-strip-axis,
+.b-said-axis {
+  position: relative;
+  height: 1.3rem;
+  margin-left: calc(2.6rem + 0.6rem);
+  margin-right: calc(5.6rem + 0.6rem);
+}
+.b-strip-axis span,
+.b-said-axis span {
+  position: absolute;
+  top: 0.25rem;
+  transform: translateX(-50%);
+}
+.b-raids {
+  margin: 1.6rem 0 0;
+  color: var(--text-2);
+}
+.b-raids b {
+  color: var(--ivory);
+  font-weight: 500;
+}
+
+.b-mirror-c {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: start;
+}
+.b-said {
+  display: grid;
+}
+.b-said-row {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr) 9.5rem;
+  align-items: center;
+  gap: 0.6rem;
+  height: 2.2rem;
+}
+.b-said-label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--text);
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+.b-said-line {
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--line-2);
+}
+.b-dot--exp {
+  --c: var(--w-exp);
+}
+.b-dot--hyb {
+  --c: var(--w-hyb);
+}
+.b-said-val {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+.b-said-axis {
+  margin-left: calc(7.5rem + 0.6rem);
+  margin-right: calc(9.5rem + 0.6rem);
+}
+.b-said-key {
+  margin-top: 0.8rem;
+  color: var(--text-3);
+}
+.b-said-key .b-dot {
+  position: relative;
+  display: inline-block;
+  margin: 0 0.3rem 0 0;
+  top: 0;
+  vertical-align: -1px;
+}
+.b-met {
+  border-left: 1px solid var(--line-gold);
+  padding-left: clamp(1rem, 0.6rem + 1.5vw, 2.5rem);
+}
+.b-met-n {
+  font-size: clamp(5rem, 3rem + 7vw, 11rem);
+  color: var(--ivory);
+  display: block;
+}
+.b-met p {
+  margin: 0.8rem 0 0;
+}
+
+/* ---------- Act IV: other minds */
+.b-minds {
+  display: grid;
+  gap: clamp(2rem, 1rem + 3vw, 4rem);
+}
+.b-minds-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(1.5rem, 1rem + 3vw, 5rem);
+  align-items: start;
+}
+.b-row {
+  margin: 0 0 1.4rem;
+}
+.b-row figcaption {
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin-bottom: 0.5rem;
+}
+.b-row-raw {
+  margin: 0;
+  padding: 1rem 1.2rem;
+  background: #0c0f0d;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--gold-2);
+  overflow-x: auto;
+}
+.b-row-read {
+  margin: 0.6rem 0 0;
+  color: var(--text-2);
+}
+.b-minds-words .b-reply p {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.3rem);
+  font-weight: 350;
+  line-height: 1.5;
+}
+.b-minds-text {
+  max-width: 50rem;
+}
+.b-minds-text p {
+  color: var(--text-2);
+}
+.b-minds-claim {
+  color: var(--text) !important;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  line-height: 1.35;
+}
+
+/* ---------- Act V: the watcher */
+.b-watcher {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: clamp(2rem, 1rem + 4vw, 6rem);
+  align-items: start;
+}
+.b-duties {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.b-duties li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 1.3rem 0;
+  border-top: 1px solid var(--line);
+}
+.b-duty-n {
+  font-size: 2rem;
+  color: var(--gold-2);
+}
+.b-duties h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.25rem;
+  color: var(--ivory);
+}
+.b-duties p {
+  margin: 0;
+}
+.b-duty-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.b-why {
+  position: sticky;
+  top: calc(var(--header-h) + 2rem);
+  padding: clamp(1.2rem, 1rem + 1vw, 2rem);
+  border: 1px solid var(--line-gold);
+  border-radius: var(--radius-2);
+  background: linear-gradient(180deg, rgba(180, 154, 98, 0.07), transparent 70%);
+}
+.b-why h3 {
+  margin-top: 0;
+  font-size: var(--fs-h3);
+  color: var(--ivory);
+}
+.b-why p {
+  color: var(--text-2);
+}
+
+/* ---------- coda */
+.b-coda {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(2rem, 1rem + 4vw, 6rem);
+  align-items: center;
+  max-width: var(--full);
+  margin-inline: auto;
+  padding: clamp(4rem, 2rem + 8vw, 10rem) var(--gutter);
+}
+.b-coda-fig {
+  margin: 0;
+}
+.b-coda-img {
+  position: relative;
+}
+.b-coda-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+.b-dot-ring {
+  position: absolute;
+  left: 59.4%;
+  top: 51.8%;
+  width: 3.2rem;
+  height: 3.2rem;
+  margin: -1.6rem 0 0 -1.6rem;
+  border: 1px solid rgba(251, 247, 236, 0.55);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.b-principle {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 1.2rem + 3vw, 4.6rem);
+  line-height: 1.02;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+  margin: 0 0 2rem;
+}
+.b-quote--coda p {
+  font-size: clamp(1rem, 0.9rem + 0.35vw, 1.2rem);
+  color: var(--text);
+}
+.b-coda-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 2rem;
+}
+
+/* ---------- responsive */
+@media (max-width: 1100px) {
+  .b-seat {
+    grid-template-columns: 1fr;
+  }
+  .b-seat-art {
+    max-width: 34rem;
+  }
+  .b-seat-art .b-art-frame img {
+    aspect-ratio: 16 / 9;
+  }
+  .b-strips {
+    grid-template-columns: 1fr;
+  }
+  .b-mirror-a,
+  .b-mirror-c,
+  .b-watcher {
+    grid-template-columns: 1fr;
+  }
+  .b-why {
+    position: static;
+  }
+  .b-worlds {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .b-worlds li:nth-child(3) {
+    border-right: 0;
+  }
+  .b-worlds li:nth-child(4) {
+    padding-left: 0;
+  }
+}
+@media (max-width: 900px) {
+  .b-hero-body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'eyebrow'
+      'title'
+      'lead'
+      'epigraph'
+      'nav';
+  }
+  .b-epigraph {
+    justify-self: start;
+    margin-top: 1.6rem;
+  }
+  .b-hero-credit {
+    position: static;
+    text-align: left;
+    padding: 0 var(--gutter) 1rem;
+  }
+  .b-hero {
+    grid-template-rows: 1fr auto;
+  }
+  .b-sechead,
+  .b-cols,
+  .b-plate--cave,
+  .b-plate--flammarion,
+  .b-plate--butterfly,
+  .b-minds-grid {
+    grid-template-columns: 1fr;
+  }
+  .b-plate--flammarion .b-plate-media {
+    position: static;
+  }
+  .b-plate--butterfly .b-plate-media {
+    order: -1;
+  }
+  .b-seat-cols,
+  .b-modern {
+    grid-template-columns: 1fr;
+  }
+  .b-pair {
+    grid-template-columns: 1fr 1.3fr;
+  }
+  .b-fit {
+    grid-template-columns: 1fr;
+  }
+  .b-coda {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .b-worlds {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .b-worlds li {
+    padding-left: 0 !important;
+    border-right: 0;
+  }
+  .b-pair {
+    grid-template-columns: 1fr;
+  }
+  .b-mx-row {
+    grid-template-columns: minmax(0, 0.8fr) repeat(2, minmax(0, 1fr));
+  }
+  .b-mx-row > span {
+    padding: 0.7rem 0.6rem;
+  }
+  .b-mx-head > span,
+  .b-mx-row [role='rowheader'] {
+    font-size: 0.85rem;
+  }
+  .b-strip-row {
+    grid-template-columns: 2.2rem minmax(0, 1fr) 4.8rem;
+  }
+  .b-strip-axis {
+    margin-left: calc(2.2rem + 0.6rem);
+    margin-right: calc(4.8rem + 0.6rem);
+  }
+  .b-said-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'label val'
+      'track track';
+    height: auto;
+    row-gap: 0.15rem;
+    padding: 0.45rem 0;
+  }
+  .b-said-label {
+    grid-area: label;
+  }
+  .b-said-val {
+    grid-area: val;
+  }
+  .b-said-track {
+    grid-area: track;
+    height: 1.5rem;
+  }
+  .b-said-axis {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .b-row-raw {
+    font-size: var(--fs-micro);
+  }
+}
+.b-mx-row .micro {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+.b-strip-axis span:first-child,
+.b-said-axis span:first-child {
+  transform: none;
+}
+.b-strip-axis span:last-child,
+.b-said-axis span:last-child {
+  transform: translateX(-100%);
+}

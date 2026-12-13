@@ -1,0 +1,1361 @@
+{
+  "sources": {
+    "analects_legge": {
+      "files": [
+        {
+          "bytes": 191689,
+          "path": "corpora/raw/pg3330.txt",
+          "sha256": "a42433a069290280b52f13cd5832a74aa6ecd6cd4e881fa572ccb34e92e5807a",
+          "url": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "ball_heavens": {
+      "files": [
+        {
+          "bytes": 1200182,
+          "path": "corpora/raw/pg27378.txt",
+          "sha256": "98ba9b321a55245134887583b9eeea8b9956dc74128264fd784edecbc80e887e",
+          "url": "https://www.gutenberg.org/cache/epub/27378/pg27378.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "dhammapada_muller": {
+      "files": [
+        {
+          "bytes": 88619,
+          "path": "corpora/raw/pg2017.txt",
+          "sha256": "f2d09ebf28af0bf87ae7be7635d485b142e6526cb2cc164ba01c74586ff547bb",
+          "url": "https://www.gutenberg.org/cache/epub/2017/pg2017.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "digha_rhysdavids": {
+      "files": [
+        {
+          "bytes": 210439,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/000.json",
+          "revid": 13739610,
+          "sha256": "fb89bb67057af78bb7e7cbbd5c3b7ad815314a6fd6150abe231acc3e4ed4ba06",
+          "url": "https://en.wikisource.org/wiki/Brahmaj%C4%81la_Sutta"
+        },
+        {
+          "bytes": 108824,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/001.json",
+          "revid": 11672010,
+          "sha256": "e533e592dedd0b72d0bc97279ecdfe28212508b8e7d5330ca0b1200f2adb7f41",
+          "url": "https://en.wikisource.org/wiki/Samannaphala_Sutta"
+        },
+        {
+          "bytes": 100888,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/002.json",
+          "revid": 15770978,
+          "sha256": "12f8ff33f715b30d7337726ef6216d6660efb545b478074cc8a945b3df36fbf3",
+          "url": "https://en.wikisource.org/wiki/Ambattha_Sutta"
+        },
+        {
+          "bytes": 58670,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/003.json",
+          "revid": 15770987,
+          "sha256": "30d0405d38cc1059cb2c51b3224247d49fd6a57c781398084af7295b9b3c1511",
+          "url": "https://en.wikisource.org/wiki/Sonadanda_Sutta"
+        },
+        {
+          "bytes": 70119,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/004.json",
+          "revid": 15770982,
+          "sha256": "2b5393f15eead09d2618beac0a5eeffe4c9ffd9eac48661c520d546fe7bfb68a",
+          "url": "https://en.wikisource.org/wiki/Kutadanta_Sutta"
+        },
+        {
+          "bytes": 56460,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/005.json",
+          "revid": 15770984,
+          "sha256": "8ce22721f0d0dcb6f28e79299c2fd7b2e5321e58e1691533c9607f62095eba3d",
+          "url": "https://en.wikisource.org/wiki/Mahali_Sutta"
+        },
+        {
+          "bytes": 93189,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/006.json",
+          "revid": 15770980,
+          "sha256": "ab72f14a2d23ea0b2e1a8b9383c122318365ec2f0e14b26be605fffdbce7b66b",
+          "url": "https://en.wikisource.org/wiki/Kassapa_Sihanada_Sutta"
+        },
+        {
+          "bytes": 62480,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/007.json",
+          "revid": 15770985,
+          "sha256": "d9f4147aa24faac9e52b0a4201dd50ae064abbaa7550df466d9a209ef8aa0d05",
+          "url": "https://en.wikisource.org/wiki/Potthapada_Sutta"
+        },
+        {
+          "bytes": 22385,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/008.json",
+          "revid": 15770989,
+          "sha256": "af40c258ee6670f403631c210b7c551032828e1680dc42bf45d8f8cdfb05d5c1",
+          "url": "https://en.wikisource.org/wiki/Subha_Sutta"
+        },
+        {
+          "bytes": 35086,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/009.json",
+          "revid": 15770981,
+          "sha256": "7983ff6167775d70751a4f3947774a575dd47536fd5edb655e5850c362e338f2",
+          "url": "https://en.wikisource.org/wiki/Kevaddha_Sutta"
+        },
+        {
+          "bytes": 36908,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/010.json",
+          "revid": 15770983,
+          "sha256": "0ac9e44c21c4526636c8c411b7ccad0a2d2c38f24f237d768833de061e2eade3",
+          "url": "https://en.wikisource.org/wiki/Lohicca_Sutta"
+        },
+        {
+          "bytes": 55989,
+          "path": "corpora/raw/wikisource/digha_rhysdavids/011.json",
+          "revid": 15770990,
+          "sha256": "caa19cfe1e4b6404dc5878ac0f56d1e63768773c69687feca0da1a97a2f418f0",
+          "url": "https://en.wikisource.org/wiki/Tevijja_Sutta"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "discourses_thomson": {
+      "files": [
+        {
+          "bytes": 834413,
+          "path": "corpora/raw/pg10827.txt",
+          "sha256": "493418264546852a8e6eca715062769eb003020b2c24dad75baf949f869e901f",
+          "url": "https://www.gutenberg.org/cache/epub/10827/pg10827.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "doctrine_mean_legge": {
+      "files": [
+        {
+          "bytes": 70040,
+          "path": "corpora/raw/wikisource/doctrine_mean_legge/000.json",
+          "revid": 13888322,
+          "sha256": "8939f497c698b686d4aa51a9fb93e5d310a313438a805943414657c7c7a15818",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/The_Doctrine_of_the_Mean"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "epictetus_long": {
+      "files": [
+        {
+          "bytes": 351891,
+          "path": "corpora/raw/pg10661.txt",
+          "sha256": "7915eac7442daed1fbc461b8a281ecc315c5e619126d50d914c29c39fa3b2209",
+          "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "flammarion_amateurs": {
+      "files": [
+        {
+          "bytes": 424616,
+          "path": "corpora/raw/pg25267.txt",
+          "sha256": "24eee9b445d34d2926517de40c567df290f9b6078e46a6799076154c6f2e2352",
+          "url": "https://www.gutenberg.org/cache/epub/25267/pg25267.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "forbes_history": {
+      "files": [
+        {
+          "bytes": 278785,
+          "path": "corpora/raw/pg8172.txt",
+          "sha256": "80a2dea569c3d64d5375254e8671d4b7de0dab29970f7089933a00e945cf5b72",
+          "url": "https://www.gutenberg.org/cache/epub/8172/pg8172.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "gita_arnold": {
+      "files": [
+        {
+          "bytes": 147501,
+          "path": "corpora/raw/pg2388.txt",
+          "sha256": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0",
+          "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "gita_besant": {
+      "files": [
+        {
+          "bytes": 80191,
+          "path": "corpora/raw/wikisource/gita_besant/000.json",
+          "revid": 9204505,
+          "sha256": "ec550dbb5e75826371736cc7ee5e10fa36b3b85abee3eade8876173f2bb7c1c8",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_1"
+        },
+        {
+          "bytes": 123606,
+          "path": "corpora/raw/wikisource/gita_besant/001.json",
+          "revid": 9206900,
+          "sha256": "7e1c9eac8065f5f0ae0481e8154351e436efec5485ce4286c6f64ca11a986e5c",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_2"
+        },
+        {
+          "bytes": 74913,
+          "path": "corpora/raw/wikisource/gita_besant/002.json",
+          "revid": 9212044,
+          "sha256": "66b2f79e036b42fbd8dfde7fe3aa868979a6dea09c48ca81b6b617616693b73e",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_3"
+        },
+        {
+          "bytes": 70032,
+          "path": "corpora/raw/wikisource/gita_besant/003.json",
+          "revid": 9212274,
+          "sha256": "04eb52d0536832ce81fbb8989d8288fb3bf9c12d5fac31fe9f508aec1524e28c",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_4"
+        },
+        {
+          "bytes": 53506,
+          "path": "corpora/raw/wikisource/gita_besant/004.json",
+          "revid": 9233254,
+          "sha256": "6eaed57a2b8aa9eeb6dff3176c99c15985d8469b32df9bcbbed5f66f070194d3",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_5"
+        },
+        {
+          "bytes": 79192,
+          "path": "corpora/raw/wikisource/gita_besant/005.json",
+          "revid": 9444867,
+          "sha256": "3c44136f866b105dbdd1fe50e7da03fe2584a3100419a475d2899a547697ac47",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_6"
+        },
+        {
+          "bytes": 54871,
+          "path": "corpora/raw/wikisource/gita_besant/006.json",
+          "revid": 9475755,
+          "sha256": "53297535c23960701a218bd0179bfef8f09cc57500b60425ad9c22e6d3817d14",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_7"
+        },
+        {
+          "bytes": 55770,
+          "path": "corpora/raw/wikisource/gita_besant/007.json",
+          "revid": 9514547,
+          "sha256": "a686f0a09079a80e936c8f0ef75c7c1fe164a48a7d83e5dbcad6a3fb0d64d648",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_8"
+        },
+        {
+          "bytes": 60137,
+          "path": "corpora/raw/wikisource/gita_besant/008.json",
+          "revid": 9813578,
+          "sha256": "108634f1cc06d9a49b82c7432a194ef0c12168a876d55bea94271c01b0251074",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_9"
+        },
+        {
+          "bytes": 70109,
+          "path": "corpora/raw/wikisource/gita_besant/009.json",
+          "revid": 9814624,
+          "sha256": "2a2999e9952cd46ceb5d14b8729e1be1eb83135d985976bdde52a0b5e99e3236",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_10"
+        },
+        {
+          "bytes": 97171,
+          "path": "corpora/raw/wikisource/gita_besant/010.json",
+          "revid": 9822557,
+          "sha256": "86d19f293690cc1e22ce7d403e34e20e1df6937fa9b1b7ba036d0e4a5d42be62",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_11"
+        },
+        {
+          "bytes": 38030,
+          "path": "corpora/raw/wikisource/gita_besant/011.json",
+          "revid": 9815155,
+          "sha256": "5a79e8551edc099e13e3308d313c142c025951cf651a84ee5f41df94747bd5d6",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_12"
+        },
+        {
+          "bytes": 65146,
+          "path": "corpora/raw/wikisource/gita_besant/012.json",
+          "revid": 9818683,
+          "sha256": "d92baba183437c2bd5b9294cb1586369db4d9f2f4436a69d934da158bd62619a",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_13"
+        },
+        {
+          "bytes": 51953,
+          "path": "corpora/raw/wikisource/gita_besant/013.json",
+          "revid": 9816245,
+          "sha256": "641ff81169cd7f15800a8afe58a020c3d9ac190a2757dd87fb310fe96cf8df54",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_14"
+        },
+        {
+          "bytes": 41797,
+          "path": "corpora/raw/wikisource/gita_besant/014.json",
+          "revid": 9815370,
+          "sha256": "e1836ccf73eb39ad170740eaf76bdf2df36450b5aba04b7ee813312e1c7f4fa5",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_15"
+        },
+        {
+          "bytes": 40848,
+          "path": "corpora/raw/wikisource/gita_besant/015.json",
+          "revid": 11729226,
+          "sha256": "ffba434b18884923be93d1c7e9bc09c87c82c8b4b00e90a8218086ce460d2e8f",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_16"
+        },
+        {
+          "bytes": 49761,
+          "path": "corpora/raw/wikisource/gita_besant/016.json",
+          "revid": 9818224,
+          "sha256": "04fd7c5e92b0e2a2d77c4ea3853513fbd7829a6aaf04c51f56754d30e125394d",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_17"
+        },
+        {
+          "bytes": 125852,
+          "path": "corpora/raw/wikisource/gita_besant/017.json",
+          "revid": 9823331,
+          "sha256": "32da6d6669bd6fddd56c17ddeacf2f0cbdf8713b87c8b2598f07b07782e9f1f9",
+          "url": "https://en.wikisource.org/wiki/Bhagavad-Gita_%28Besant_4th%29/Discourse_18"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "gita_telang": {
+      "files": [
+        {
+          "bytes": 142858,
+          "path": "corpora/raw/wikisource/gita_telang/000.json",
+          "revid": 15723080,
+          "sha256": "f8c934b52c483d4b736505478202de1917d7d2d0f52535576ae9c12a3eedf5b9",
+          "url": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_8/1882/Bhagavadg%C3%AEt%C3%A2_Translation"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "great_learning_legge": {
+      "files": [
+        {
+          "bytes": 41501,
+          "path": "corpora/raw/wikisource/great_learning_legge/000.json",
+          "revid": 13888323,
+          "sha256": "a2bfb7151a5641ff6923893316d2a1fbe96806b06e15c5ccd54521cff9b9464f",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/The_Great_Learning"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "marcus_long": {
+      "files": [
+        {
+          "bytes": 451529,
+          "path": "corpora/raw/pg15877.txt",
+          "sha256": "6584df7e90d6035eece30d8028527290bf2508076963ee0376cb41db9cf88d5b",
+          "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "mencius_legge": {
+      "files": [
+        {
+          "bytes": 42926,
+          "path": "corpora/raw/wikisource/mencius_legge/000.json",
+          "revid": 11363513,
+          "sha256": "b147bb0f86966e3bf8fa58af83499262125f42ff0954aafb1e75e5531fc34b8e",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter01"
+        },
+        {
+          "bytes": 49989,
+          "path": "corpora/raw/wikisource/mencius_legge/001.json",
+          "revid": 9551054,
+          "sha256": "44d4e5caf80d5c06e0750e8d4d7e0019d15061d7b62d13200eaf4107676dddce",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter02"
+        },
+        {
+          "bytes": 45524,
+          "path": "corpora/raw/wikisource/mencius_legge/002.json",
+          "revid": 13919247,
+          "sha256": "b4e21ff758b8bacb69529249e66d251c296d8b503d21c1fb5d3716ea457fee3b",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03"
+        },
+        {
+          "bytes": 42600,
+          "path": "corpora/raw/wikisource/mencius_legge/003.json",
+          "revid": 9551056,
+          "sha256": "ed010a7f74cdeb43f5a4138050f1ee47e6f18e3753a52dd7514cb7dd46c81318",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter04"
+        },
+        {
+          "bytes": 42169,
+          "path": "corpora/raw/wikisource/mencius_legge/004.json",
+          "revid": 13919246,
+          "sha256": "f4805bb1db581b7c6b64bcfa35abdd375f47d66658f6739748322c65ab91d817",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05"
+        },
+        {
+          "bytes": 43495,
+          "path": "corpora/raw/wikisource/mencius_legge/005.json",
+          "revid": 9551058,
+          "sha256": "80edbbf41a42de7d159a58146c547a0d0b6fbd42dec11848334bd7c3970770c2",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter06"
+        },
+        {
+          "bytes": 41356,
+          "path": "corpora/raw/wikisource/mencius_legge/006.json",
+          "revid": 13919245,
+          "sha256": "87b05e0685c01770ae9ad2713a7a15957ea458c3ce6ade80dfa1b3c1b866711a",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter07"
+        },
+        {
+          "bytes": 39122,
+          "path": "corpora/raw/wikisource/mencius_legge/007.json",
+          "revid": 15856242,
+          "sha256": "f607dff829bb36d7942ce27f7c44ef286d8d7e71998976981837cb14f3347458",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08"
+        },
+        {
+          "bytes": 43275,
+          "path": "corpora/raw/wikisource/mencius_legge/008.json",
+          "revid": 12103311,
+          "sha256": "557e01a8dc565ea96224a4aa19b9ae11044a04f5c766dbe43707f8cb4c0a943f",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter09"
+        },
+        {
+          "bytes": 44325,
+          "path": "corpora/raw/wikisource/mencius_legge/009.json",
+          "revid": 9551062,
+          "sha256": "67a4e48ea62226dfe24534cab0f3893400d5182978f8829d13d5591f4fc8736f",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter10"
+        },
+        {
+          "bytes": 41977,
+          "path": "corpora/raw/wikisource/mencius_legge/010.json",
+          "revid": 9551063,
+          "sha256": "8003fef780e1a640762e0d1faf06369970ace353f47dbda775848ad5bf835cdb",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11"
+        },
+        {
+          "bytes": 44596,
+          "path": "corpora/raw/wikisource/mencius_legge/011.json",
+          "revid": 15397311,
+          "sha256": "444c8d19a2c3ab5c6726050d32a1f3dc85801bc0311254f987dfe802e0c889a0",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12"
+        },
+        {
+          "bytes": 43630,
+          "path": "corpora/raw/wikisource/mencius_legge/012.json",
+          "revid": 10014982,
+          "sha256": "5fd308149058bcea3ac90ce33af9536b5094ef3bc59c713411d4254f458e53d4",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13"
+        },
+        {
+          "bytes": 40552,
+          "path": "corpora/raw/wikisource/mencius_legge/013.json",
+          "revid": 9551066,
+          "sha256": "96dbb919b666c0279d39634fd9352903390ff06c8c0aa020d3226dca5f9205e7",
+          "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "prince_marriott": {
+      "files": [
+        {
+          "bytes": 308019,
+          "path": "corpora/raw/pg1232.txt",
+          "sha256": "33496a305f7a4b933784fb5aec95f920fbc3d4687794817e4cc444aa6578d2e4",
+          "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "seneca_gummere": {
+      "files": [
+        {
+          "bytes": 13718,
+          "path": "corpora/raw/wikisource/seneca_gummere/000.json",
+          "revid": 14843822,
+          "sha256": "d713e7d9ce0178cca6e20ceca9b773bd6e578833c3e48d587ee725c51c1648d5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1"
+        },
+        {
+          "bytes": 11926,
+          "path": "corpora/raw/wikisource/seneca_gummere/001.json",
+          "revid": 14843823,
+          "sha256": "d09995376964376e2e640877ecb468d5fb6943b68c8ab77ecf1a959901643208",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_2"
+        },
+        {
+          "bytes": 13559,
+          "path": "corpora/raw/wikisource/seneca_gummere/002.json",
+          "revid": 14843824,
+          "sha256": "799faa788b821104c0b00c29da0cfce9ac76cc2326339e7abf285c1776883ab7",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_3"
+        },
+        {
+          "bytes": 17107,
+          "path": "corpora/raw/wikisource/seneca_gummere/003.json",
+          "revid": 14843825,
+          "sha256": "8d5ea18e4c31ab2a1523f33e9a8fcd604ba3e30e98c5c834a9777b236e3c1150",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_4"
+        },
+        {
+          "bytes": 14506,
+          "path": "corpora/raw/wikisource/seneca_gummere/004.json",
+          "revid": 14843828,
+          "sha256": "31e7b43a4d49c7ec2ea3523369b4f89e9edbb271539af767856b39f595aec53c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5"
+        },
+        {
+          "bytes": 13630,
+          "path": "corpora/raw/wikisource/seneca_gummere/005.json",
+          "revid": 14843830,
+          "sha256": "d993cb30add1e9c2c3a87a1025dbb3dd2e850102ca287906f5a421adaed728a0",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_6"
+        },
+        {
+          "bytes": 18639,
+          "path": "corpora/raw/wikisource/seneca_gummere/006.json",
+          "revid": 14843832,
+          "sha256": "5bc08d89edb612931732d869cdff277bac9f4fb430a66480c97ee886febe5f7a",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7"
+        },
+        {
+          "bytes": 21168,
+          "path": "corpora/raw/wikisource/seneca_gummere/007.json",
+          "revid": 14843833,
+          "sha256": "82be10dd7038d5a3b14e31d0dbe9f49ce245eecd203be861a1b6211408df02ce",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_8"
+        },
+        {
+          "bytes": 31289,
+          "path": "corpora/raw/wikisource/seneca_gummere/008.json",
+          "revid": 14843835,
+          "sha256": "610ae78bf90ffa18161dccc0ff6cef71f81077b412a3a5b6e07aa818be52658d",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_9"
+        },
+        {
+          "bytes": 11751,
+          "path": "corpora/raw/wikisource/seneca_gummere/009.json",
+          "revid": 14843836,
+          "sha256": "faa18b91b01367f2dbb7c846906e8cfe9d0613c2d57736d1588fade62a8b7367",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_10"
+        },
+        {
+          "bytes": 15581,
+          "path": "corpora/raw/wikisource/seneca_gummere/010.json",
+          "revid": 14843837,
+          "sha256": "a9dd914cc5c7e343944c2f814a35cd37cf5cd6e3f4fed6040845e94d07470e09",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_11"
+        },
+        {
+          "bytes": 22656,
+          "path": "corpora/raw/wikisource/seneca_gummere/011.json",
+          "revid": 14843840,
+          "sha256": "c187fba48027d5e7402e5027ac0e4cede50c88b7647b204f08153c0ac94ab7f0",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_12"
+        },
+        {
+          "bytes": 23398,
+          "path": "corpora/raw/wikisource/seneca_gummere/012.json",
+          "revid": 14843841,
+          "sha256": "832580d2aa1766e3257eabea34567aed95c8c47c451c789e6a600b81c5b0e37a",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13"
+        },
+        {
+          "bytes": 25925,
+          "path": "corpora/raw/wikisource/seneca_gummere/013.json",
+          "revid": 14843842,
+          "sha256": "ca8dc704939447cb9f49c3babac252e11b81df910296e156fdec0e8697cd73d1",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_14"
+        },
+        {
+          "bytes": 19529,
+          "path": "corpora/raw/wikisource/seneca_gummere/014.json",
+          "revid": 14843844,
+          "sha256": "7eae1381222acc3bee2b661f3f640244809dbdc63116c8d4ac299642fdf406f3",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_15"
+        },
+        {
+          "bytes": 15791,
+          "path": "corpora/raw/wikisource/seneca_gummere/015.json",
+          "revid": 14843846,
+          "sha256": "0a592bfd98758a6cd9d4183fc6bf2ab6e4cb96e7e3d8e9a9cac09452d680e0c5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_16"
+        },
+        {
+          "bytes": 18162,
+          "path": "corpora/raw/wikisource/seneca_gummere/016.json",
+          "revid": 14843847,
+          "sha256": "89c0293861e91c4948fed563e65565fae1ea9e5c77f804faaed49f48366cb567",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_17"
+        },
+        {
+          "bytes": 23612,
+          "path": "corpora/raw/wikisource/seneca_gummere/017.json",
+          "revid": 14843849,
+          "sha256": "db27a61ee28c821b576ba9fc0aa4047fb7f68ed3a398d1382acaf46821ebdbd2",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18"
+        },
+        {
+          "bytes": 20878,
+          "path": "corpora/raw/wikisource/seneca_gummere/018.json",
+          "revid": 14843850,
+          "sha256": "ebb162cf0dafebb58749623959fb8766ec096ab7e575defb44d3846606fcc3be",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_19"
+        },
+        {
+          "bytes": 19990,
+          "path": "corpora/raw/wikisource/seneca_gummere/019.json",
+          "revid": 14843851,
+          "sha256": "c4163b18022e659230cbdc11ab2a587f37dc84f5fcb6915ce1d3679a86c31868",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_20"
+        },
+        {
+          "bytes": 20532,
+          "path": "corpora/raw/wikisource/seneca_gummere/020.json",
+          "revid": 14843854,
+          "sha256": "bdc1c03540a26e5ed67e76c8b10542bd31b2af3e40033f615021fad50b980524",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_21"
+        },
+        {
+          "bytes": 23007,
+          "path": "corpora/raw/wikisource/seneca_gummere/021.json",
+          "revid": 14843855,
+          "sha256": "bdae457cd6128fd35bf0a9b8e2e2027b6bc4e822c2a591dd7c834da31d01c758",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_22"
+        },
+        {
+          "bytes": 17170,
+          "path": "corpora/raw/wikisource/seneca_gummere/022.json",
+          "revid": 14843856,
+          "sha256": "2137504031d2ef619c6804d58b8d910151812c4763c6c687a969a1aa375cdac2",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_23"
+        },
+        {
+          "bytes": 35000,
+          "path": "corpora/raw/wikisource/seneca_gummere/023.json",
+          "revid": 14843858,
+          "sha256": "93ab71974c50255b0791c85f3d9de5447badf0d6b954f9187f87e40dece2d48c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_24"
+        },
+        {
+          "bytes": 14829,
+          "path": "corpora/raw/wikisource/seneca_gummere/024.json",
+          "revid": 14843859,
+          "sha256": "2fe3bba8ed8e03d3eadf855d31cae9a2a73f9746b411ebc515499b911dfb436e",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_25"
+        },
+        {
+          "bytes": 17011,
+          "path": "corpora/raw/wikisource/seneca_gummere/025.json",
+          "revid": 14843860,
+          "sha256": "fa2fca5eabf60bf9b3d08c31b373642451ed345340c575eee56a5ff428ce0c29",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_26"
+        },
+        {
+          "bytes": 16514,
+          "path": "corpora/raw/wikisource/seneca_gummere/026.json",
+          "revid": 14843861,
+          "sha256": "f805a3c73ae45c67f2a8f813ef158f38d7990158add9beb2a2a8770bdfd38b9d",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_27"
+        },
+        {
+          "bytes": 18230,
+          "path": "corpora/raw/wikisource/seneca_gummere/027.json",
+          "revid": 14843862,
+          "sha256": "5d6240f267e12a347f50c589531d721c245ce127abf89aa25881ecf328a136fa",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_28"
+        },
+        {
+          "bytes": 18831,
+          "path": "corpora/raw/wikisource/seneca_gummere/028.json",
+          "revid": 14843864,
+          "sha256": "a188bf5f91f71e4567b8ea0ec01f0fb6fb47eb4a4f20fe7484cd0a7ef2709947",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_29"
+        },
+        {
+          "bytes": 23174,
+          "path": "corpora/raw/wikisource/seneca_gummere/029.json",
+          "revid": 14843865,
+          "sha256": "14487f52f00d83cab57cd508c5a4b83d1e16d57f6c76590dcba1b11c873ce0ad",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_30"
+        },
+        {
+          "bytes": 21319,
+          "path": "corpora/raw/wikisource/seneca_gummere/030.json",
+          "revid": 14843866,
+          "sha256": "59e48c353223cd03619c0dcc77ee409b680313065140a8ce5ef9046409476a03",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_31"
+        },
+        {
+          "bytes": 12518,
+          "path": "corpora/raw/wikisource/seneca_gummere/031.json",
+          "revid": 14843867,
+          "sha256": "cd1894178230c262494f865372e060d1c649060cee55f916f1f3459e8acd2e4c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_32"
+        },
+        {
+          "bytes": 20882,
+          "path": "corpora/raw/wikisource/seneca_gummere/032.json",
+          "revid": 15153510,
+          "sha256": "81c1ca87e7a2e0fd3ece058de3a928719642067860815ef4e2b9fa19c358a0d1",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_33"
+        },
+        {
+          "bytes": 11053,
+          "path": "corpora/raw/wikisource/seneca_gummere/033.json",
+          "revid": 14843870,
+          "sha256": "2682afa7aaae6606d089fbbfb19ad64a56685332e92ab1936bded977c994dd42",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_34"
+        },
+        {
+          "bytes": 11417,
+          "path": "corpora/raw/wikisource/seneca_gummere/034.json",
+          "revid": 14843871,
+          "sha256": "3ff6db8c2e496acc56db6fddb6ba4544f20c2fc3d7fe6de6d902c45ae161eac4",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_35"
+        },
+        {
+          "bytes": 19685,
+          "path": "corpora/raw/wikisource/seneca_gummere/035.json",
+          "revid": 14843872,
+          "sha256": "750ed593380a706201a62e58bf7c206211ba4f9ffdd7bcc01cde1f265e96c5b6",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_36"
+        },
+        {
+          "bytes": 13825,
+          "path": "corpora/raw/wikisource/seneca_gummere/036.json",
+          "revid": 14843873,
+          "sha256": "212c48a655066597e35ef285fe330733fabe6cde77192281e8e5d594d93c8282",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_37"
+        },
+        {
+          "bytes": 8879,
+          "path": "corpora/raw/wikisource/seneca_gummere/037.json",
+          "revid": 14843874,
+          "sha256": "f9ed8f0d1546f4a07fd3ba8b7f5eb30f3e768bc07a192e92ea057539ea5f1051",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_38"
+        },
+        {
+          "bytes": 14919,
+          "path": "corpora/raw/wikisource/seneca_gummere/038.json",
+          "revid": 14843875,
+          "sha256": "5763f95ccc094aaafe5c42296351985e49eba6f495ceca70f341e17b1f63139e",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_39"
+        },
+        {
+          "bytes": 22372,
+          "path": "corpora/raw/wikisource/seneca_gummere/039.json",
+          "revid": 14843878,
+          "sha256": "75a732c86cdda615eee0258cc17741395e392c1e1779148ead035a0edf44f115",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_40"
+        },
+        {
+          "bytes": 16627,
+          "path": "corpora/raw/wikisource/seneca_gummere/040.json",
+          "revid": 14843881,
+          "sha256": "692615b79d3f731a2b54a28079d1b770c3590b6a18bf0ca8c45d9888277b26d7",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_41"
+        },
+        {
+          "bytes": 15823,
+          "path": "corpora/raw/wikisource/seneca_gummere/041.json",
+          "revid": 14843882,
+          "sha256": "f30244c6b839b02c8e5add37171ee29c8dc0397bac3bbb5ffdf07631573b7532",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_42"
+        },
+        {
+          "bytes": 11186,
+          "path": "corpora/raw/wikisource/seneca_gummere/042.json",
+          "revid": 14843883,
+          "sha256": "fdfb44bbab34f97b37596058e62481a8e93881f9cd49c2f9a4075eab5d0afa33",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_43"
+        },
+        {
+          "bytes": 14438,
+          "path": "corpora/raw/wikisource/seneca_gummere/043.json",
+          "revid": 14843884,
+          "sha256": "402403f38cc7c5de110e8f46bfe75813f7f55e18e1ee9a9b31805dafee5158e1",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_44"
+        },
+        {
+          "bytes": 19522,
+          "path": "corpora/raw/wikisource/seneca_gummere/044.json",
+          "revid": 14843885,
+          "sha256": "fac2433d498fec75ce3c14de5bd5abe51111de33e6d4f5d2b1585b52d49ed7e5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_45"
+        },
+        {
+          "bytes": 10393,
+          "path": "corpora/raw/wikisource/seneca_gummere/045.json",
+          "revid": 14843886,
+          "sha256": "eb6080cfe12ba02f61645c1373a60cb91ef3d45064c11abfdba30e97df967b2c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_46"
+        },
+        {
+          "bytes": 28754,
+          "path": "corpora/raw/wikisource/seneca_gummere/046.json",
+          "revid": 16510603,
+          "sha256": "7a2b8d2772f619112f3ffaa7036e603fed51ab422db2f509a4cdba3fb39158f9",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47"
+        },
+        {
+          "bytes": 22667,
+          "path": "corpora/raw/wikisource/seneca_gummere/047.json",
+          "revid": 14843891,
+          "sha256": "a09949c9fc73bd43298cf62d506e0c73e4c9e4804172c8df57da256c0b2316c2",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_48"
+        },
+        {
+          "bytes": 22543,
+          "path": "corpora/raw/wikisource/seneca_gummere/048.json",
+          "revid": 14844691,
+          "sha256": "bafc39a7674185f0e944c0850b84c234da9b4fa3ec366db7941b0c30c016c944",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_49"
+        },
+        {
+          "bytes": 13797,
+          "path": "corpora/raw/wikisource/seneca_gummere/049.json",
+          "revid": 14844692,
+          "sha256": "02a7b14673b1933de08a6d016c71cd9fdeecbd184e064a8b4ed2ea486b9ac094",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_50"
+        },
+        {
+          "bytes": 21064,
+          "path": "corpora/raw/wikisource/seneca_gummere/050.json",
+          "revid": 14844694,
+          "sha256": "61c8a71e85f77f96ccb20b78c290e40856ce950bea64325459fbc813bc082239",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_51"
+        },
+        {
+          "bytes": 22035,
+          "path": "corpora/raw/wikisource/seneca_gummere/051.json",
+          "revid": 14844695,
+          "sha256": "23cee2423a7f5ff5be72a177cd765fabe4a7a88cc95fba9f8cc46d18ca1c0852",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_52"
+        },
+        {
+          "bytes": 21297,
+          "path": "corpora/raw/wikisource/seneca_gummere/052.json",
+          "revid": 14843898,
+          "sha256": "ca446a4a4b49d9b714d5279b476cee181aa32a2f4c8fa43c2ecb784cadff4b9c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_53"
+        },
+        {
+          "bytes": 14835,
+          "path": "corpora/raw/wikisource/seneca_gummere/053.json",
+          "revid": 14843899,
+          "sha256": "26a654ccf2e70ca3f5acca3c2da7567ac9249efd3da9d2903e704986db837626",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_54"
+        },
+        {
+          "bytes": 20102,
+          "path": "corpora/raw/wikisource/seneca_gummere/054.json",
+          "revid": 14843901,
+          "sha256": "cc54fb8ca1fed3a0061c81b6c4f55f142f76f1aef2592032df69aa2202f23d26",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_55"
+        },
+        {
+          "bytes": 25513,
+          "path": "corpora/raw/wikisource/seneca_gummere/055.json",
+          "revid": 14886394,
+          "sha256": "c738d167e2a03147e674ecadee24b53e2a197cbc29b02dc174f31c3fe26df092",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_56"
+        },
+        {
+          "bytes": 16057,
+          "path": "corpora/raw/wikisource/seneca_gummere/056.json",
+          "revid": 14886397,
+          "sha256": "f4798a27a925de25c0aa1730e4f91a87e52e32278c2d100256964a3cc5a04557",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_57"
+        },
+        {
+          "bytes": 51334,
+          "path": "corpora/raw/wikisource/seneca_gummere/057.json",
+          "revid": 14886399,
+          "sha256": "e636703d701a5ed0d8588d9bb8852b82c0136c1f94979038a9b994ead25dc245",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_58"
+        },
+        {
+          "bytes": 31346,
+          "path": "corpora/raw/wikisource/seneca_gummere/058.json",
+          "revid": 14886403,
+          "sha256": "380ab8eca72beae1b0e5b55b30ab034d042541bc1adcd5a4fda5707449c86c7b",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_59"
+        },
+        {
+          "bytes": 11464,
+          "path": "corpora/raw/wikisource/seneca_gummere/059.json",
+          "revid": 14886408,
+          "sha256": "7a9ac3c811ae1d2791c2beed6a82068425f9101f18c4fa176993b84f7a4c3d38",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_60"
+        },
+        {
+          "bytes": 10729,
+          "path": "corpora/raw/wikisource/seneca_gummere/060.json",
+          "revid": 14886410,
+          "sha256": "339cf2be1d05b864abb705e100b14a26a85d93d9ff0e9d13384fe1c423926660",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_61"
+        },
+        {
+          "bytes": 10564,
+          "path": "corpora/raw/wikisource/seneca_gummere/061.json",
+          "revid": 14886412,
+          "sha256": "726692d1c2bb3578cc35d1a080023cf0f0c5080c0a547c064b25c7f909c80cd5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_62"
+        },
+        {
+          "bytes": 21891,
+          "path": "corpora/raw/wikisource/seneca_gummere/062.json",
+          "revid": 14886427,
+          "sha256": "5a44eb90764af352fab6e915af1ef15c340710412893f6d3ed4cc67706aa9b71",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_63"
+        },
+        {
+          "bytes": 16629,
+          "path": "corpora/raw/wikisource/seneca_gummere/063.json",
+          "revid": 14886430,
+          "sha256": "89360e5832f199c076f89d954990a97f81e0ff4ca81245a94e841d756fc77c19",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_64"
+        },
+        {
+          "bytes": 36231,
+          "path": "corpora/raw/wikisource/seneca_gummere/064.json",
+          "revid": 14886431,
+          "sha256": "e012a663cf796e3f5279da89e482081645cc3e1eae8d772227da37066e8398b8",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_65"
+        },
+        {
+          "bytes": 64193,
+          "path": "corpora/raw/wikisource/seneca_gummere/065.json",
+          "revid": 14886434,
+          "sha256": "16017001b5bf7fa1a3e91557c8e4ed50ee11070c18114a87239e90d76751c16a",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_66"
+        },
+        {
+          "bytes": 26966,
+          "path": "corpora/raw/wikisource/seneca_gummere/066.json",
+          "revid": 14886435,
+          "sha256": "130c3333606b4ddf09781eb323dfa08c56d09d8f0f03627f43ea6c33c24f66c5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_67"
+        },
+        {
+          "bytes": 23340,
+          "path": "corpora/raw/wikisource/seneca_gummere/067.json",
+          "revid": 14886437,
+          "sha256": "f3ae9b7737db72643d2cff899d6880c7d2f156fb7c679c96ac56d4c74fff53d3",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_68"
+        },
+        {
+          "bytes": 12316,
+          "path": "corpora/raw/wikisource/seneca_gummere/068.json",
+          "revid": 14886439,
+          "sha256": "a3ce26dfd4832a70f742030a168f1ab7d201741f1dc892763725dfc5254cf57b",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_69"
+        },
+        {
+          "bytes": 35846,
+          "path": "corpora/raw/wikisource/seneca_gummere/069.json",
+          "revid": 14843926,
+          "sha256": "72f53b8b60fcb78d4f77c79850e938871777adb76e9927a62d1ac12364ce2b4e",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_70"
+        },
+        {
+          "bytes": 50552,
+          "path": "corpora/raw/wikisource/seneca_gummere/070.json",
+          "revid": 14843928,
+          "sha256": "8573bbd2fc00fad87ffc1857aa4671d48630cae2f3720c7b11e8689742cccbe1",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71"
+        },
+        {
+          "bytes": 20262,
+          "path": "corpora/raw/wikisource/seneca_gummere/071.json",
+          "revid": 14843930,
+          "sha256": "a83ffe652b3cbd50df6060d554ea3ee86cb006762c9e343f4f07fea4e747f84c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_72"
+        },
+        {
+          "bytes": 25882,
+          "path": "corpora/raw/wikisource/seneca_gummere/072.json",
+          "revid": 14843932,
+          "sha256": "a6f5fa5adbee2c7666a73dfa6d4766befd42795421cfeae29332d3d9e0cbbf34",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_73"
+        },
+        {
+          "bytes": 45079,
+          "path": "corpora/raw/wikisource/seneca_gummere/073.json",
+          "revid": 14843936,
+          "sha256": "7ce62db2c5b00cabeeb91842f750d36f95a8c37373764176bc2e4a9b5e016a0b",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_74"
+        },
+        {
+          "bytes": 25334,
+          "path": "corpora/raw/wikisource/seneca_gummere/074.json",
+          "revid": 14843938,
+          "sha256": "66a2cd91ce3f9f6e4038e097d8a276d1a20f80b082c2c79f26f81a3827deb033",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_75"
+        },
+        {
+          "bytes": 44349,
+          "path": "corpora/raw/wikisource/seneca_gummere/075.json",
+          "revid": 14843939,
+          "sha256": "4f450ef941bfe829b84f59acab8c6e4890d119027dec9dafee4c2c2247f190b5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_76"
+        },
+        {
+          "bytes": 33336,
+          "path": "corpora/raw/wikisource/seneca_gummere/076.json",
+          "revid": 14843941,
+          "sha256": "0f2843f6da3bfd643218de81cce75d3bdae08679e34107bb99d2e3f0962bace2",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_77"
+        },
+        {
+          "bytes": 39445,
+          "path": "corpora/raw/wikisource/seneca_gummere/077.json",
+          "revid": 14843943,
+          "sha256": "1b9e37d3ba2304fd7efa8a70432480530f0041a546b887f9e1c632b814a552fa",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_78"
+        },
+        {
+          "bytes": 28360,
+          "path": "corpora/raw/wikisource/seneca_gummere/078.json",
+          "revid": 14843944,
+          "sha256": "fa56c3e9ac4ce31d7459cba2e9d4426622df8684849c851e769b76a1cb8779ec",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_79"
+        },
+        {
+          "bytes": 20253,
+          "path": "corpora/raw/wikisource/seneca_gummere/079.json",
+          "revid": 14843947,
+          "sha256": "44331e226d64725d0814d0f4991a2a20f3e5c8570f0b43a11d0dbf25be5482b6",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_80"
+        },
+        {
+          "bytes": 43528,
+          "path": "corpora/raw/wikisource/seneca_gummere/080.json",
+          "revid": 14843948,
+          "sha256": "cc3e2b332d568f13ef6fdcad6738ac1c98934b22d8b8c469bfa5e1617869f443",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_81"
+        },
+        {
+          "bytes": 41183,
+          "path": "corpora/raw/wikisource/seneca_gummere/081.json",
+          "revid": 14843949,
+          "sha256": "768e0f0f0d183b8e964da04372948708229d8fda457aa70adb047b685b90a947",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_82"
+        },
+        {
+          "bytes": 40323,
+          "path": "corpora/raw/wikisource/seneca_gummere/082.json",
+          "revid": 14843950,
+          "sha256": "1e43193acd0a511bf7082cbdfe42c04a1c4895834fa28fef543d6f27724bad8f",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_83"
+        },
+        {
+          "bytes": 22821,
+          "path": "corpora/raw/wikisource/seneca_gummere/083.json",
+          "revid": 14843951,
+          "sha256": "a6e70cb543f88afebd0d6349c07505ed45f451013f969c7a4de40065671719af",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_84"
+        },
+        {
+          "bytes": 51026,
+          "path": "corpora/raw/wikisource/seneca_gummere/084.json",
+          "revid": 14843953,
+          "sha256": "b031c601a4252f40a302c72266da260913074dfebc7bbfa475d4510468eff701",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_85"
+        },
+        {
+          "bytes": 32101,
+          "path": "corpora/raw/wikisource/seneca_gummere/085.json",
+          "revid": 14843954,
+          "sha256": "f36f9fd74065ba1a2bf787e75a3a426bfc45e0dd09818e948f321d8415bc948f",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_86"
+        },
+        {
+          "bytes": 53051,
+          "path": "corpora/raw/wikisource/seneca_gummere/086.json",
+          "revid": 14843955,
+          "sha256": "c2ba351a4a0cef087a200e28176fce66f588220444dd6c73f379ed43b3eba52d",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_87"
+        },
+        {
+          "bytes": 65846,
+          "path": "corpora/raw/wikisource/seneca_gummere/087.json",
+          "revid": 14843956,
+          "sha256": "c16f3fdfb0fb172652f4b60df0489c1cb7ce0157d5e882f4c440d3b8715a2374",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_88"
+        },
+        {
+          "bytes": 41760,
+          "path": "corpora/raw/wikisource/seneca_gummere/088.json",
+          "revid": 14843957,
+          "sha256": "3391d2cb5288891022de331b73659d602ad0b3fbf4b3684e48b9f2ac892a01cf",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_89"
+        },
+        {
+          "bytes": 71807,
+          "path": "corpora/raw/wikisource/seneca_gummere/089.json",
+          "revid": 14843960,
+          "sha256": "05d54c899ca69d50ca84760304ab3be868dd14aca36af2c962263926dbd5dcbe",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_90"
+        },
+        {
+          "bytes": 36999,
+          "path": "corpora/raw/wikisource/seneca_gummere/090.json",
+          "revid": 14843962,
+          "sha256": "fbbdd770129f417f6ccfe0a08dcdbe1cb4a1db16064b0f007d7d17d5f1e52e97",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_91"
+        },
+        {
+          "bytes": 49001,
+          "path": "corpora/raw/wikisource/seneca_gummere/091.json",
+          "revid": 14843964,
+          "sha256": "00185694e39d533708633cdc5dcf972cae69a3576e458d692073a8d55d35f3c7",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_92"
+        },
+        {
+          "bytes": 23243,
+          "path": "corpora/raw/wikisource/seneca_gummere/092.json",
+          "revid": 14843965,
+          "sha256": "55787b01d8c41105c9786c9fa7d3eee8eb4b39deb839e7eee045667bbdc09d12",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_93"
+        },
+        {
+          "bytes": 88279,
+          "path": "corpora/raw/wikisource/seneca_gummere/093.json",
+          "revid": 14843966,
+          "sha256": "5dfd2f9619321adc35914ba273231c33d90925e2c1fbdc3c528808b3d46aca9c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_94"
+        },
+        {
+          "bytes": 86377,
+          "path": "corpora/raw/wikisource/seneca_gummere/094.json",
+          "revid": 14843969,
+          "sha256": "ac354934d42f064205db2a2a1d865a5682718ce4d2d733fba87c6a6728d20bd0",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_95"
+        },
+        {
+          "bytes": 11506,
+          "path": "corpora/raw/wikisource/seneca_gummere/095.json",
+          "revid": 14843970,
+          "sha256": "7b5ad948e63f6b124e439d5eac93a7c22962b8f3c9650c93f1089f4b48c76826",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_96"
+        },
+        {
+          "bytes": 22353,
+          "path": "corpora/raw/wikisource/seneca_gummere/096.json",
+          "revid": 14843971,
+          "sha256": "abced9868ab4947fe81582a94c1889f5bd2c2ca87b37d2ce1fe4d49b4e3b0ea6",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_97"
+        },
+        {
+          "bytes": 25866,
+          "path": "corpora/raw/wikisource/seneca_gummere/097.json",
+          "revid": 14843973,
+          "sha256": "f81b754ec2a6de3d744c59e8a0e6d0e1eac1daf76ba9f6664d9f3d331aa11e2c",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_98"
+        },
+        {
+          "bytes": 38960,
+          "path": "corpora/raw/wikisource/seneca_gummere/098.json",
+          "revid": 14843975,
+          "sha256": "467cf81cc149a8aed02df41ef64c018b4cce33acaf55dd0f3300c24adf748c32",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_99"
+        },
+        {
+          "bytes": 21511,
+          "path": "corpora/raw/wikisource/seneca_gummere/099.json",
+          "revid": 14843977,
+          "sha256": "f10232fc5913c968924fb41bc75550cb3609d7fc3c70adf26982d744bf616512",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_100"
+        },
+        {
+          "bytes": 23427,
+          "path": "corpora/raw/wikisource/seneca_gummere/100.json",
+          "revid": 14843979,
+          "sha256": "f05afcf3a8ae62a5b1cedacaaa801b40c76dc0a4e8abcbd7b357c84b7a7af769",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_101"
+        },
+        {
+          "bytes": 38732,
+          "path": "corpora/raw/wikisource/seneca_gummere/101.json",
+          "revid": 14843981,
+          "sha256": "e0ab8fff5a62cad4979095f52826c83886e2f1714467c12808d59d5c697295f8",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_102"
+        },
+        {
+          "bytes": 11470,
+          "path": "corpora/raw/wikisource/seneca_gummere/102.json",
+          "revid": 14843982,
+          "sha256": "084a858c8b8064798571512db3757a20260346bf05b66076d4447480b09d4a6b",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_103"
+        },
+        {
+          "bytes": 45518,
+          "path": "corpora/raw/wikisource/seneca_gummere/103.json",
+          "revid": 14843983,
+          "sha256": "e76b9d0b157a8ed46168ecd0caa79c7a3b6f8ae10fbd0b04b29cacebab01d95b",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_104"
+        },
+        {
+          "bytes": 13899,
+          "path": "corpora/raw/wikisource/seneca_gummere/104.json",
+          "revid": 14843985,
+          "sha256": "55307c8fd2438fb5ecc718032cc6361fe9e62de8abe30c7998d20c9d125304b7",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_105"
+        },
+        {
+          "bytes": 17271,
+          "path": "corpora/raw/wikisource/seneca_gummere/105.json",
+          "revid": 14843987,
+          "sha256": "eac72eb40ca25426a21995fe983f7464a71da648a9e6a9ee4a0c28060915c6e1",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_106"
+        },
+        {
+          "bytes": 18629,
+          "path": "corpora/raw/wikisource/seneca_gummere/106.json",
+          "revid": 14843989,
+          "sha256": "72f73823f0c7f229126abfed802f8d8d76a360c8bd9fb823f5ee8ab2f0582e8a",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_107"
+        },
+        {
+          "bytes": 53666,
+          "path": "corpora/raw/wikisource/seneca_gummere/107.json",
+          "revid": 14843991,
+          "sha256": "2104ebef20d287a10d4d097e3bb34cf27726b804fa84f0557202a7330b1f7e59",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_108"
+        },
+        {
+          "bytes": 23383,
+          "path": "corpora/raw/wikisource/seneca_gummere/108.json",
+          "revid": 14843992,
+          "sha256": "036ae0a4691448c1b4e3903b274c1caf17d56b88d8653a822c5cfdb075a5928a",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_109"
+        },
+        {
+          "bytes": 27242,
+          "path": "corpora/raw/wikisource/seneca_gummere/109.json",
+          "revid": 14843997,
+          "sha256": "cb1555a71d78996f86af6b82c684c6598c889ec9c4b460d56291acce7ee86034",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_110"
+        },
+        {
+          "bytes": 10891,
+          "path": "corpora/raw/wikisource/seneca_gummere/110.json",
+          "revid": 14843998,
+          "sha256": "2a98610bf698d12142d8182fb171f6a7a3e889c746c1d74f7f447e2d1da76eef",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_111"
+        },
+        {
+          "bytes": 10601,
+          "path": "corpora/raw/wikisource/seneca_gummere/111.json",
+          "revid": 14844001,
+          "sha256": "412d0bdad16954dbbc336dc612ba3dc0bc677220ef38629a830446afc41fab0b",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_112"
+        },
+        {
+          "bytes": 39452,
+          "path": "corpora/raw/wikisource/seneca_gummere/112.json",
+          "revid": 14844700,
+          "sha256": "c69155735e1ee7052e1537a7af4c37130cc032b66a816f0cc8c875e9c5e37846",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_113"
+        },
+        {
+          "bytes": 44379,
+          "path": "corpora/raw/wikisource/seneca_gummere/113.json",
+          "revid": 14844701,
+          "sha256": "f1d3f64ad3d67b321d706306068c87ef836bfdd8636f9443185bac4a7fe27869",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_114"
+        },
+        {
+          "bytes": 28887,
+          "path": "corpora/raw/wikisource/seneca_gummere/114.json",
+          "revid": 14844006,
+          "sha256": "81506702d4fa33bd40d4ee821eeb8747ab071b814b2417ea63e01e2cbb5b4538",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_115"
+        },
+        {
+          "bytes": 15463,
+          "path": "corpora/raw/wikisource/seneca_gummere/115.json",
+          "revid": 14844009,
+          "sha256": "bc46275fd95392aef8865e1bc33fa32a4e9086e995ae153a0e93b019016ac1ba",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_116"
+        },
+        {
+          "bytes": 40490,
+          "path": "corpora/raw/wikisource/seneca_gummere/116.json",
+          "revid": 14844010,
+          "sha256": "dcb3c638f418081d393d0fb8d4c43f5a43202c495543a1af148e2f600f831056",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_117"
+        },
+        {
+          "bytes": 24320,
+          "path": "corpora/raw/wikisource/seneca_gummere/117.json",
+          "revid": 14844011,
+          "sha256": "c61d66cb296ebc085985237cb17a54ea4bda6aac294c93b2f6cec98888ba5400",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_118"
+        },
+        {
+          "bytes": 24418,
+          "path": "corpora/raw/wikisource/seneca_gummere/118.json",
+          "revid": 14844013,
+          "sha256": "1d6c6cfcdba151aa4f548ca745b05d3334d839a01ca261db3bfbf11eff3e2883",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_119"
+        },
+        {
+          "bytes": 33250,
+          "path": "corpora/raw/wikisource/seneca_gummere/119.json",
+          "revid": 14844014,
+          "sha256": "b5344404a5c4f24472c41ff9d2edd94642b7544e92f0afd90646e66e5c646598",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_120"
+        },
+        {
+          "bytes": 31532,
+          "path": "corpora/raw/wikisource/seneca_gummere/120.json",
+          "revid": 14844015,
+          "sha256": "e1c48f46da3df817b94949c48696619ab020341bced61863f9e2dbb2ef16cbb5",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_121"
+        },
+        {
+          "bytes": 32029,
+          "path": "corpora/raw/wikisource/seneca_gummere/121.json",
+          "revid": 14844018,
+          "sha256": "4f8e786ac938851fd80ebe28bb65d46dd07bb180c608df1251c40bcb5af879aa",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_122"
+        },
+        {
+          "bytes": 23718,
+          "path": "corpora/raw/wikisource/seneca_gummere/122.json",
+          "revid": 14844019,
+          "sha256": "308f2619c72888cf58103551b3dcea553c7c2362d4203315b1138bc948263bca",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_123"
+        },
+        {
+          "bytes": 30451,
+          "path": "corpora/raw/wikisource/seneca_gummere/123.json",
+          "revid": 14844022,
+          "sha256": "6a72b0e02f54028f7189c3896d961583a0b4be1113f572bb6bb0526921e03a6a",
+          "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_124"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    },
+    "seneca_stewart": {
+      "files": [
+        {
+          "bytes": 861507,
+          "path": "corpora/raw/pg64576.txt",
+          "sha256": "ff92ddd84505a319d6346113900312315ab58e0ff46570fdb808c5995c5a483b",
+          "url": "https://www.gutenberg.org/cache/epub/64576/pg64576.txt"
+        }
+      ],
+      "retrieved": "2026-12-07"
+    }
+  },
+  "tokenizer": {
+    "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/main/tokenizer.json"
+  }
+}

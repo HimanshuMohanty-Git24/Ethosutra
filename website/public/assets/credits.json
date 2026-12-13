@@ -1,0 +1,246 @@
+{
+ "note": "Third-party assets used by the website. Every item is CC0 or in the public domain; credits are given even where not required. The Ethosutra data and texts are separate and described on the About page.",
+ "assets": [
+  {
+   "id": "aerial_grass_rock",
+   "kind": "texture",
+   "title": "Aerial Grass Rock (aerial PBR texture: colour and normal map)",
+   "author": "Rob Tuytel",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/aerial_grass_rock",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/terrain/aerial_grass_rock_diff.webp",
+    "assets/terrain/aerial_grass_rock_nor.webp"
+   ],
+   "changes": "Colour map converted to WebP at 1024 px; normal map resized to 512 px WebP."
+  },
+  {
+   "id": "aerial_rocks_02",
+   "kind": "texture",
+   "title": "Aerial Rocks 02 (aerial PBR texture: colour and normal map)",
+   "author": "Rob Tuytel",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/aerial_rocks_02",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/terrain/aerial_rocks_02_diff.webp",
+    "assets/terrain/aerial_rocks_02_nor.webp"
+   ],
+   "changes": "Colour map converted to WebP at 1024 px; normal map resized to 512 px WebP."
+  },
+  {
+   "id": "aerial_ground_rock",
+   "kind": "texture",
+   "title": "Aerial Ground Rock (aerial PBR texture: colour and normal map)",
+   "author": "Rob Tuytel",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/terrain/aerial_ground_rock_diff.webp",
+    "assets/terrain/aerial_ground_rock_nor.webp"
+   ],
+   "changes": "Colour map converted to WebP at 1024 px; normal map resized to 512 px WebP."
+  },
+  {
+   "id": "aerial_beach_01",
+   "kind": "texture",
+   "title": "Aerial Beach 01 (aerial PBR texture: colour and normal map)",
+   "author": "Rob Tuytel",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/aerial_beach_01",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/terrain/aerial_beach_01_diff.webp",
+    "assets/terrain/aerial_beach_01_nor.webp"
+   ],
+   "changes": "Colour map converted to WebP at 1024 px; normal map resized to 512 px WebP."
+  },
+  {
+   "id": "dirt_aerial_02",
+   "kind": "texture",
+   "title": "Dirt Aerial 02 (aerial PBR texture: colour and normal map)",
+   "author": "Rob Tuytel",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/dirt_aerial_02",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/terrain/dirt_aerial_02_diff.webp",
+    "assets/terrain/dirt_aerial_02_nor.webp"
+   ],
+   "changes": "Colour map converted to WebP at 1024 px; normal map resized to 512 px WebP."
+  },
+  {
+   "id": "aerial_sand",
+   "kind": "texture",
+   "title": "Aerial Sand (aerial PBR texture: colour and normal map)",
+   "author": "Rob Tuytel",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/aerial_sand",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/terrain/aerial_sand_diff.webp",
+    "assets/terrain/aerial_sand_nor.webp"
+   ],
+   "changes": "Colour map converted to WebP at 1024 px; normal map resized to 512 px WebP."
+  },
+  {
+   "id": "qwantani_dusk_2_puresky",
+   "kind": "sky",
+   "title": "Qwantani Dusk 2 (Pure Sky) (HDRI sky)",
+   "author": "Greg Zaal, Jarod Guest",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/sky/qwantani_dusk_2_puresky_1k.hdr",
+    "assets/sky/qwantani_dusk_2_puresky_2k.webp",
+    "assets/sky/qwantani_dusk_2_puresky_4k.webp"
+   ],
+   "changes": "1k HDR unchanged; tonemapped panorama resized to 4096 and 2048 px WebP."
+  },
+  {
+   "id": "rogland_clear_night",
+   "kind": "sky",
+   "title": "Rogland Clear Night (HDRI sky)",
+   "author": "Greg Zaal",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/rogland_clear_night",
+   "license": "CC0 1.0",
+   "files": [
+    "assets/sky/rogland_clear_night_2k.webp",
+    "assets/sky/rogland_clear_night_4k.webp"
+   ],
+   "changes": "1k HDR unchanged; tonemapped panorama resized to 4096 and 2048 px WebP."
+  },
+  {
+   "id": "flammarion-engraving",
+   "kind": "artwork",
+   "title": "The Flammarion engraving",
+   "author": "Unknown artist; first published in Camille Flammarion, L'atmosphère : météorologie populaire (Paris, 1888)",
+   "date": "1888",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg",
+   "license": "Public domain",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/flammarion-engraving.webp",
+    "assets/art/flammarion-engraving-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "blake-ancient-of-days",
+   "kind": "artwork",
+   "title": "The Ancient of Days (frontispiece to Europe a Prophecy)",
+   "author": "William Blake",
+   "date": "Designed 1794; this impression as catalogued on Wikimedia Commons",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Ancient_of_Days_by_William_Blake.jpg",
+   "license": "Public domain",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/blake-ancient-of-days.webp",
+    "assets/art/blake-ancient-of-days-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "saenredam-platos-cave",
+   "kind": "artwork",
+   "title": "Plato's Cave",
+   "author": "Jan Saenredam after Cornelis van Haarlem; National Gallery of Art, Washington",
+   "date": "1604",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_Pietersz_Saenredam_after_Cornelis_Cornelisz_van_Haarlem,_Plato%27s_Cave,_1604,_NGA_62542.jpg",
+   "license": "CC0 1.0 (National Gallery of Art open access)",
+   "commons_license": "CC0",
+   "files": [
+    "assets/art/saenredam-platos-cave.webp",
+    "assets/art/saenredam-platos-cave-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "lu-zhi-butterfly-dream",
+   "kind": "artwork",
+   "title": "Zhuangzi dreaming of a butterfly",
+   "author": "Attributed to Lu Zhi",
+   "date": "Mid-16th century",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg",
+   "license": "Public domain",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/lu-zhi-butterfly-dream.webp",
+    "assets/art/lu-zhi-butterfly-dream-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "blake-newton",
+   "kind": "artwork",
+   "title": "Newton",
+   "author": "William Blake; Tate, London",
+   "date": "1795, printed c. 1804",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Newton-WilliamBlake.jpg",
+   "license": "Public domain",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/blake-newton.webp",
+    "assets/art/blake-newton-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "earthrise",
+   "kind": "artwork",
+   "title": "Earthrise (AS08-14-2383)",
+   "author": "William Anders, Apollo 8, NASA",
+   "date": "24 December 1968",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "license": "Public domain (NASA)",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/earthrise.webp",
+    "assets/art/earthrise-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "pale-blue-dot",
+   "kind": "artwork",
+   "title": "Pale Blue Dot Revisited (PIA23645)",
+   "author": "NASA/JPL-Caltech; Voyager 1",
+   "date": "1990 image, reprocessed 2020",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot_from_Voyager_1_-_PIA23645.png",
+   "license": "Public domain (NASA)",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/pale-blue-dot.webp",
+    "assets/art/pale-blue-dot-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  },
+  {
+   "id": "hubble-ultra-deep-field",
+   "kind": "artwork",
+   "title": "Hubble Ultra Deep Field",
+   "author": "NASA and the European Space Agency",
+   "date": "2003-2004",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+   "license": "Public domain (NASA)",
+   "commons_license": "Public domain",
+   "files": [
+    "assets/art/hubble-ultra-deep-field.webp",
+    "assets/art/hubble-ultra-deep-field-960.webp"
+   ],
+   "changes": "Resized to at most 2000 px and 960 px and converted to WebP."
+  }
+ ]
+}

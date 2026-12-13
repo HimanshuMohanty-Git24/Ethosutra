@@ -1,0 +1,29 @@
+name: Research question or replication
+description: A question about a finding, a suspected error in the record, or a replication you ran.
+labels: [research]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Season One's findings are descriptive, from one history per region. Recorded histories are never edited;
+        a confirmed error is corrected with a dated change-log entry. Please cite events as `[CODE #seq]`
+        (see research/season-one/historical-archive.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Question about a finding, Suspected error in a report or dataset, Replication or new run, Proposal for Season Two]
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details
+      description: What you looked at (file, section, figure or event), what you found, and how you checked it.
+    validations:
+      required: true
+  - type: textarea
+    id: run
+    attributes:
+      label: If you ran something
+      description: Configuration, seed, commit, provider and model, and whether you used a model at all (local rules need none).

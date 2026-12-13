@@ -1,0 +1,282 @@
+/* Exhibit pieces shared by the peoples and universes pages: region maps, the century clock, trajectories, strips. */
+
+.region-map {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 4px;
+  background: #0d1210;
+  box-shadow:
+    0 0 0 1px rgba(241, 235, 221, 0.08),
+    0 24px 60px -30px rgba(0, 0, 0, 0.9);
+}
+
+/* ----------------------------------------------------------------- clock */
+.clock-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.6rem 0.45rem 0.45rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(27, 33, 28, 0.92), rgba(16, 20, 17, 0.92));
+  backdrop-filter: blur(6px);
+}
+.clock-bar button {
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.clock-bar button:focus-visible {
+  box-shadow: var(--focus);
+  outline: none;
+}
+.clock-play {
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  display: grid;
+  place-items: center;
+  background: var(--gold) !important;
+  color: var(--ink-0) !important;
+  font-size: 0.8rem;
+  letter-spacing: -0.1em;
+}
+.clock-play:hover {
+  background: var(--gold-2) !important;
+}
+.clock-step {
+  flex: none;
+  width: 1.8rem;
+  height: 1.8rem;
+  font-size: 1.2rem !important;
+  line-height: 1;
+  color: var(--text-2) !important;
+}
+.clock-step:hover {
+  color: var(--text) !important;
+  border-color: var(--line-2) !important;
+}
+.clock-range {
+  flex: 1 1 auto;
+  min-width: 6rem;
+  display: flex;
+}
+.clock-range input {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 1.6rem;
+  background: transparent;
+  cursor: pointer;
+}
+.clock-range input::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--gold) var(--p, 0%), rgba(241, 235, 221, 0.16) var(--p, 0%));
+}
+.clock-range input::-moz-range-track {
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--gold) var(--p, 0%), rgba(241, 235, 221, 0.16) var(--p, 0%));
+}
+.clock-range input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5.5px;
+  border-radius: 50%;
+  background: var(--ivory);
+  border: 2px solid var(--gold);
+}
+.clock-range input::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--ivory);
+  border: 2px solid var(--gold);
+}
+.clock-range input:focus-visible {
+  outline: none;
+}
+.clock-range input:focus-visible::-webkit-slider-thumb {
+  box-shadow: var(--focus);
+}
+.clock-now {
+  flex: none;
+  margin: 0;
+  display: grid;
+  line-height: 1;
+  min-width: 11.5rem;
+}
+.clock-year {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+.clock-year .numeral {
+  font-size: 1.55rem;
+  font-variant-numeric: tabular-nums;
+}
+.clock-unit {
+  color: var(--text-3);
+  letter-spacing: 0.06em;
+}
+.clock-sub {
+  color: var(--text-3);
+  margin-top: 0.25rem;
+  white-space: nowrap;
+}
+.clock-speed {
+  flex: none;
+  display: flex;
+  gap: 2px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+}
+.clock-speed button {
+  padding: 0.25rem 0.45rem;
+  color: var(--text-3);
+}
+.clock-speed button[aria-pressed='true'] {
+  color: var(--text);
+  border-color: var(--line-2);
+}
+/* a bar in a column narrower than its one-line width (about 33.6rem) folds the slider onto its own
+   row, exactly as on a phone, instead of running out of the column (1024px two-column layouts) */
+@container clock-host (max-width: 34rem) {
+  .clock-bar {
+    flex-wrap: wrap;
+    border-radius: 14px;
+    row-gap: 0.2rem;
+  }
+  .clock-range {
+    order: 5;
+    flex-basis: 100%;
+  }
+  .clock-now {
+    margin-right: auto;
+  }
+}
+@media (max-width: 560px) {
+  .clock-bar {
+    flex-wrap: wrap;
+    border-radius: 14px;
+    row-gap: 0.2rem;
+  }
+  .clock-range {
+    order: 5;
+    flex-basis: 100%;
+  }
+  .clock-now {
+    margin-right: auto;
+  }
+}
+
+/* ----------------------------------------------------------------- trajectory */
+.traj {
+  margin: 0;
+  position: relative;
+  min-width: 0;
+}
+.traj svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+.traj-read {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.75rem;
+  min-height: 1.3em;
+  margin-bottom: 0.2rem;
+  color: var(--text-2);
+}
+.traj-grid {
+  stroke: rgba(241, 235, 221, 0.07);
+  stroke-width: 1;
+}
+.traj-axis {
+  stroke: rgba(241, 235, 221, 0.22);
+  stroke-width: 1;
+}
+.traj-band {
+  fill: rgba(241, 235, 221, 0.09);
+}
+.traj-marker {
+  stroke: rgba(212, 188, 132, 0.4);
+  stroke-dasharray: 2 3;
+}
+.traj-hover {
+  stroke: rgba(241, 235, 221, 0.35);
+}
+.traj-head {
+  stroke: var(--gold-2);
+  stroke-width: 1.5;
+}
+.traj-tick {
+  fill: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+}
+
+/* ----------------------------------------------------------------- strip */
+.strip {
+  margin: 0;
+  min-width: 0;
+}
+.strip svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.strip-row {
+  stroke: rgba(241, 235, 221, 0.06);
+}
+.strip-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  margin-top: 0.35rem;
+  color: var(--text-2);
+}
+.strip-key b {
+  color: var(--text);
+  font-weight: 500;
+  margin-left: 0.15em;
+}
+.sk {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 0.35rem;
+  vertical-align: -0.02em;
+  background: var(--c);
+}
+.sk-tick {
+  width: 2px;
+  height: 10px;
+  vertical-align: -0.15em;
+}
+.sk-dot {
+  border-radius: 50%;
+}
+.sk-diamond {
+  transform: rotate(45deg) scale(0.8);
+}
+
+/* ----------------------------------------------------------------- shared labels */
+.render-note {
+  color: var(--text-3);
+}
+.render-note b {
+  color: var(--text-2);
+  font-weight: 500;
+}

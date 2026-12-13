@@ -1,0 +1,13 @@
+# Engineering smoke test: mock policy, two societies, three days. Engineering test data only.
+experiment:
+  id: mock-smoke
+  seed: 20261207
+  societies:
+    - {treatment: control}
+    - {treatment: stoic}
+  founders_per_society: 6
+  horizon_days: 3
+  cognition:
+    policy: mock
+    education: {enabled: false}
+  engineering_test_data: true

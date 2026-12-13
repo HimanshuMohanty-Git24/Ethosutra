@@ -1,0 +1,157 @@
+"""The Season One historical timeline, generated from the evidence files and the runs' outcomes.
+
+Reads ``research/season-one/evidence/<run>.json`` (from ``scripts/v3_chronicle_evidence.py``) and each run's
+``evaluation/outcomes.json`` and writes a Markdown timeline: population by decade (year 100 from the end state at
+the last checkpoint, not the year-99 summary), then the milestones of each run in order, every row with the event
+``seq`` that records it. It adds nothing that is not in those files.
+
+    uv run python scripts/v3_season_timeline.py --out research/season-one/timeline.md
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+from typing import Any
+
+EVIDENCE = Path("research/season-one/evidence")
+RUNS = Path("artifacts/runs/v3")
+ORDER = [
+    ("v3-chronicles-002", "002", "the experiment: six curricula, model cognition"),
+    ("v3-null-hybrid", "HYB", "null world with model cognition: every region on the control curriculum"),
+    ("v3-chronicles-local", "LOC", "the experiment's world with local rules only"),
+    ("v3-null-local", "NUL", "null world with local rules: every region on the control curriculum"),
+    ("v3-chronicles-002-contact", "BR", "exploratory contact branch from year 60 (not pre-registered; resume defect)"),
+]
+TECH = {"herbal_medicine": "herbal medicine"}
+
+
+def _end_population(run: str) -> dict[str, int]:
+    p = RUNS / run / "evaluation" / "outcomes.json"
+    if not p.exists():
+        return {}
+    ends = json.loads(p.read_text(encoding="utf-8")).get("end_state") or {}
+    return {r: int(v["population"]) for r, v in ends.items()}
+
+
+def _population_table(ev: dict[str, Any], ends: dict[str, int]) -> list[str]:
+    by = ev["populations"]["by_year"]
+    tr = ev.get("treatments_by_region") or {}
+    years = [10, 20, 30, 40, 50, 60, 70, 80, 90]
+    head = "| Region | " + " | ".join(str(y) for y in years) + " | 100 (end state) |"
+    out = [head, "|" + "---|" * (len(years) + 2)]
+    for r in sorted(by):
+        at = {row["year"]: row["population"] for row in by[r]}
+        cells = [str(at.get(y, "")) for y in years]
+        label = f"{r} ({tr[r]})" if tr.get(r) else r
+        out.append(f"| {label} | " + " | ".join(cells) + f" | {ends.get(r, '')} |")
+    return out
+
+
+def milestones(ev: dict[str, Any], from_year: int = 1) -> list[tuple[int, int, str, str]]:
+    """(year, seq, region, text) for each recorded milestone at or after ``from_year``."""
+    rows: list[tuple[int, int, str, str]] = []
+    k, ins, h, c = ev["knowledge"], ev["institutions"], ev["hardship"], ev["contact"]
+    for d in k["discoveries"]:
+        if d.get("new_to_world"):
+            rows.append((d["year"], d["seq"], d["region"], f"{TECH.get(d['tech'], d['tech'])}, first among its people"))
+    first_text: dict[str, dict[str, Any]] = {}
+    for t in k["texts_written"]:
+        first_text.setdefault(t["region"], t)
+    for r, t in first_text.items():
+        n = sum(1 for x in k["texts_written"] if x["region"] == r)
+        rows.append((t["year"], t["seq"], r, f"first text written ({n} by the end)"))
+    for i in ins["founded"]:
+        name = (i.get("rules") or {}).get("name") or i["institution"]
+        rows.append((i["year"], i["seq"], i["region"], f"institution founded: {name} ({i['members']} members)"))
+    for i in ins["dissolved"]:
+        rows.append((i["year"], i["seq"], f"r{i['institution'][1]}", f"institution dissolved ({i['reason']})"))
+    for e in h["epidemics"]:
+        rows.append((e["year"], e["seq"], "all", "epidemic begins"))
+    for s in h["settlements_abandoned"]:
+        rows.append((s["year"], s["seq"], f"r{s['settlement'][1]}", f"settlement {s['settlement']} abandoned"))
+    for e in c["events"]:
+        if e.get("regions"):
+            rows.append((e["year"], e["seq"], "–".join(e["regions"]), "first word of another people"))
+        else:
+            rows.append((e["year"], e["seq"], "all", e.get("note") or "contact"))
+    seen: set[tuple[str, ...]] = set()
+    for x in c["exchanges_between_peoples"]:
+        pair = tuple(sorted(f"r{s[1]}" for s in x["settlements"]))
+        if pair not in seen:
+            seen.add(pair)
+            rows.append((x["year"], x["seq"], "–".join(pair), "first exchange between these peoples"))
+    for x in c["conflict"]:
+        who = "between peoples" if x.get("cross_people") else "within one people"
+        outcome = "succeeded" if x.get("success") else "failed"
+        deaths = f", {len(x['deaths'])} killed" if x.get("deaths") else ""
+        rows.append((x["year"], x["seq"], f"r{x['attackers'][1]}", f"raid {who}, {outcome}{deaths}"))
+    for d in ev["individuals"]["oldest_at_death"][:3]:
+        rows.append((d["year"], d["seq"], f"r{d['person'][1]}", f"{d['name']} dies aged {d['age_years']}"))
+    return sorted(x for x in rows if x[0] >= from_year)
+
+
+def render(evidence: Path) -> str:
+    lines = [
+        "# Season One — historical timeline",
+        "",
+        "Generated by `scripts/v3_season_timeline.py` from `research/season-one/evidence/` and each run's",
+        "`evaluation/outcomes.json`; do not edit by hand. Every row names the event (`seq`) in the run's archive",
+        "(`artifacts/runs/v3/<run>/archive.sqlite`). Years are counted from 1. The population at year 100 is the",
+        "end state at the last checkpoint (day 36,000), not the year-99 summary.",
+        "",
+        "Milestones listed: discoveries that were the first among a people; each people's first text;",
+        "institutions founded and dissolved; epidemics; settlements abandoned; contact; the first exchange",
+        "between each pair of peoples; raids; and the three oldest deaths. The 60 droughts and harsh winters",
+        "are listed by year at the end of each run.",
+    ]
+    loc: list[tuple[int, int, str, str]] | None = None
+    for run, code, what in ORDER:
+        p = evidence / f"{run}.json"
+        if not p.exists():
+            continue
+        ev = json.loads(p.read_text(encoding="utf-8"))
+        lines += ["", f"## {code} — `{run}`", "", f"{what.capitalize()}.", ""]
+        lines += _population_table(ev, _end_population(run))
+        start = 60 if code == "BR" else 1
+        ms = milestones(ev, start)
+        if code == "NUL" and loc is not None and [m for m in ms if m[0] < 100] == [m for m in loc if m[0] < 100]:
+            # the two runs are one history through year 99 (research/reports/v3-chronicles.md §3)
+            lines += [
+                "",
+                "Through year 99 its milestones are those of `LOC`, event for event and with the same seqs; see",
+                "that section. Year 100 (where `LOC` was resumed from a checkpoint) is listed here.",
+                "",
+                "| Year | Region | Milestone | seq |",
+                "|---|---|---|---|",
+            ]
+            lines += [f"| {y} | {r} | {t} | {s} |" for y, s, r, t in ms if y >= 100]
+            continue
+        if code == "LOC":
+            loc = ms
+        if code == "BR":
+            lines += ["", "The branch shares `002`'s history before year 60; listed from year 60."]
+        lines += ["", "| Year | Region | Milestone | seq |", "|---|---|---|---|"]
+        lines += [f"| {y} | {r} | {t} | {s} |" for y, s, r, t in ms]
+        shocks = ev["hardship"]["shocks"]
+        if shocks and start == 1:
+            by_kind: dict[str, list[int]] = {}
+            for s in shocks:
+                by_kind.setdefault(s["kind"].replace("_", " "), []).append(s["year"])
+            for kind, ys in sorted(by_kind.items()):
+                lines += ["", f"Years with a {kind} ({len(ys)}): " + ", ".join(str(y) for y in ys) + "."]
+    return "\n".join(lines) + "\n"
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--evidence", type=Path, default=EVIDENCE)
+    ap.add_argument("--out", type=Path, required=True)
+    a = ap.parse_args()
+    a.out.write_text(render(a.evidence), encoding="utf-8", newline="\n")
+    print(f"wrote {a.out}")
+
+
+if __name__ == "__main__":
+    main()

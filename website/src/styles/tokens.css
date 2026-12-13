@@ -1,0 +1,96 @@
+/* ETHOSUTRA — THE LIVING ARCHIVE · design tokens
+   Palette: obsidian, parchment, muted bronze, geological greens, oceanic blues, terracotta, aged gold, ivory.
+   Region colours are categorical identifiers (land and founders of a region), never rankings. */
+
+:root {
+  /* surfaces */
+  --ink-0: #0a0d0b;
+  --bg: #101411;
+  --bg-raise: #141a16;
+  --surface: #1b211c;
+  --surface-2: #222a24;
+  --surface-3: #2b342d;
+  --line: rgba(241, 235, 221, 0.11);
+  --line-2: rgba(241, 235, 221, 0.2);
+  --line-gold: rgba(180, 154, 98, 0.42);
+
+  /* text */
+  --text: #f1ebdd;
+  --text-2: #b4baae;
+  --text-3: #858d82;
+  --ivory: #fbf7ec;
+
+  /* accents */
+  --gold: #b49a62;
+  --gold-2: #d4bc84;
+  --gold-dim: #7c6a43;
+  --bronze: #9c7a52;
+  --ocean: #365d70;
+  --ocean-2: #6a9ab1;
+  --ocean-deep: #1d3542;
+  --moss: #6f8a5b;
+  --terracotta: #b5654a;
+  --danger: #d27a62;
+
+  /* parchment (archival light sections) */
+  --parchment: #ebe2cc;
+  --parchment-2: #ddd1b5;
+  --parchment-ink: #24201a;
+  --parchment-ink-2: #5d5546;
+
+  /* regions (by land: r1..r6). Labels carry the curriculum; colour never does alone.
+     Validated (dataviz six checks, dark surface #101411): lightness band, chroma floor, adjacent CVD ΔE ≥ 10.3,
+     normal-vision ΔE ≥ 17.1. Six hues cannot all be mutually CVD-distinct, so every region mark is direct-labelled. */
+  --r1: #5b93d6; /* slate blue   — r1 (stoic in the experiment) */
+  --r2: #d27440; /* terracotta   — r2 (buddhist) */
+  --r3: #3aa287; /* sage teal    — r3 (control) */
+  --r4: #c2932b; /* aged gold    — r4 (dharmic) */
+  --r5: #d9607f; /* rubric rose  — r5 (confucian) */
+  --r6: #9a88e6; /* violet       — r6 (machiavellian) */
+
+  /* worlds */
+  --w-exp: #c0962f;
+  --w-hyb: #4f97d1;
+  --w-loc: #4fa36a;
+  --w-nul: #a58bd6;
+  --w-br: #d06f4a;
+
+  /* type */
+  --font-display: 'Fraunces Variable', 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  --fs-micro: 0.6875rem;
+  --fs-small: 0.8125rem;
+  --fs-body: 1.0625rem;
+  --fs-lead: clamp(1.15rem, 0.9rem + 0.8vw, 1.45rem);
+  --fs-h3: clamp(1.3rem, 1.05rem + 0.9vw, 1.75rem);
+  --fs-h2: clamp(2rem, 1.3rem + 2.6vw, 3.6rem);
+  --fs-h1: clamp(2.7rem, 1.4rem + 5.2vw, 6.6rem);
+  --fs-colossal: clamp(3.5rem, 1rem + 10vw, 11rem);
+
+  /* rhythm */
+  --gutter: clamp(1.1rem, 0.6rem + 2.4vw, 3rem);
+  --measure: 40rem;
+  --wide: 82rem;
+  --full: 100rem;
+  --radius: 3px;
+  --radius-2: 8px;
+  --header-h: 3.6rem;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 420ms;
+  --dur-slow: 1100ms;
+
+  --shadow-soft: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 18px 50px -24px rgba(0, 0, 0, 0.8);
+  --focus: 0 0 0 2px var(--bg), 0 0 0 4px var(--gold-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 1ms;
+    --dur-slow: 1ms;
+  }
+}

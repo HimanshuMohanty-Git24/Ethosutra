@@ -1,0 +1,19 @@
+# Null model: the Chronicles world with the neutral (control) curriculum in every region, local cognition.
+# The spread between its regions estimates the variation expected from chance alone.
+run_id: v3-null-local
+profile: "null"
+seed: 20261213
+treatments: [control, control, control, control, control, control]
+founders_per_society: 20
+horizon_years: 100
+checkpoint_every_years: 1
+cognition:
+  mode: local_only
+  laya_enabled: true
+  laya_categories: [conflict_response]
+  laya_shadow: true
+  laya_temperature_permille: {conflict_response: 500, belief_stance: 500}
+world:
+  atlas:
+    contact_year: 60
+notes: Pre-registered companion run (protocol v3-chronicles §6). No provider is contacted.

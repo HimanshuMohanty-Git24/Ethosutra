@@ -1,0 +1,142 @@
+{
+  "site": {
+    "name": "Ethosutra",
+    "title": "ETHOSUTRA — The Living Archive",
+    "tagline": "Different beliefs. Different worlds?",
+    "principle": "We created the world, not its destiny.",
+    "season": "Season One — Genesis",
+    "creator": "Hima / HimaBuilds"
+  },
+  "destinations": [
+    {
+      "path": "/",
+      "num": "0",
+      "title": "The Living Archive",
+      "blurb": "An artificial world, a hundred years, six peoples.",
+      "description": "Six artificial societies, five philosophical curricula and a neutral control, one hundred simulated years. The digital museum of Ethosutra Season One.",
+      "og": "ethosutra"
+    },
+    {
+      "path": "/story",
+      "num": "I",
+      "title": "The Century",
+      "nav": "The Century",
+      "blurb": "The interactive documentary of Season One, in eleven chapters.",
+      "description": "The canonical story of Ethosutra Season One: creation, belief, life, famine, writing, contact, a parallel universe, one founder's butterfly effect and what was learned.",
+      "og": "timeline"
+    },
+    {
+      "path": "/atlas",
+      "num": "II",
+      "title": "World Atlas",
+      "nav": "Atlas",
+      "blurb": "The recorded world in three dimensions: land, settlements and people, month by month.",
+      "description": "Explore the reconstructed Ethosutra world: recorded terrain, settlements, people at work, known land and contact routes, from year 0 to year 100, in every universe.",
+      "og": "ethosutra"
+    },
+    {
+      "path": "/civilizations",
+      "num": "III",
+      "title": "Six Peoples",
+      "nav": "Peoples",
+      "blurb": "Six founding populations, their curricula and their recorded histories.",
+      "description": "The six founding populations of Ethosutra: the literature each studied, what they recorded and how their histories compare with the matched neutral world.",
+      "og": "populations"
+    },
+    {
+      "path": "/universes",
+      "num": "IV",
+      "title": "Parallel Universes",
+      "nav": "Universes",
+      "blurb": "Compare any two completed worlds side by side.",
+      "description": "The universe comparator: put any two completed Ethosutra worlds side by side, with synchronized histories, demography, policies, technology, trade and cognition.",
+      "og": "hybrid-local"
+    },
+    {
+      "path": "/bovi",
+      "num": "V",
+      "title": "The Butterfly Effect",
+      "nav": "Bovi",
+      "blurb": "One founder, the same education, two families: twelve children or none.",
+      "description": "Bovi received the same education in two worlds. In one she had twelve children and 123 of the 136 people alive at the end descend from her. In the other she had none.",
+      "og": "bovi"
+    },
+    {
+      "path": "/people",
+      "num": "VI",
+      "title": "Hall of Individuals",
+      "nav": "Individuals",
+      "blurb": "Every simulated person ever born, searchable, with their recorded lives.",
+      "description": "Search every simulated individual of Season One: births, families, beliefs, skills, discoveries and deaths, each from the recorded archive.",
+      "og": "timeline"
+    },
+    {
+      "path": "/findings",
+      "num": "VII",
+      "title": "Findings",
+      "nav": "Findings",
+      "blurb": "What Season One established, what it did not, and why.",
+      "description": "The scientific findings of Ethosutra Season One with interactive evidence: cognitive architecture, chance, one founder's butterfly effect, three candidate differences and the limits of the world.",
+      "og": "findings"
+    },
+    {
+      "path": "/methodology",
+      "num": "VIII",
+      "title": "Method & Integrity",
+      "blurb": "Pre-registration, integrity gates, comparison rules and every known defect.",
+      "description": "How Ethosutra Season One was designed, pre-registered, checked and limited: runs, integrity gates, comparison rules and the documented resume defect.",
+      "og": "conclusion"
+    },
+    {
+      "path": "/architecture",
+      "num": "IX",
+      "title": "Architecture",
+      "blurb": "How the world, its people and their minds were built.",
+      "description": "An interactive explanation of the Ethosutra engine: deterministic world, adaptive time, demography, policies, the MANAS cognitive router, Laya, the archive and replay.",
+      "og": "ethosutra"
+    },
+    {
+      "path": "/voices",
+      "num": "X",
+      "title": "The Voices",
+      "nav": "Voices",
+      "blurb": "What the language models wrote when asked to decide for a simulated person, and how often.",
+      "description": "Every recorded model reply of Ethosutra Season One: who was asked, by which model tier, about what, and what they wrote, from the first day to year 100.",
+      "og": "ethosutra"
+    },
+    {
+      "path": "/reproduce",
+      "num": "XI",
+      "title": "Reproduction Laboratory",
+      "nav": "Lab",
+      "blurb": "Replay the recorded history, run your own world, or build with your coding assistant.",
+      "description": "Reproduce Ethosutra on your own computer: replay recorded history, run a local-rules world, or set up a hybrid AI world with eligible providers. Verified commands and a configuration builder.",
+      "og": "ethosutra"
+    },
+    {
+      "path": "/beyond",
+      "num": "XII",
+      "title": "Beyond the World",
+      "nav": "Beyond",
+      "blurb": "Creators, observers and the old question of who is watching.",
+      "description": "An essay in images on what it means to build, run and watch an artificial world: observers and creators across traditions, determinism, alignment and the problem of other minds.",
+      "og": "ethosutra"
+    },
+    {
+      "path": "/archive",
+      "num": "XIII",
+      "title": "Research Archive",
+      "blurb": "The documents, datasets, checksums and citation.",
+      "description": "The Ethosutra Season One research archive: final report, historical archive, timeline, protocols, architecture decisions, datasets with checksums and a recommended citation.",
+      "og": "conclusion"
+    },
+    {
+      "path": "/about",
+      "num": "XIV",
+      "title": "About",
+      "blurb": "Ethosutra, HimaBuilds and the making of this archive.",
+      "description": "About Ethosutra and HimaBuilds: who made this artificial world, why, and the licences of its code, texts, fonts and data.",
+      "og": "ethosutra"
+    }
+  ]
+}

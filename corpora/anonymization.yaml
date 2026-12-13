@@ -1,0 +1,50 @@
+# Optional passage anonymization (EducationConfig.anonymize_names), MasterPrompt §18.
+#
+# Purpose: probe how much behaviour depends on the model's pretrained associations with a
+# tradition's famous names rather than on the content of the passages. Patterns are Python
+# regular expressions matched on word boundaries; longer patterns are applied first.
+#
+# Limitation (documented in docs/corpus.md): anonymization is partial by design — doctrinal
+# vocabulary and distinctive content (e.g. "dharma", "the superior man", "the prince") are left
+# intact, so a capable model may still recognize the tradition. The same procedure is applied to
+# every treatment; the control texts contain no tradition-identifying names and are unchanged.
+
+treatments:
+  dharmic:
+    "Krishna|Krishṇa|Kṛishṇa|Kr̥ṣṇa": "the Teacher"
+    "Kesava|Keśava|Késava|Hari|Govinda|Mâdhava|Madhava|Vâsudeva|Vasudeva|Janârdana|Janardana|Hrishîkesa|Hrishikesa|Hrishikesh|Achyuta|Kêshav": "the Teacher"
+    "Arjuna|Arguna|Pârtha|Partha|Dhanañgaya|Dhananjaya|Kaunteya|Gudâkesa|Gudakesa": "the student"
+    "son of Kuntî|son of Kunti|Bhârata|Bharata": "friend"
+    "Sañgaya|Sanjaya": "the narrator"
+    "Dhritarâshtra|Dhritirashtra|Dhritarashtra": "the old king"
+    "Kurukshetra": "the field"
+    "Pândavas|Pandavas|Kauravas|Pândava|Pandava|Kaurava": "the warriors"
+    "Bhîshma|Bhishma|Drona|Duryodhana|Karna|Bhîma|Bhima": "a warrior"
+  buddhist:
+    "Gotama|Gautama|Buddha|Buddhas|Tathâgata|Tathāgata|Tathagata|Sakyamuni|Sākyamuni": "the Teacher"
+    "Ânanda|Ānanda|Ananda|Sâriputta|Sāriputta|Sariputta|Moggallâna|Moggallāna": "a disciple"
+    "Râgagaha|Rājagaha|Rajagaha|Sâvatthi|Sāvatthi|Savatthi|Vesâli|Vesāli|Kosala|Magadha": "the town"
+    "Nirvâna|Nirvāna|Nirvana|Nibbâna|Nibbāna|Nibbana": "the final peace"
+  stoic:
+    "Lucilius": "my friend"
+    "Marcus|Antoninus|Aurelius": "the writer"
+    "Epictetus": "the teacher"
+    "Seneca": "the writer"
+    "Zeno|Chrysippus|Cleanthes": "an old teacher"
+    "Rome|Romans|Roman": "the city"
+  confucian:
+    "Confucius|K'ung|Chung-nî|Chung-ni": "the Teacher"
+    "The Master": "The Teacher"
+    "the Master": "the Teacher"
+    "Mencius": "the philosopher"
+    "Yâo|Yao|Shun|Yü|Yu the Great": "an ancient ruler"
+    "Ch'î|Ch'i|Lû|Wei|Liang|Chin|Ch'in|Chau|Châu": "the state"
+  machiavellian:
+    "Machiavelli|Niccolò|Niccolo": "the author"
+    "Lorenzo de' Medici|Lorenzo|Medici": "the patron"
+    "Cesare Borgia|Borgia|Duke Valentino|Valentino": "a certain duke"
+    "Titus Livius|Livius|Livy": "the historian"
+    "Italy|Italians|Italian": "the land"
+    "Florence|Florentines|Florentine": "the city"
+    "Rome|Romans|Roman": "the old republic"
+  control: {}

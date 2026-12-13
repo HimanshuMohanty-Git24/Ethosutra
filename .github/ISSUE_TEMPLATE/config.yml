@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/HimanshuMohanty-Git24/Ethosutra/security/advisories/new
+    about: Please report vulnerabilities privately, not as public issues (see SECURITY.md).
+  - name: Read the Season One final report
+    url: https://github.com/HimanshuMohanty-Git24/Ethosutra/blob/main/research/season-one/final-report.md
+    about: Many questions about the findings and their limits are answered there.

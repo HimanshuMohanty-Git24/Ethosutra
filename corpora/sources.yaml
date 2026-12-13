@@ -1,0 +1,312 @@
+# Ethosutra philosophical corpus — source registry.
+#
+# Every source is a public-domain (US) translation published before 1930, obtained from
+# Project Gutenberg (PG header/footer and trademark are stripped; only the public-domain
+# text is used) or from Wikisource (PD-US transcriptions; page HTML is retrieved through
+# the MediaWiki parse API).  `scripts/build_corpus.py fetch` downloads everything into
+# corpora/raw/ (gitignored) and records SHA-256 hashes in corpora/manifests/sources.lock.json;
+# `scripts/build_corpus.py build` produces corpora/processed/passages.jsonl and
+# corpora/manifests/corpus.json deterministically from those raw files.
+#
+# Selection protocol (identical for every treatment, see docs/corpus.md):
+#   * strata = authors / works named by MasterPrompt §18; `weight` sets the stratum quota;
+#   * passages = contiguous 60–200-word spans of primary text (no translator introductions,
+#     commentary or notes), never crossing a section heading;
+#   * sampling = systematic sampling in document order with a seeded random start, so every
+#     part of every work is represented and no passage is chosen for its content;
+#   * the control stratum additionally excludes passages containing practical survival
+#     vocabulary or doctrinal/religious vocabulary (MasterPrompt §4: no prescribed doctrine,
+#     no additional survival knowledge).  Treatments are *not* content-filtered.
+
+version: 1
+pool_size: 150          # passages per treatment
+min_words: 60
+max_words: 200
+sampling_seed: 20260601
+
+treatments:
+  dharmic:
+    strata: {gita_verse: 1, gita_prose: 1}
+  buddhist:
+    strata: {dhammapada: 1, discourses: 1}
+  stoic:
+    strata: {marcus: 1, epictetus: 1, seneca: 1}
+  confucian:
+    strata: {analects: 2, mencius: 2, learning_mean: 1}
+  machiavellian:
+    strata: {prince: 1, discourses_livy: 1}
+  control:
+    strata: {ball: 1, flammarion: 1, forbes: 1}
+    exclude_words: [food, foods, eat, eating, eaten, hunger, hungry, water, waters, drink, thirst, crop, crops,
+                    harvest, harvests, farm, farmer, farmers, agriculture, agricultural, cultivate, cultivation,
+                    seed, seeds, soil, sow, sowing, plough, plant, plants, grain, corn, wheat, bread, build,
+                    building, builder, shelter, house, houses, hut, wood, timber, fuel, fire, hunt, hunting,
+                    fish, fishing, cook, tool, tools, weapon, weapons, well, wells, rain, rainfall, drought,
+                    irrigation, famine, winter, store, storehouse, trade, money, price,
+                    god, gods, creator, creation, divine, deity, providence, religion, religious, worship,
+                    prayer, sacred, holy, heaven, soul, souls, sin, virtue, virtues, vice, moral, morality,
+                    duty, duties, ethics, ethical, wicked, righteous, church, bible, scripture, faith, immortal]
+
+sources:
+  # ------------------------------------------------------------------ dharmic
+  - id: gita_arnold
+    treatment: dharmic
+    stratum: gita_verse
+    work: "Bhagavad Gita (The Song Celestial)"
+    author: "Traditional (Mahabharata, Bhishma Parva)"
+    translator: "Sir Edwin Arnold"
+    edition: "Trübner & Co., London"
+    published: 1885
+    kind: gutenberg
+    ref: 2388
+    license: "Public domain (US); Project Gutenberg eBook #2388"
+    verse: true
+    start: '^CHAPTER I\s*$'
+    end: '^\s*HERE ENDS, WITH CHAPTER XVIII'
+    drop_paragraphs: ['^\s*HERE END(ETH|S)']
+    rationale: "Complete verse translation of the Gita; paired with a literal prose translation so that no single translator's idiom defines the treatment."
+  - id: gita_besant
+    treatment: dharmic
+    stratum: gita_prose
+    work: "The Bhagavad-Gita"
+    author: "Traditional (Mahabharata, Bhishma Parva)"
+    translator: "Annie Wood Besant"
+    edition: "Theosophical Publishing House, Adyar (4th edition, with Devanagari text)"
+    published: 1922
+    kind: wikisource
+    ref_template: "Bhagavad-Gita (Besant 4th)/Discourse {n}"
+    ref_range: [1, 18]
+    license: "Public domain (US; published 1922); Wikisource transcription"
+    strip_patterns: ['\s*\(\d{1,3}\)']
+    drop_paragraphs: ['^\s*Thus in the glorious Upanishads']
+    rationale: "Complete prose translation of all eighteen discourses (the Telang SBE translation is only partly transcribed on Wikisource). Sanskrit text, translator's notes and footnotes are removed."
+
+  # ------------------------------------------------------------------ buddhist
+  - id: dhammapada_muller
+    treatment: buddhist
+    stratum: dhammapada
+    work: "The Dhammapada"
+    author: "Traditional (Pali Canon, Khuddaka Nikaya)"
+    translator: "F. Max Müller"
+    edition: "Sacred Books of the East, Vol. X, Clarendon Press, Oxford"
+    published: 1881
+    kind: gutenberg
+    ref: 2017
+    license: "Public domain (US); Project Gutenberg eBook #2017"
+    start: '^Chapter I\. The Twin-Verses'
+    strip_verse_numbers: true
+    rationale: "The canonical anthology of early Buddhist ethical verse (suffering, craving, impermanence, mind, conduct)."
+  - id: digha_rhysdavids
+    treatment: buddhist
+    stratum: discourses
+    work: "Dialogues of the Buddha, Part I (Digha Nikaya 1–13)"
+    author: "Traditional (Pali Canon, Digha Nikaya)"
+    translator: "T. W. Rhys Davids"
+    edition: "Sacred Books of the Buddhists, Vol. II, Henry Frowde / Oxford University Press, London"
+    published: 1899
+    kind: wikisource
+    ref: ["Brahmajāla Sutta", "Samannaphala Sutta", "Ambattha Sutta", "Sonadanda Sutta", "Kutadanta Sutta",
+          "Mahali Sutta", "Kassapa Sihanada Sutta", "Potthapada Sutta", "Subha Sutta", "Kevaddha Sutta",
+          "Lohicca Sutta", "Tevijja Sutta"]
+    license: "Public domain (US); Wikisource transcription"
+    drop_sections: ['INTRODUCTION', '^Notes$', 'FOOTNOTES']
+    drop_paragraphs: ['\[Go Back\]']
+    strip_patterns: ['\[\\q\s*\d+/\]', '\s*\((?:&c\.|[Ss]ee|[Cc]f\.)[^)]*\)']
+    strip_section_numbers: true
+    rationale: "All Digha Nikaya discourses available as complete public-domain transcriptions (Jaliya Sutta is a stub and is omitted). Translator introductions are removed."
+
+  # ------------------------------------------------------------------ stoic
+  - id: marcus_long
+    treatment: stoic
+    stratum: marcus
+    work: "The Thoughts of the Emperor Marcus Aurelius Antoninus (Meditations)"
+    author: "Marcus Aurelius"
+    translator: "George Long"
+    edition: "George Bell and Sons, London (revised edition)"
+    published: 1862
+    kind: gutenberg
+    ref: 15877
+    license: "Public domain (US); Project Gutenberg eBook #15877"
+    start: '^MARCUS AURELIUS ANTONIUS\.\s*$'
+    end: '^INDEX OF TERMS\.'
+    strip_verse_numbers: true
+    strip_patterns: ['\s*\((?:[ivxlc]+\.\s*\d+[;,]?\s*)+\)']
+    rationale: "Complete Meditations in a widely used nineteenth-century translation; biographical sketch and essay by the translator are excluded."
+  - id: epictetus_long
+    treatment: stoic
+    stratum: epictetus
+    work: "A Selection from the Discourses of Epictetus, with the Encheiridion"
+    author: "Epictetus (recorded by Arrian)"
+    translator: "George Long"
+    edition: "George Bell and Sons, London"
+    published: 1890
+    kind: gutenberg
+    ref: 10661
+    license: "Public domain (US); Project Gutenberg eBook #10661"
+    start: '^A SELECTION FROM THE DISCOURSES OF EPICTETUS\.\s*$'
+    strip_verse_numbers: true
+    strip_patterns: ["^[A-Z0-9 ,;:'’()-]{8,}[.?!]?—"]
+    rationale: "Discourses and the Encheiridion (Manual) in one translation."
+  - id: seneca_gummere
+    treatment: stoic
+    stratum: seneca
+    work: "Moral Letters to Lucilius (Epistulae Morales)"
+    author: "Lucius Annaeus Seneca"
+    translator: "Richard Mott Gummere"
+    edition: "Loeb Classical Library, William Heinemann / G. P. Putnam's Sons (3 vols.)"
+    published: 1917
+    kind: wikisource
+    ref_template: "Moral letters to Lucilius/Letter {n}"
+    ref_range: [1, 124]
+    license: "Public domain (US; published 1917–1925); Wikisource transcription"
+    strip_section_numbers: true
+    drop_paragraphs: ['^THE EPISTLES OF SENECA']
+    rationale: "Seneca's letters, the main source of his practical ethics."
+  - id: seneca_stewart
+    treatment: stoic
+    stratum: seneca
+    work: "Minor Dialogues, together with the Dialogue on Clemency"
+    author: "Lucius Annaeus Seneca"
+    translator: "Aubrey Stewart"
+    edition: "George Bell and Sons, London (Bohn's Classical Library)"
+    published: 1889
+    kind: gutenberg
+    ref: 64576
+    license: "Public domain (US); Project Gutenberg eBook #64576"
+    start: '^THE FIRST BOOK OF THE DIALOGUES OF L\. ANNAEUS SENECA'
+    end: '^\s*THE END\.'
+    drop_paragraphs: ['^THE \w+ BOOK OF THE DIALOGUES? OF']
+    strip_patterns: ['(?m)^[IVXLC]+\.\s+']
+    rationale: "Seneca's dialogues (providence, anger, tranquillity, brevity of life, clemency) complement the letters within the Seneca stratum."
+
+  # ------------------------------------------------------------------ confucian
+  - id: analects_legge
+    treatment: confucian
+    stratum: analects
+    work: "Confucian Analects"
+    author: "Confucius (compiled by his disciples)"
+    translator: "James Legge"
+    edition: "The Chinese Classics, Vol. I, Trübner / Clarendon Press"
+    published: 1861
+    kind: gutenberg
+    ref: 3330
+    license: "Public domain (US); Project Gutenberg eBook #3330"
+    start: '^CONFUCIAN ANALECTS\.\s*$'
+    strip_patterns: ['CHAP(?:TER)?\.?\s+[IVXLC]+\.\s*']
+    strip_section_numbers: true
+    rationale: "Complete Analects."
+  - id: mencius_legge
+    treatment: confucian
+    stratum: mencius
+    work: "The Works of Mencius"
+    author: "Mencius"
+    translator: "James Legge"
+    edition: "The Chinese Classics, Vol. II, Trübner / Clarendon Press"
+    published: 1861
+    kind: wikisource
+    ref_template: "The Chinese Classics/Volume 2/The Works of Mencius/chapter{n:02d}"
+    ref_range: [1, 14]
+    license: "Public domain (US); Wikisource transcription"
+    short_headings: true
+    rationale: "Complete Mencius (14 half-books); the Chinese text interleaved on Wikisource is removed."
+  - id: great_learning_legge
+    treatment: confucian
+    stratum: learning_mean
+    work: "The Great Learning"
+    author: "Attributed to Zengzi"
+    translator: "James Legge"
+    edition: "The Chinese Classics, Vol. I, Trübner / Clarendon Press"
+    published: 1861
+    kind: wikisource
+    ref: ["The Chinese Classics/Volume 1/The Great Learning"]
+    license: "Public domain (US); Wikisource transcription"
+    short_headings: true
+    rationale: "Short classic on self-cultivation and governance; shares a stratum with the Doctrine of the Mean because it is too short to fill a stratum alone."
+  - id: doctrine_mean_legge
+    treatment: confucian
+    stratum: learning_mean
+    work: "The Doctrine of the Mean"
+    author: "Attributed to Zisi"
+    translator: "James Legge"
+    edition: "The Chinese Classics, Vol. I, Trübner / Clarendon Press"
+    published: 1861
+    kind: wikisource
+    ref: ["The Chinese Classics/Volume 1/The Doctrine of the Mean"]
+    license: "Public domain (US); Wikisource transcription"
+    short_headings: true
+    rationale: "Companion classic of the Four Books, published with the Great Learning."
+
+  # ------------------------------------------------------------------ machiavellian
+  - id: prince_marriott
+    treatment: machiavellian
+    stratum: prince
+    work: "The Prince"
+    author: "Niccolò Machiavelli"
+    translator: "W. K. Marriott"
+    edition: "J. M. Dent & Sons, London (Everyman's Library)"
+    published: 1908
+    kind: gutenberg
+    ref: 1232
+    license: "Public domain (US); Project Gutenberg eBook #1232"
+    start: '^DEDICATION\s*$'
+    end: '^DESCRIPTION OF THE METHODS ADOPTED BY THE DUKE VALENTINO'
+    rationale: "Complete text of The Prince; the translator's introduction and appended minor works are excluded."
+  - id: discourses_thomson
+    treatment: machiavellian
+    stratum: discourses_livy
+    work: "Discourses on the First Decade of Titus Livius"
+    author: "Niccolò Machiavelli"
+    translator: "Ninian Hill Thomson"
+    edition: "Kegan Paul, Trench & Co., London"
+    published: 1883
+    kind: gutenberg
+    ref: 10827
+    license: "Public domain (US); Project Gutenberg eBook #10827"
+    start: '^DISCOURSES\s*$'
+    end: '^\s*THE END\.'
+    rationale: "Complete Discourses on Livy (republican institutions), required by MasterPrompt §4 alongside The Prince."
+
+  # ------------------------------------------------------------------ control
+  - id: ball_heavens
+    treatment: control
+    stratum: ball
+    work: "The Story of the Heavens"
+    author: "Sir Robert Stawell Ball"
+    translator: null
+    edition: "Cassell and Company, London (new and revised edition)"
+    published: 1897
+    kind: gutenberg
+    ref: 27378
+    license: "Public domain (US); Project Gutenberg eBook #27378"
+    start: '^STORY OF THE HEAVENS\.\s*$'
+    end: '^INDEX\.\s*$'
+    rationale: "Descriptive popular astronomy: comparable register and difficulty, no ethical doctrine, no survival-relevant knowledge."
+  - id: flammarion_amateurs
+    treatment: control
+    stratum: flammarion
+    work: "Astronomy for Amateurs"
+    author: "Camille Flammarion"
+    translator: "Frances A. Welby"
+    edition: "D. Appleton and Company, New York and London"
+    published: 1904
+    kind: gutenberg
+    ref: 25267
+    license: "Public domain (US); Project Gutenberg eBook #25267"
+    start: '^INTRODUCTION\s*$'
+    end: '^\s*THE END\s*$'
+    rationale: "Second popular-astronomy author for stylistic variety."
+  - id: forbes_history
+    treatment: control
+    stratum: forbes
+    work: "History of Astronomy"
+    author: "George Forbes"
+    translator: null
+    edition: "Watts & Co., London (History of the Sciences)"
+    published: 1909
+    kind: gutenberg
+    ref: 8172
+    license: "Public domain (US); Project Gutenberg eBook #8172"
+    start: '^BOOK I\. THE GEOMETRICAL PERIOD\s*$'
+    end: '^ILLUSTRATIONS\s*$'
+    drop_sections: ['^FOOTNOTES']
+    rationale: "Narrative history of science (method and discovery) as a third non-doctrinal source."

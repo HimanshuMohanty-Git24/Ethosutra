@@ -1,0 +1,60 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.python-cache/
+
+# --- Tooling caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# --- Secrets & credentials (never commit) ---
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+credentials.json
+.kaggle/
+secrets/
+local.yaml
+configs/local/
+
+# --- Large / generated artifacts ---
+artifacts/runs/*
+!artifacts/runs/.gitkeep
+artifacts/remote/
+artifacts/bundles/
+artifacts/benchmarks/
+artifacts/local/
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+corpora/raw/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# --- Frontend (web/: Ethosutra Live; its built bundle in src/ethosutra/live/static is committed) ---
+node_modules/
+web/dist/
+
+# Wrangler local development state
+.wrangler/

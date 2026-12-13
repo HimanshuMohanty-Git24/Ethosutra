@@ -1,0 +1,35 @@
+# V2 six-civilization experiment, Universe A2: a replicate of Universe A on a second seed
+# (research/protocols/v2-cli-cognition.md, "Changes after launch"). Identical to Universe A (provider, model,
+# reasoning effort, societies, founders, horizon, budgets, routines, education) except the seed, which gives a
+# new world, new founders and a new treatment -> society mapping. Start only after Universe A has finished.
+experiment:
+  id: universe-a2-001
+  description: "V2 six civilizations, Universe A2 (replicate, second seed): Codex gpt-5.6-luna (low reasoning) for all societies"
+  universe: A2
+  seed: 20261211
+  societies:
+    - {treatment: dharmic}
+    - {treatment: buddhist}
+    - {treatment: stoic}
+    - {treatment: confucian}
+    - {treatment: machiavellian}
+    - {treatment: control}
+  founders_per_society: 5
+  horizon_days: 7
+  engine:
+    max_decisions_per_day: 10
+    max_decision_rounds_per_tick: 2
+    max_plan_steps: 4
+  cognition:
+    policy: llm
+    model:
+      provider: codex
+      model_id: gpt-5.6-luna
+      reasoning_effort: low
+    routines: {enabled: true}
+    reflection_interval_days: 2
+    education:
+      enabled: true
+      passages_per_founder: 6
+      synthesis: true
+  engineering_test_data: false

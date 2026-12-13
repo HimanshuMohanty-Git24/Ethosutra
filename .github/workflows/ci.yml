@@ -1,0 +1,91 @@
+# Quality gates. CI never runs a simulation that calls a model, never signs in to a provider and needs no secrets:
+# the Python gate runs the engine against scripted and recorded providers only, and the website is built from the
+# datasets committed under website/public/data.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python gates (${{ matrix.os }}, ${{ matrix.python }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, python: "3.11" }
+          - { os: ubuntu-latest, python: "3.13" }
+          - { os: windows-latest, python: "3.11" }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: ${{ matrix.python }}
+          enable-cache: true
+      - name: Install
+        # torch/transformers (the optional legacy GPU path) are not installed: their tests skip (importorskip)
+        run: uv sync --extra analysis --extra corpus
+      - name: Gates (ruff, ruff format, mypy --strict, pytest)
+        shell: bash
+        run: bash scripts/check.sh
+
+  website:
+    name: Website (typecheck, lint, unit tests, build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Check the build against static-hosting limits
+        run: |
+          files=$(find dist -type f | wc -l)
+          largest=$(find dist -type f -printf '%s\n' | sort -n | tail -1)
+          echo "files: $files, largest: $largest bytes"
+          test "$files" -lt 20000
+          test "$largest" -lt 26214400
+
+  website-e2e:
+    # Browser tests (Playwright, desktop and mobile, with WebGL scenes) are run on demand: they need a Chromium
+    # download and are slower and more timing-sensitive on shared runners than the gates above.
+    name: Website end-to-end tests
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: npm run test:e2e

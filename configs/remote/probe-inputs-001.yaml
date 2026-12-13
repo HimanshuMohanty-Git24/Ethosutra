@@ -1,0 +1,17 @@
+# CPU-only diagnostic (no GPU quota): same attachments as bench-001. Lists the mounted input tree
+# and resolves the model directories bench-001 will need.
+kind: probe
+purpose: "CPU probe of bench-001 inputs (mount paths, model resolution)"
+gpu: false
+internet: false
+wall_seconds: 900
+model_sources:
+  - qwen-lm/qwen-3/transformers/4b/1
+  - qwen-lm/qwen-3/transformers/1.7b/1
+kernel_sources:
+  - "{user}/ethosutra-fetch-qwen3-4b-2507"
+payload:
+  models:
+    - {model_id: Qwen3-4B-Instruct-2507, extra: {variation: qwen3-4b-instruct-2507}}
+    - {model_id: Qwen3-4B, extra: {variation: 4b}}
+    - {model_id: Qwen3-1.7B, extra: {variation: 1.7b}}

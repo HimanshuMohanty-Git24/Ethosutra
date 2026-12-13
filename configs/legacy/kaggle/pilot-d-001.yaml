@@ -1,0 +1,33 @@
+# Stage D matched pilot (research/protocols/staged-validation.md).
+# Treatment drawn by seeded RNG, not chosen: machiavellian. Plus control and a second control
+# (control-vs-control noise floor). 10 founders each. Horizon fixed before submission from measured
+# throughput (default 14 days); runs in resumable wall-clock chunks on Kaggle.
+experiment:
+  id: pilot-d-001
+  description: "Stage D: machiavellian vs control vs control-b, 10 founders each"
+  seed: 20261209
+  societies:
+    - {treatment: machiavellian}
+    - {treatment: control}
+    - {treatment: control, label: control-b}
+  founders_per_society: 10
+  horizon_days: 14
+  cognition:
+    policy: llm
+    model:
+      provider: transformers
+      model_id: Qwen3-4B-Instruct-2507
+      extra: {variation: qwen3-4b-instruct-2507}
+      devices: [0, 1]
+      dtype: float16
+      batch_size: 8
+      max_batch_tokens: 36000
+      max_new_tokens: 350
+      temperature: 0.7
+      top_p: 0.9
+    education:
+      enabled: true
+      passages_per_founder: 6
+      synthesis: true
+      anonymize_names: false
+  engineering_test_data: false

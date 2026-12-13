@@ -1,0 +1,32 @@
+# V3 genuine-inference smoke test (engineering only): the full Chronicles cognition path — Codex tiers,
+# parsing and re-validation of every reply, Laya on conflict_response, shadow belief_stance — on a tiny world
+# (2 founders per society, 2 years, at most 30 external requests). Not a scientific run.
+run_id: v3-smoke-external-002
+profile: test
+seed: 20261211
+treatments: [stoic, buddhist, control, dharmic, confucian, machiavellian]
+founders_per_society: 2
+horizon_years: 2
+time_mode: adaptive
+checkpoint_every_years: 1
+frame_every_days: 30
+engineering_test_data: true
+cognition:
+  mode: external
+  provider: codex
+  tiers:
+    luna: {model: gpt-5.6-luna, reasoning_effort: low}
+    terra: {model: gpt-5.6-terra, reasoning_effort: low}
+    sol: {model: gpt-5.6-sol, reasoning_effort: medium}
+    astra: {model: gpt-5.6-sol, reasoning_effort: high}
+  external_budget: 30
+  education_passages: 4
+  contact_reserve_per_society: 1
+  laya_enabled: true
+  laya_categories: [conflict_response]
+  laya_shadow: true
+  laya_min_confidence_permille: 600
+  laya_temperature_permille: {conflict_response: 500, belief_stance: 500}
+world:
+  atlas:
+    contact_year: 1

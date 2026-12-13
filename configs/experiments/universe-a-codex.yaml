@@ -1,0 +1,33 @@
+# V2 six-civilization experiment, Universe A (research/protocols/v2-cli-cognition.md).
+# One provider and one model for every society; treatments are mapped to neutral ids by a seeded permutation.
+experiment:
+  id: universe-a-001
+  description: "V2 six civilizations, Universe A: Codex gpt-5.6-luna (low reasoning) for all societies"
+  universe: A
+  seed: 20261210
+  societies:
+    - {treatment: dharmic}
+    - {treatment: buddhist}
+    - {treatment: stoic}
+    - {treatment: confucian}
+    - {treatment: machiavellian}
+    - {treatment: control}
+  founders_per_society: 5
+  horizon_days: 7
+  engine:
+    max_decisions_per_day: 10
+    max_decision_rounds_per_tick: 2
+    max_plan_steps: 4
+  cognition:
+    policy: llm
+    model:
+      provider: codex
+      model_id: gpt-5.6-luna
+      reasoning_effort: low
+    routines: {enabled: true}
+    reflection_interval_days: 2
+    education:
+      enabled: true
+      passages_per_founder: 6
+      synthesis: true
+  engineering_test_data: false

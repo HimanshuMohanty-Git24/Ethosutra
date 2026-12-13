@@ -1,0 +1,27 @@
+# Byte-exact checkouts. Several files are hash-pinned (the corpus manifest checks passages.jsonl, the Season One
+# evidence pack has SHA256SUMS, run manifests record hashes) and the tree mixes LF and CRLF files, so Git must never
+# convert line endings on commit or checkout, on any platform or with any core.autocrlf setting.
+* -text
+
+# Binary content: no diffs, no merges.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.hdr binary
+*.woff binary
+*.woff2 binary
+*.sqlite binary
+*.bundle binary
+*.zip binary
+
+# Generated or vendored files: collapsed in GitHub diffs and excluded from language statistics.
+uv.lock linguist-generated=true
+**/package-lock.json linguist-generated=true
+src/ethosutra/live/static/** linguist-generated=true
+website/public/data/** linguist-generated=true
+corpora/processed/** linguist-generated=true
+research/season-one/evidence/** linguist-generated=true
+website/src/pages/lab/config-validator.generated.js linguist-generated=true

@@ -1,0 +1,17 @@
+{
+ "note": "Assets added by the Beyond the World and Voices exhibits. CC0 or public domain; credits are given even where not required.",
+ "assets": [
+  {
+   "id": "vishnu-anantasayana",
+   "kind": "artwork",
+   "title": "Anantasayan (Vishnu Reclining on Serpent Ananta)",
+   "author": "Shri Gobinda Chandra Roy; Cleveland Museum of Art, 2003.140",
+   "date": "1800s",
+   "source": "Wikimedia Commons (from the Cleveland Museum of Art open access collection)",
+   "url": "https://commons.wikimedia.org/wiki/File:Shri_Gobinda_Chandra_Roy_-_Anantasayan_(Vishnu_Reclining_on_Serpent_Ananta)_-_2003.140_-_Cleveland_Museum_of_Art.tif",
+   "license": "CC0 1.0 (Cleveland Museum of Art open access)",
+   "files": ["assets/meaning/vishnu-anantasayana.webp", "assets/meaning/vishnu-anantasayana-960.webp"],
+   "changes": "Downloaded as a 3840 px rendering of the TIFF, resized to 2000 px and 960 px and converted to WebP."
+  }
+ ]
+}

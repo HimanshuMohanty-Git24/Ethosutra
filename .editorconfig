@@ -1,0 +1,25 @@
+# https://editorconfig.org — matches the existing code style (ruff: 120 columns; Prettier-like 2 spaces for the web).
+# Line endings are deliberately not set: the tree mixes LF and CRLF files and several are hash-pinned (.gitattributes).
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 120
+
+[*.{ts,tsx,mts,mjs,js,json,css,html,yml,yaml,toml,cff}]
+indent_style = space
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[{corpora/**,research/season-one/**,website/public/data/**,uv.lock,**/package-lock.json}]
+# generated or hash-pinned: never reformat
+insert_final_newline = unset
+trim_trailing_whitespace = unset

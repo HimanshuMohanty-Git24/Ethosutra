@@ -1,0 +1,11 @@
+# V3 high-resolution reference: daily rebasing and threshold scans (CHRONOS reference mode). Its yearly
+# state hashes must equal those of the adaptive run with the same seed and inputs (v3-reference-adaptive).
+run_id: v3-reference
+profile: reference
+seed: 20261209
+founders_per_society: 20
+horizon_years: 10
+time_mode: reference
+checkpoint_every_years: 1
+engineering_test_data: true
+cognition: {mode: local_only, laya_enabled: false}

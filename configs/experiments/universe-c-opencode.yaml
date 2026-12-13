@@ -1,0 +1,33 @@
+# V2 six-civilization experiment, Universe C (research/protocols/v2-cli-cognition.md §2, §9).
+# Identical to Universe A (same seed, societies, founders, horizon, budgets, routines, education) except the
+# provider: OpenCode with a free model for every society. Launch only after smoke-opencode passes.
+experiment:
+  id: universe-c-001
+  description: "V2 six civilizations, Universe C: OpenCode deepseek-v4.1-flash-free for all societies"
+  universe: C
+  seed: 20261210
+  societies:
+    - {treatment: dharmic}
+    - {treatment: buddhist}
+    - {treatment: stoic}
+    - {treatment: confucian}
+    - {treatment: machiavellian}
+    - {treatment: control}
+  founders_per_society: 5
+  horizon_days: 7
+  engine:
+    max_decisions_per_day: 10
+    max_decision_rounds_per_tick: 2
+    max_plan_steps: 4
+  cognition:
+    policy: llm
+    model:
+      provider: opencode
+      model_id: opencode/deepseek-v4.1-flash-free
+    routines: {enabled: true}
+    reflection_interval_days: 2
+    education:
+      enabled: true
+      passages_per_founder: 6
+      synthesis: true
+  engineering_test_data: false

@@ -1,0 +1,36 @@
+# AI-driven neutral baseline (protocol research/protocols/v3-null-hybrid.md, pre-registered before launch).
+# The Chronicles experiment (v3-chronicles-002) with the neutral (control) curriculum in every region and the same
+# hybrid cognition: same seed, world, founders, rules, provider, models, reasoning effort, routing, budget and
+# Laya. It differs from v3-chronicles-002 only in run_id, profile, treatments and notes.
+run_id: v3-null-hybrid
+profile: "null"
+seed: 20261213
+treatments: [control, control, control, control, control, control]
+founders_per_society: 20
+horizon_years: 100
+time_mode: adaptive
+checkpoint_every_years: 1
+frame_every_days: 30
+cognition:
+  mode: external
+  provider: codex
+  tiers:
+    luna: {model: gpt-5.6-luna, reasoning_effort: low}
+    terra: {model: gpt-5.6-terra, reasoning_effort: low}
+    sol: {model: gpt-5.6-sol, reasoning_effort: medium}
+    astra: {model: gpt-5.6-sol, reasoning_effort: high}
+  external_budget: 600
+  education_passages: 4
+  contact_reserve_per_society: 10
+  laya_enabled: true
+  laya_categories: [conflict_response]
+  laya_shadow: true
+  laya_min_confidence_permille: 600
+  # temperatures selected by the evaluation's pre-specified refit (research/reports/laya-evaluation.json)
+  laya_temperature_permille: {conflict_response: 500, belief_stance: 500}
+world:
+  atlas:
+    contact_year: 60
+notes: >
+  Pre-registered AI-driven neutral baseline (research/protocols/v3-null-hybrid.md). Every region studies the
+  control curriculum; everything else is v3-chronicles-002's design. No contact introduction.

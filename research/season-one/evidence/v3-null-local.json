@@ -1,0 +1,7264 @@
+{
+ "run": "v3-null-local",
+ "treatments_by_region": {
+  "r1": "control",
+  "r2": "control",
+  "r3": "control",
+  "r4": "control",
+  "r5": "control",
+  "r6": "control"
+ },
+ "end_t": 36000,
+ "alive_at_end": 2276,
+ "populations": {
+  "by_year": {
+   "r1": [
+    {
+     "year": 1,
+     "population": 22,
+     "seq": 2905
+    },
+    {
+     "year": 2,
+     "population": 26,
+     "seq": 4305
+    },
+    {
+     "year": 3,
+     "population": 27,
+     "seq": 5573
+    },
+    {
+     "year": 4,
+     "population": 27,
+     "seq": 6821
+    },
+    {
+     "year": 5,
+     "population": 32,
+     "seq": 8107
+    },
+    {
+     "year": 6,
+     "population": 34,
+     "seq": 9561
+    },
+    {
+     "year": 7,
+     "population": 38,
+     "seq": 10852
+    },
+    {
+     "year": 8,
+     "population": 40,
+     "seq": 12137
+    },
+    {
+     "year": 9,
+     "population": 43,
+     "seq": 13449
+    },
+    {
+     "year": 10,
+     "population": 46,
+     "seq": 15005
+    },
+    {
+     "year": 11,
+     "population": 44,
+     "seq": 16369
+    },
+    {
+     "year": 12,
+     "population": 44,
+     "seq": 17776
+    },
+    {
+     "year": 13,
+     "population": 45,
+     "seq": 19208
+    },
+    {
+     "year": 14,
+     "population": 47,
+     "seq": 20640
+    },
+    {
+     "year": 15,
+     "population": 47,
+     "seq": 22070
+    },
+    {
+     "year": 16,
+     "population": 47,
+     "seq": 23490
+    },
+    {
+     "year": 17,
+     "population": 49,
+     "seq": 24901
+    },
+    {
+     "year": 18,
+     "population": 48,
+     "seq": 26482
+    },
+    {
+     "year": 19,
+     "population": 50,
+     "seq": 28191
+    },
+    {
+     "year": 20,
+     "population": 51,
+     "seq": 29923
+    },
+    {
+     "year": 21,
+     "population": 53,
+     "seq": 31852
+    },
+    {
+     "year": 22,
+     "population": 56,
+     "seq": 33633
+    },
+    {
+     "year": 23,
+     "population": 55,
+     "seq": 35935
+    },
+    {
+     "year": 24,
+     "population": 58,
+     "seq": 38096
+    },
+    {
+     "year": 25,
+     "population": 58,
+     "seq": 40443
+    },
+    {
+     "year": 26,
+     "population": 57,
+     "seq": 42689
+    },
+    {
+     "year": 27,
+     "population": 58,
+     "seq": 44861
+    },
+    {
+     "year": 28,
+     "population": 59,
+     "seq": 47226
+    },
+    {
+     "year": 29,
+     "population": 63,
+     "seq": 49576
+    },
+    {
+     "year": 30,
+     "population": 63,
+     "seq": 51799
+    },
+    {
+     "year": 31,
+     "population": 69,
+     "seq": 54092
+    },
+    {
+     "year": 32,
+     "population": 70,
+     "seq": 56465
+    },
+    {
+     "year": 33,
+     "population": 72,
+     "seq": 60136
+    },
+    {
+     "year": 34,
+     "population": 75,
+     "seq": 62917
+    },
+    {
+     "year": 35,
+     "population": 79,
+     "seq": 65484
+    },
+    {
+     "year": 36,
+     "population": 80,
+     "seq": 68272
+    },
+    {
+     "year": 37,
+     "population": 82,
+     "seq": 71475
+    },
+    {
+     "year": 38,
+     "population": 78,
+     "seq": 74647
+    },
+    {
+     "year": 39,
+     "population": 82,
+     "seq": 77924
+    },
+    {
+     "year": 40,
+     "population": 87,
+     "seq": 80775
+    },
+    {
+     "year": 41,
+     "population": 87,
+     "seq": 83953
+    },
+    {
+     "year": 42,
+     "population": 90,
+     "seq": 87347
+    },
+    {
+     "year": 43,
+     "population": 73,
+     "seq": 91088
+    },
+    {
+     "year": 44,
+     "population": 64,
+     "seq": 94420
+    },
+    {
+     "year": 45,
+     "population": 64,
+     "seq": 97699
+    },
+    {
+     "year": 46,
+     "population": 53,
+     "seq": 101291
+    },
+    {
+     "year": 47,
+     "population": 52,
+     "seq": 104294
+    },
+    {
+     "year": 48,
+     "population": 52,
+     "seq": 107147
+    },
+    {
+     "year": 49,
+     "population": 51,
+     "seq": 110237
+    },
+    {
+     "year": 50,
+     "population": 52,
+     "seq": 114536
+    },
+    {
+     "year": 51,
+     "population": 53,
+     "seq": 118128
+    },
+    {
+     "year": 52,
+     "population": 53,
+     "seq": 121480
+    },
+    {
+     "year": 53,
+     "population": 52,
+     "seq": 125044
+    },
+    {
+     "year": 54,
+     "population": 54,
+     "seq": 128266
+    },
+    {
+     "year": 55,
+     "population": 51,
+     "seq": 132097
+    },
+    {
+     "year": 56,
+     "population": 50,
+     "seq": 136096
+    },
+    {
+     "year": 57,
+     "population": 53,
+     "seq": 140199
+    },
+    {
+     "year": 58,
+     "population": 53,
+     "seq": 143923
+    },
+    {
+     "year": 59,
+     "population": 56,
+     "seq": 148718
+    },
+    {
+     "year": 60,
+     "population": 59,
+     "seq": 153065
+    },
+    {
+     "year": 61,
+     "population": 62,
+     "seq": 157150
+    },
+    {
+     "year": 62,
+     "population": 67,
+     "seq": 161711
+    },
+    {
+     "year": 63,
+     "population": 68,
+     "seq": 166570
+    },
+    {
+     "year": 64,
+     "population": 71,
+     "seq": 171170
+    },
+    {
+     "year": 65,
+     "population": 73,
+     "seq": 175879
+    },
+    {
+     "year": 66,
+     "population": 76,
+     "seq": 180938
+    },
+    {
+     "year": 67,
+     "population": 82,
+     "seq": 187432
+    },
+    {
+     "year": 68,
+     "population": 85,
+     "seq": 192917
+    },
+    {
+     "year": 69,
+     "population": 88,
+     "seq": 198467
+    },
+    {
+     "year": 70,
+     "population": 92,
+     "seq": 204030
+    },
+    {
+     "year": 71,
+     "population": 94,
+     "seq": 209019
+    },
+    {
+     "year": 72,
+     "population": 89,
+     "seq": 214986
+    },
+    {
+     "year": 73,
+     "population": 82,
+     "seq": 221922
+    },
+    {
+     "year": 74,
+     "population": 83,
+     "seq": 227241
+    },
+    {
+     "year": 75,
+     "population": 82,
+     "seq": 233568
+    },
+    {
+     "year": 76,
+     "population": 81,
+     "seq": 239731
+    },
+    {
+     "year": 77,
+     "population": 87,
+     "seq": 249105
+    },
+    {
+     "year": 78,
+     "population": 87,
+     "seq": 255894
+    },
+    {
+     "year": 79,
+     "population": 89,
+     "seq": 262324
+    },
+    {
+     "year": 80,
+     "population": 89,
+     "seq": 269979
+    },
+    {
+     "year": 81,
+     "population": 91,
+     "seq": 276594
+    },
+    {
+     "year": 82,
+     "population": 94,
+     "seq": 283453
+    },
+    {
+     "year": 83,
+     "population": 98,
+     "seq": 292334
+    },
+    {
+     "year": 84,
+     "population": 103,
+     "seq": 299947
+    },
+    {
+     "year": 85,
+     "population": 106,
+     "seq": 307685
+    },
+    {
+     "year": 86,
+     "population": 110,
+     "seq": 315306
+    },
+    {
+     "year": 87,
+     "population": 114,
+     "seq": 323222
+    },
+    {
+     "year": 88,
+     "population": 116,
+     "seq": 331557
+    },
+    {
+     "year": 89,
+     "population": 121,
+     "seq": 340007
+    },
+    {
+     "year": 90,
+     "population": 131,
+     "seq": 349336
+    },
+    {
+     "year": 91,
+     "population": 138,
+     "seq": 358581
+    },
+    {
+     "year": 92,
+     "population": 146,
+     "seq": 368278
+    },
+    {
+     "year": 93,
+     "population": 148,
+     "seq": 378809
+    },
+    {
+     "year": 94,
+     "population": 140,
+     "seq": 389784
+    },
+    {
+     "year": 95,
+     "population": 145,
+     "seq": 401119
+    },
+    {
+     "year": 96,
+     "population": 150,
+     "seq": 413315
+    },
+    {
+     "year": 97,
+     "population": 158,
+     "seq": 426246
+    },
+    {
+     "year": 98,
+     "population": 157,
+     "seq": 439269
+    },
+    {
+     "year": 99,
+     "population": 161,
+     "seq": 451930
+    }
+   ],
+   "r2": [
+    {
+     "year": 1,
+     "population": 20,
+     "seq": 2906
+    },
+    {
+     "year": 2,
+     "population": 24,
+     "seq": 4306
+    },
+    {
+     "year": 3,
+     "population": 24,
+     "seq": 5574
+    },
+    {
+     "year": 4,
+     "population": 23,
+     "seq": 6822
+    },
+    {
+     "year": 5,
+     "population": 29,
+     "seq": 8108
+    },
+    {
+     "year": 6,
+     "population": 29,
+     "seq": 9562
+    },
+    {
+     "year": 7,
+     "population": 32,
+     "seq": 10853
+    },
+    {
+     "year": 8,
+     "population": 32,
+     "seq": 12138
+    },
+    {
+     "year": 9,
+     "population": 34,
+     "seq": 13450
+    },
+    {
+     "year": 10,
+     "population": 33,
+     "seq": 15006
+    },
+    {
+     "year": 11,
+     "population": 35,
+     "seq": 16370
+    },
+    {
+     "year": 12,
+     "population": 37,
+     "seq": 17777
+    },
+    {
+     "year": 13,
+     "population": 39,
+     "seq": 19209
+    },
+    {
+     "year": 14,
+     "population": 41,
+     "seq": 20641
+    },
+    {
+     "year": 15,
+     "population": 41,
+     "seq": 22071
+    },
+    {
+     "year": 16,
+     "population": 39,
+     "seq": 23491
+    },
+    {
+     "year": 17,
+     "population": 41,
+     "seq": 24902
+    },
+    {
+     "year": 18,
+     "population": 41,
+     "seq": 26483
+    },
+    {
+     "year": 19,
+     "population": 43,
+     "seq": 28192
+    },
+    {
+     "year": 20,
+     "population": 45,
+     "seq": 29924
+    },
+    {
+     "year": 21,
+     "population": 45,
+     "seq": 31853
+    },
+    {
+     "year": 22,
+     "population": 47,
+     "seq": 33634
+    },
+    {
+     "year": 23,
+     "population": 46,
+     "seq": 35936
+    },
+    {
+     "year": 24,
+     "population": 48,
+     "seq": 38097
+    },
+    {
+     "year": 25,
+     "population": 51,
+     "seq": 40444
+    },
+    {
+     "year": 26,
+     "population": 56,
+     "seq": 42690
+    },
+    {
+     "year": 27,
+     "population": 57,
+     "seq": 44862
+    },
+    {
+     "year": 28,
+     "population": 63,
+     "seq": 47227
+    },
+    {
+     "year": 29,
+     "population": 64,
+     "seq": 49577
+    },
+    {
+     "year": 30,
+     "population": 65,
+     "seq": 51800
+    },
+    {
+     "year": 31,
+     "population": 65,
+     "seq": 54093
+    },
+    {
+     "year": 32,
+     "population": 67,
+     "seq": 56466
+    },
+    {
+     "year": 33,
+     "population": 68,
+     "seq": 60137
+    },
+    {
+     "year": 34,
+     "population": 71,
+     "seq": 62918
+    },
+    {
+     "year": 35,
+     "population": 74,
+     "seq": 65485
+    },
+    {
+     "year": 36,
+     "population": 80,
+     "seq": 68273
+    },
+    {
+     "year": 37,
+     "population": 78,
+     "seq": 71476
+    },
+    {
+     "year": 38,
+     "population": 80,
+     "seq": 74648
+    },
+    {
+     "year": 39,
+     "population": 85,
+     "seq": 77925
+    },
+    {
+     "year": 40,
+     "population": 87,
+     "seq": 80776
+    },
+    {
+     "year": 41,
+     "population": 90,
+     "seq": 83954
+    },
+    {
+     "year": 42,
+     "population": 91,
+     "seq": 87348
+    },
+    {
+     "year": 43,
+     "population": 97,
+     "seq": 91089
+    },
+    {
+     "year": 44,
+     "population": 99,
+     "seq": 94421
+    },
+    {
+     "year": 45,
+     "population": 102,
+     "seq": 97700
+    },
+    {
+     "year": 46,
+     "population": 105,
+     "seq": 101292
+    },
+    {
+     "year": 47,
+     "population": 110,
+     "seq": 104295
+    },
+    {
+     "year": 48,
+     "population": 115,
+     "seq": 107148
+    },
+    {
+     "year": 49,
+     "population": 118,
+     "seq": 110238
+    },
+    {
+     "year": 50,
+     "population": 121,
+     "seq": 114537
+    },
+    {
+     "year": 51,
+     "population": 131,
+     "seq": 118129
+    },
+    {
+     "year": 52,
+     "population": 135,
+     "seq": 121481
+    },
+    {
+     "year": 53,
+     "population": 135,
+     "seq": 125045
+    },
+    {
+     "year": 54,
+     "population": 139,
+     "seq": 128267
+    },
+    {
+     "year": 55,
+     "population": 145,
+     "seq": 132098
+    },
+    {
+     "year": 56,
+     "population": 153,
+     "seq": 136097
+    },
+    {
+     "year": 57,
+     "population": 161,
+     "seq": 140200
+    },
+    {
+     "year": 58,
+     "population": 164,
+     "seq": 143924
+    },
+    {
+     "year": 59,
+     "population": 169,
+     "seq": 148719
+    },
+    {
+     "year": 60,
+     "population": 177,
+     "seq": 153066
+    },
+    {
+     "year": 61,
+     "population": 183,
+     "seq": 157151
+    },
+    {
+     "year": 62,
+     "population": 196,
+     "seq": 161712
+    },
+    {
+     "year": 63,
+     "population": 199,
+     "seq": 166571
+    },
+    {
+     "year": 64,
+     "population": 217,
+     "seq": 171171
+    },
+    {
+     "year": 65,
+     "population": 224,
+     "seq": 175880
+    },
+    {
+     "year": 66,
+     "population": 233,
+     "seq": 180939
+    },
+    {
+     "year": 67,
+     "population": 237,
+     "seq": 187433
+    },
+    {
+     "year": 68,
+     "population": 247,
+     "seq": 192918
+    },
+    {
+     "year": 69,
+     "population": 255,
+     "seq": 198468
+    },
+    {
+     "year": 70,
+     "population": 267,
+     "seq": 204031
+    },
+    {
+     "year": 71,
+     "population": 275,
+     "seq": 209020
+    },
+    {
+     "year": 72,
+     "population": 283,
+     "seq": 214987
+    },
+    {
+     "year": 73,
+     "population": 294,
+     "seq": 221923
+    },
+    {
+     "year": 74,
+     "population": 311,
+     "seq": 227242
+    },
+    {
+     "year": 75,
+     "population": 324,
+     "seq": 233569
+    },
+    {
+     "year": 76,
+     "population": 329,
+     "seq": 239732
+    },
+    {
+     "year": 77,
+     "population": 343,
+     "seq": 249106
+    },
+    {
+     "year": 78,
+     "population": 352,
+     "seq": 255895
+    },
+    {
+     "year": 79,
+     "population": 361,
+     "seq": 262325
+    },
+    {
+     "year": 80,
+     "population": 366,
+     "seq": 269980
+    },
+    {
+     "year": 81,
+     "population": 383,
+     "seq": 276595
+    },
+    {
+     "year": 82,
+     "population": 392,
+     "seq": 283454
+    },
+    {
+     "year": 83,
+     "population": 403,
+     "seq": 292335
+    },
+    {
+     "year": 84,
+     "population": 419,
+     "seq": 299948
+    },
+    {
+     "year": 85,
+     "population": 437,
+     "seq": 307686
+    },
+    {
+     "year": 86,
+     "population": 449,
+     "seq": 315307
+    },
+    {
+     "year": 87,
+     "population": 463,
+     "seq": 323223
+    },
+    {
+     "year": 88,
+     "population": 478,
+     "seq": 331558
+    },
+    {
+     "year": 89,
+     "population": 498,
+     "seq": 340008
+    },
+    {
+     "year": 90,
+     "population": 512,
+     "seq": 349337
+    },
+    {
+     "year": 91,
+     "population": 527,
+     "seq": 358582
+    },
+    {
+     "year": 92,
+     "population": 542,
+     "seq": 368279
+    },
+    {
+     "year": 93,
+     "population": 563,
+     "seq": 378810
+    },
+    {
+     "year": 94,
+     "population": 587,
+     "seq": 389785
+    },
+    {
+     "year": 95,
+     "population": 607,
+     "seq": 401120
+    },
+    {
+     "year": 96,
+     "population": 623,
+     "seq": 413316
+    },
+    {
+     "year": 97,
+     "population": 642,
+     "seq": 426247
+    },
+    {
+     "year": 98,
+     "population": 661,
+     "seq": 439270
+    },
+    {
+     "year": 99,
+     "population": 691,
+     "seq": 451931
+    }
+   ],
+   "r3": [
+    {
+     "year": 1,
+     "population": 20,
+     "seq": 2907
+    },
+    {
+     "year": 2,
+     "population": 23,
+     "seq": 4307
+    },
+    {
+     "year": 3,
+     "population": 27,
+     "seq": 5575
+    },
+    {
+     "year": 4,
+     "population": 30,
+     "seq": 6823
+    },
+    {
+     "year": 5,
+     "population": 31,
+     "seq": 8109
+    },
+    {
+     "year": 6,
+     "population": 34,
+     "seq": 9563
+    },
+    {
+     "year": 7,
+     "population": 36,
+     "seq": 10854
+    },
+    {
+     "year": 8,
+     "population": 42,
+     "seq": 12139
+    },
+    {
+     "year": 9,
+     "population": 42,
+     "seq": 13451
+    },
+    {
+     "year": 10,
+     "population": 41,
+     "seq": 15007
+    },
+    {
+     "year": 11,
+     "population": 46,
+     "seq": 16371
+    },
+    {
+     "year": 12,
+     "population": 46,
+     "seq": 17778
+    },
+    {
+     "year": 13,
+     "population": 47,
+     "seq": 19210
+    },
+    {
+     "year": 14,
+     "population": 47,
+     "seq": 20642
+    },
+    {
+     "year": 15,
+     "population": 49,
+     "seq": 22072
+    },
+    {
+     "year": 16,
+     "population": 50,
+     "seq": 23492
+    },
+    {
+     "year": 17,
+     "population": 51,
+     "seq": 24903
+    },
+    {
+     "year": 18,
+     "population": 51,
+     "seq": 26484
+    },
+    {
+     "year": 19,
+     "population": 51,
+     "seq": 28193
+    },
+    {
+     "year": 20,
+     "population": 51,
+     "seq": 29925
+    },
+    {
+     "year": 21,
+     "population": 56,
+     "seq": 31854
+    },
+    {
+     "year": 22,
+     "population": 56,
+     "seq": 33635
+    },
+    {
+     "year": 23,
+     "population": 56,
+     "seq": 35937
+    },
+    {
+     "year": 24,
+     "population": 58,
+     "seq": 38098
+    },
+    {
+     "year": 25,
+     "population": 62,
+     "seq": 40445
+    },
+    {
+     "year": 26,
+     "population": 62,
+     "seq": 42691
+    },
+    {
+     "year": 27,
+     "population": 65,
+     "seq": 44863
+    },
+    {
+     "year": 28,
+     "population": 70,
+     "seq": 47228
+    },
+    {
+     "year": 29,
+     "population": 73,
+     "seq": 49578
+    },
+    {
+     "year": 30,
+     "population": 77,
+     "seq": 51801
+    },
+    {
+     "year": 31,
+     "population": 78,
+     "seq": 54094
+    },
+    {
+     "year": 32,
+     "population": 80,
+     "seq": 56467
+    },
+    {
+     "year": 33,
+     "population": 84,
+     "seq": 60138
+    },
+    {
+     "year": 34,
+     "population": 87,
+     "seq": 62919
+    },
+    {
+     "year": 35,
+     "population": 89,
+     "seq": 65486
+    },
+    {
+     "year": 36,
+     "population": 94,
+     "seq": 68274
+    },
+    {
+     "year": 37,
+     "population": 93,
+     "seq": 71477
+    },
+    {
+     "year": 38,
+     "population": 95,
+     "seq": 74649
+    },
+    {
+     "year": 39,
+     "population": 95,
+     "seq": 77926
+    },
+    {
+     "year": 40,
+     "population": 97,
+     "seq": 80777
+    },
+    {
+     "year": 41,
+     "population": 100,
+     "seq": 83955
+    },
+    {
+     "year": 42,
+     "population": 104,
+     "seq": 87349
+    },
+    {
+     "year": 43,
+     "population": 105,
+     "seq": 91090
+    },
+    {
+     "year": 44,
+     "population": 105,
+     "seq": 94422
+    },
+    {
+     "year": 45,
+     "population": 106,
+     "seq": 97701
+    },
+    {
+     "year": 46,
+     "population": 106,
+     "seq": 101293
+    },
+    {
+     "year": 47,
+     "population": 112,
+     "seq": 104296
+    },
+    {
+     "year": 48,
+     "population": 116,
+     "seq": 107149
+    },
+    {
+     "year": 49,
+     "population": 119,
+     "seq": 110239
+    },
+    {
+     "year": 50,
+     "population": 120,
+     "seq": 114538
+    },
+    {
+     "year": 51,
+     "population": 119,
+     "seq": 118130
+    },
+    {
+     "year": 52,
+     "population": 123,
+     "seq": 121482
+    },
+    {
+     "year": 53,
+     "population": 126,
+     "seq": 125046
+    },
+    {
+     "year": 54,
+     "population": 132,
+     "seq": 128268
+    },
+    {
+     "year": 55,
+     "population": 137,
+     "seq": 132099
+    },
+    {
+     "year": 56,
+     "population": 136,
+     "seq": 136098
+    },
+    {
+     "year": 57,
+     "population": 141,
+     "seq": 140201
+    },
+    {
+     "year": 58,
+     "population": 149,
+     "seq": 143925
+    },
+    {
+     "year": 59,
+     "population": 156,
+     "seq": 148720
+    },
+    {
+     "year": 60,
+     "population": 161,
+     "seq": 153067
+    },
+    {
+     "year": 61,
+     "population": 167,
+     "seq": 157152
+    },
+    {
+     "year": 62,
+     "population": 172,
+     "seq": 161713
+    },
+    {
+     "year": 63,
+     "population": 171,
+     "seq": 166572
+    },
+    {
+     "year": 64,
+     "population": 176,
+     "seq": 171172
+    },
+    {
+     "year": 65,
+     "population": 180,
+     "seq": 175881
+    },
+    {
+     "year": 66,
+     "population": 183,
+     "seq": 180940
+    },
+    {
+     "year": 67,
+     "population": 175,
+     "seq": 187434
+    },
+    {
+     "year": 68,
+     "population": 178,
+     "seq": 192919
+    },
+    {
+     "year": 69,
+     "population": 183,
+     "seq": 198469
+    },
+    {
+     "year": 70,
+     "population": 190,
+     "seq": 204032
+    },
+    {
+     "year": 71,
+     "population": 196,
+     "seq": 209021
+    },
+    {
+     "year": 72,
+     "population": 194,
+     "seq": 214988
+    },
+    {
+     "year": 73,
+     "population": 201,
+     "seq": 221924
+    },
+    {
+     "year": 74,
+     "population": 213,
+     "seq": 227243
+    },
+    {
+     "year": 75,
+     "population": 221,
+     "seq": 233570
+    },
+    {
+     "year": 76,
+     "population": 230,
+     "seq": 239733
+    },
+    {
+     "year": 77,
+     "population": 198,
+     "seq": 249107
+    },
+    {
+     "year": 78,
+     "population": 201,
+     "seq": 255896
+    },
+    {
+     "year": 79,
+     "population": 204,
+     "seq": 262326
+    },
+    {
+     "year": 80,
+     "population": 196,
+     "seq": 269981
+    },
+    {
+     "year": 81,
+     "population": 197,
+     "seq": 276596
+    },
+    {
+     "year": 82,
+     "population": 197,
+     "seq": 283455
+    },
+    {
+     "year": 83,
+     "population": 189,
+     "seq": 292336
+    },
+    {
+     "year": 84,
+     "population": 194,
+     "seq": 299949
+    },
+    {
+     "year": 85,
+     "population": 193,
+     "seq": 307687
+    },
+    {
+     "year": 86,
+     "population": 195,
+     "seq": 315308
+    },
+    {
+     "year": 87,
+     "population": 198,
+     "seq": 323224
+    },
+    {
+     "year": 88,
+     "population": 196,
+     "seq": 331559
+    },
+    {
+     "year": 89,
+     "population": 201,
+     "seq": 340009
+    },
+    {
+     "year": 90,
+     "population": 201,
+     "seq": 349338
+    },
+    {
+     "year": 91,
+     "population": 208,
+     "seq": 358583
+    },
+    {
+     "year": 92,
+     "population": 211,
+     "seq": 368280
+    },
+    {
+     "year": 93,
+     "population": 222,
+     "seq": 378811
+    },
+    {
+     "year": 94,
+     "population": 230,
+     "seq": 389786
+    },
+    {
+     "year": 95,
+     "population": 243,
+     "seq": 401121
+    },
+    {
+     "year": 96,
+     "population": 246,
+     "seq": 413317
+    },
+    {
+     "year": 97,
+     "population": 253,
+     "seq": 426248
+    },
+    {
+     "year": 98,
+     "population": 250,
+     "seq": 439271
+    },
+    {
+     "year": 99,
+     "population": 245,
+     "seq": 451932
+    }
+   ],
+   "r4": [
+    {
+     "year": 1,
+     "population": 20,
+     "seq": 2908
+    },
+    {
+     "year": 2,
+     "population": 23,
+     "seq": 4308
+    },
+    {
+     "year": 3,
+     "population": 25,
+     "seq": 5576
+    },
+    {
+     "year": 4,
+     "population": 28,
+     "seq": 6824
+    },
+    {
+     "year": 5,
+     "population": 31,
+     "seq": 8110
+    },
+    {
+     "year": 6,
+     "population": 30,
+     "seq": 9564
+    },
+    {
+     "year": 7,
+     "population": 33,
+     "seq": 10855
+    },
+    {
+     "year": 8,
+     "population": 33,
+     "seq": 12140
+    },
+    {
+     "year": 9,
+     "population": 38,
+     "seq": 13452
+    },
+    {
+     "year": 10,
+     "population": 37,
+     "seq": 15008
+    },
+    {
+     "year": 11,
+     "population": 38,
+     "seq": 16372
+    },
+    {
+     "year": 12,
+     "population": 40,
+     "seq": 17779
+    },
+    {
+     "year": 13,
+     "population": 40,
+     "seq": 19211
+    },
+    {
+     "year": 14,
+     "population": 40,
+     "seq": 20643
+    },
+    {
+     "year": 15,
+     "population": 42,
+     "seq": 22073
+    },
+    {
+     "year": 16,
+     "population": 41,
+     "seq": 23493
+    },
+    {
+     "year": 17,
+     "population": 44,
+     "seq": 24904
+    },
+    {
+     "year": 18,
+     "population": 44,
+     "seq": 26485
+    },
+    {
+     "year": 19,
+     "population": 45,
+     "seq": 28194
+    },
+    {
+     "year": 20,
+     "population": 47,
+     "seq": 29926
+    },
+    {
+     "year": 21,
+     "population": 48,
+     "seq": 31855
+    },
+    {
+     "year": 22,
+     "population": 50,
+     "seq": 33636
+    },
+    {
+     "year": 23,
+     "population": 52,
+     "seq": 35938
+    },
+    {
+     "year": 24,
+     "population": 51,
+     "seq": 38099
+    },
+    {
+     "year": 25,
+     "population": 52,
+     "seq": 40446
+    },
+    {
+     "year": 26,
+     "population": 55,
+     "seq": 42692
+    },
+    {
+     "year": 27,
+     "population": 58,
+     "seq": 44864
+    },
+    {
+     "year": 28,
+     "population": 61,
+     "seq": 47229
+    },
+    {
+     "year": 29,
+     "population": 64,
+     "seq": 49579
+    },
+    {
+     "year": 30,
+     "population": 67,
+     "seq": 51802
+    },
+    {
+     "year": 31,
+     "population": 68,
+     "seq": 54095
+    },
+    {
+     "year": 32,
+     "population": 74,
+     "seq": 56468
+    },
+    {
+     "year": 33,
+     "population": 69,
+     "seq": 60139
+    },
+    {
+     "year": 34,
+     "population": 71,
+     "seq": 62920
+    },
+    {
+     "year": 35,
+     "population": 71,
+     "seq": 65487
+    },
+    {
+     "year": 36,
+     "population": 75,
+     "seq": 68275
+    },
+    {
+     "year": 37,
+     "population": 78,
+     "seq": 71478
+    },
+    {
+     "year": 38,
+     "population": 79,
+     "seq": 74650
+    },
+    {
+     "year": 39,
+     "population": 75,
+     "seq": 77927
+    },
+    {
+     "year": 40,
+     "population": 75,
+     "seq": 80778
+    },
+    {
+     "year": 41,
+     "population": 70,
+     "seq": 83956
+    },
+    {
+     "year": 42,
+     "population": 72,
+     "seq": 87350
+    },
+    {
+     "year": 43,
+     "population": 75,
+     "seq": 91091
+    },
+    {
+     "year": 44,
+     "population": 76,
+     "seq": 94423
+    },
+    {
+     "year": 45,
+     "population": 80,
+     "seq": 97702
+    },
+    {
+     "year": 46,
+     "population": 84,
+     "seq": 101294
+    },
+    {
+     "year": 47,
+     "population": 88,
+     "seq": 104297
+    },
+    {
+     "year": 48,
+     "population": 91,
+     "seq": 107150
+    },
+    {
+     "year": 49,
+     "population": 96,
+     "seq": 110240
+    },
+    {
+     "year": 50,
+     "population": 97,
+     "seq": 114539
+    },
+    {
+     "year": 51,
+     "population": 104,
+     "seq": 118131
+    },
+    {
+     "year": 52,
+     "population": 106,
+     "seq": 121483
+    },
+    {
+     "year": 53,
+     "population": 112,
+     "seq": 125047
+    },
+    {
+     "year": 54,
+     "population": 116,
+     "seq": 128269
+    },
+    {
+     "year": 55,
+     "population": 118,
+     "seq": 132100
+    },
+    {
+     "year": 56,
+     "population": 125,
+     "seq": 136099
+    },
+    {
+     "year": 57,
+     "population": 122,
+     "seq": 140202
+    },
+    {
+     "year": 58,
+     "population": 131,
+     "seq": 143926
+    },
+    {
+     "year": 59,
+     "population": 130,
+     "seq": 148721
+    },
+    {
+     "year": 60,
+     "population": 136,
+     "seq": 153068
+    },
+    {
+     "year": 61,
+     "population": 139,
+     "seq": 157153
+    },
+    {
+     "year": 62,
+     "population": 140,
+     "seq": 161714
+    },
+    {
+     "year": 63,
+     "population": 144,
+     "seq": 166573
+    },
+    {
+     "year": 64,
+     "population": 150,
+     "seq": 171173
+    },
+    {
+     "year": 65,
+     "population": 152,
+     "seq": 175882
+    },
+    {
+     "year": 66,
+     "population": 154,
+     "seq": 180941
+    },
+    {
+     "year": 67,
+     "population": 161,
+     "seq": 187435
+    },
+    {
+     "year": 68,
+     "population": 167,
+     "seq": 192920
+    },
+    {
+     "year": 69,
+     "population": 162,
+     "seq": 198470
+    },
+    {
+     "year": 70,
+     "population": 170,
+     "seq": 204033
+    },
+    {
+     "year": 71,
+     "population": 170,
+     "seq": 209022
+    },
+    {
+     "year": 72,
+     "population": 177,
+     "seq": 214989
+    },
+    {
+     "year": 73,
+     "population": 184,
+     "seq": 221925
+    },
+    {
+     "year": 74,
+     "population": 190,
+     "seq": 227244
+    },
+    {
+     "year": 75,
+     "population": 200,
+     "seq": 233571
+    },
+    {
+     "year": 76,
+     "population": 206,
+     "seq": 239734
+    },
+    {
+     "year": 77,
+     "population": 214,
+     "seq": 249108
+    },
+    {
+     "year": 78,
+     "population": 219,
+     "seq": 255897
+    },
+    {
+     "year": 79,
+     "population": 230,
+     "seq": 262327
+    },
+    {
+     "year": 80,
+     "population": 243,
+     "seq": 269982
+    },
+    {
+     "year": 81,
+     "population": 247,
+     "seq": 276597
+    },
+    {
+     "year": 82,
+     "population": 252,
+     "seq": 283456
+    },
+    {
+     "year": 83,
+     "population": 260,
+     "seq": 292337
+    },
+    {
+     "year": 84,
+     "population": 271,
+     "seq": 299950
+    },
+    {
+     "year": 85,
+     "population": 280,
+     "seq": 307688
+    },
+    {
+     "year": 86,
+     "population": 287,
+     "seq": 315309
+    },
+    {
+     "year": 87,
+     "population": 298,
+     "seq": 323225
+    },
+    {
+     "year": 88,
+     "population": 307,
+     "seq": 331560
+    },
+    {
+     "year": 89,
+     "population": 322,
+     "seq": 340010
+    },
+    {
+     "year": 90,
+     "population": 329,
+     "seq": 349339
+    },
+    {
+     "year": 91,
+     "population": 343,
+     "seq": 358584
+    },
+    {
+     "year": 92,
+     "population": 356,
+     "seq": 368281
+    },
+    {
+     "year": 93,
+     "population": 365,
+     "seq": 378812
+    },
+    {
+     "year": 94,
+     "population": 378,
+     "seq": 389787
+    },
+    {
+     "year": 95,
+     "population": 392,
+     "seq": 401122
+    },
+    {
+     "year": 96,
+     "population": 403,
+     "seq": 413318
+    },
+    {
+     "year": 97,
+     "population": 407,
+     "seq": 426249
+    },
+    {
+     "year": 98,
+     "population": 431,
+     "seq": 439272
+    },
+    {
+     "year": 99,
+     "population": 439,
+     "seq": 451933
+    }
+   ],
+   "r5": [
+    {
+     "year": 1,
+     "population": 19,
+     "seq": 2909
+    },
+    {
+     "year": 2,
+     "population": 24,
+     "seq": 4309
+    },
+    {
+     "year": 3,
+     "population": 27,
+     "seq": 5577
+    },
+    {
+     "year": 4,
+     "population": 30,
+     "seq": 6825
+    },
+    {
+     "year": 5,
+     "population": 30,
+     "seq": 8111
+    },
+    {
+     "year": 6,
+     "population": 33,
+     "seq": 9565
+    },
+    {
+     "year": 7,
+     "population": 36,
+     "seq": 10856
+    },
+    {
+     "year": 8,
+     "population": 35,
+     "seq": 12141
+    },
+    {
+     "year": 9,
+     "population": 36,
+     "seq": 13453
+    },
+    {
+     "year": 10,
+     "population": 36,
+     "seq": 15009
+    },
+    {
+     "year": 11,
+     "population": 39,
+     "seq": 16373
+    },
+    {
+     "year": 12,
+     "population": 40,
+     "seq": 17780
+    },
+    {
+     "year": 13,
+     "population": 40,
+     "seq": 19212
+    },
+    {
+     "year": 14,
+     "population": 40,
+     "seq": 20644
+    },
+    {
+     "year": 15,
+     "population": 41,
+     "seq": 22074
+    },
+    {
+     "year": 16,
+     "population": 42,
+     "seq": 23494
+    },
+    {
+     "year": 17,
+     "population": 43,
+     "seq": 24905
+    },
+    {
+     "year": 18,
+     "population": 43,
+     "seq": 26486
+    },
+    {
+     "year": 19,
+     "population": 43,
+     "seq": 28195
+    },
+    {
+     "year": 20,
+     "population": 43,
+     "seq": 29927
+    },
+    {
+     "year": 21,
+     "population": 44,
+     "seq": 31856
+    },
+    {
+     "year": 22,
+     "population": 42,
+     "seq": 33637
+    },
+    {
+     "year": 23,
+     "population": 39,
+     "seq": 35939
+    },
+    {
+     "year": 24,
+     "population": 41,
+     "seq": 38100
+    },
+    {
+     "year": 25,
+     "population": 42,
+     "seq": 40447
+    },
+    {
+     "year": 26,
+     "population": 44,
+     "seq": 42693
+    },
+    {
+     "year": 27,
+     "population": 44,
+     "seq": 44865
+    },
+    {
+     "year": 28,
+     "population": 46,
+     "seq": 47230
+    },
+    {
+     "year": 29,
+     "population": 48,
+     "seq": 49580
+    },
+    {
+     "year": 30,
+     "population": 49,
+     "seq": 51803
+    },
+    {
+     "year": 31,
+     "population": 53,
+     "seq": 54096
+    },
+    {
+     "year": 32,
+     "population": 57,
+     "seq": 56469
+    },
+    {
+     "year": 33,
+     "population": 56,
+     "seq": 60140
+    },
+    {
+     "year": 34,
+     "population": 57,
+     "seq": 62921
+    },
+    {
+     "year": 35,
+     "population": 54,
+     "seq": 65488
+    },
+    {
+     "year": 36,
+     "population": 58,
+     "seq": 68276
+    },
+    {
+     "year": 37,
+     "population": 52,
+     "seq": 71479
+    },
+    {
+     "year": 38,
+     "population": 48,
+     "seq": 74651
+    },
+    {
+     "year": 39,
+     "population": 50,
+     "seq": 77928
+    },
+    {
+     "year": 40,
+     "population": 51,
+     "seq": 80779
+    },
+    {
+     "year": 41,
+     "population": 54,
+     "seq": 83957
+    },
+    {
+     "year": 42,
+     "population": 56,
+     "seq": 87351
+    },
+    {
+     "year": 43,
+     "population": 56,
+     "seq": 91092
+    },
+    {
+     "year": 44,
+     "population": 57,
+     "seq": 94424
+    },
+    {
+     "year": 45,
+     "population": 57,
+     "seq": 97703
+    },
+    {
+     "year": 46,
+     "population": 55,
+     "seq": 101295
+    },
+    {
+     "year": 47,
+     "population": 55,
+     "seq": 104298
+    },
+    {
+     "year": 48,
+     "population": 58,
+     "seq": 107151
+    },
+    {
+     "year": 49,
+     "population": 60,
+     "seq": 110241
+    },
+    {
+     "year": 50,
+     "population": 62,
+     "seq": 114540
+    },
+    {
+     "year": 51,
+     "population": 62,
+     "seq": 118132
+    },
+    {
+     "year": 52,
+     "population": 61,
+     "seq": 121484
+    },
+    {
+     "year": 53,
+     "population": 66,
+     "seq": 125048
+    },
+    {
+     "year": 54,
+     "population": 68,
+     "seq": 128270
+    },
+    {
+     "year": 55,
+     "population": 67,
+     "seq": 132101
+    },
+    {
+     "year": 56,
+     "population": 69,
+     "seq": 136100
+    },
+    {
+     "year": 57,
+     "population": 73,
+     "seq": 140203
+    },
+    {
+     "year": 58,
+     "population": 75,
+     "seq": 143927
+    },
+    {
+     "year": 59,
+     "population": 74,
+     "seq": 148722
+    },
+    {
+     "year": 60,
+     "population": 80,
+     "seq": 153069
+    },
+    {
+     "year": 61,
+     "population": 78,
+     "seq": 157154
+    },
+    {
+     "year": 62,
+     "population": 82,
+     "seq": 161715
+    },
+    {
+     "year": 63,
+     "population": 84,
+     "seq": 166574
+    },
+    {
+     "year": 64,
+     "population": 89,
+     "seq": 171174
+    },
+    {
+     "year": 65,
+     "population": 86,
+     "seq": 175883
+    },
+    {
+     "year": 66,
+     "population": 85,
+     "seq": 180942
+    },
+    {
+     "year": 67,
+     "population": 89,
+     "seq": 187436
+    },
+    {
+     "year": 68,
+     "population": 89,
+     "seq": 192921
+    },
+    {
+     "year": 69,
+     "population": 96,
+     "seq": 198471
+    },
+    {
+     "year": 70,
+     "population": 95,
+     "seq": 204034
+    },
+    {
+     "year": 71,
+     "population": 98,
+     "seq": 209023
+    },
+    {
+     "year": 72,
+     "population": 99,
+     "seq": 214990
+    },
+    {
+     "year": 73,
+     "population": 100,
+     "seq": 221926
+    },
+    {
+     "year": 74,
+     "population": 105,
+     "seq": 227245
+    },
+    {
+     "year": 75,
+     "population": 107,
+     "seq": 233572
+    },
+    {
+     "year": 76,
+     "population": 112,
+     "seq": 239735
+    },
+    {
+     "year": 77,
+     "population": 115,
+     "seq": 249109
+    },
+    {
+     "year": 78,
+     "population": 122,
+     "seq": 255898
+    },
+    {
+     "year": 79,
+     "population": 123,
+     "seq": 262328
+    },
+    {
+     "year": 80,
+     "population": 129,
+     "seq": 269983
+    },
+    {
+     "year": 81,
+     "population": 132,
+     "seq": 276598
+    },
+    {
+     "year": 82,
+     "population": 139,
+     "seq": 283457
+    },
+    {
+     "year": 83,
+     "population": 140,
+     "seq": 292338
+    },
+    {
+     "year": 84,
+     "population": 146,
+     "seq": 299951
+    },
+    {
+     "year": 85,
+     "population": 151,
+     "seq": 307689
+    },
+    {
+     "year": 86,
+     "population": 158,
+     "seq": 315310
+    },
+    {
+     "year": 87,
+     "population": 162,
+     "seq": 323226
+    },
+    {
+     "year": 88,
+     "population": 167,
+     "seq": 331561
+    },
+    {
+     "year": 89,
+     "population": 171,
+     "seq": 340011
+    },
+    {
+     "year": 90,
+     "population": 177,
+     "seq": 349340
+    },
+    {
+     "year": 91,
+     "population": 186,
+     "seq": 358585
+    },
+    {
+     "year": 92,
+     "population": 195,
+     "seq": 368282
+    },
+    {
+     "year": 93,
+     "population": 203,
+     "seq": 378813
+    },
+    {
+     "year": 94,
+     "population": 207,
+     "seq": 389788
+    },
+    {
+     "year": 95,
+     "population": 220,
+     "seq": 401123
+    },
+    {
+     "year": 96,
+     "population": 222,
+     "seq": 413319
+    },
+    {
+     "year": 97,
+     "population": 220,
+     "seq": 426250
+    },
+    {
+     "year": 98,
+     "population": 230,
+     "seq": 439273
+    },
+    {
+     "year": 99,
+     "population": 237,
+     "seq": 451934
+    }
+   ],
+   "r6": [
+    {
+     "year": 1,
+     "population": 20,
+     "seq": 2910
+    },
+    {
+     "year": 2,
+     "population": 24,
+     "seq": 4310
+    },
+    {
+     "year": 3,
+     "population": 24,
+     "seq": 5578
+    },
+    {
+     "year": 4,
+     "population": 28,
+     "seq": 6826
+    },
+    {
+     "year": 5,
+     "population": 29,
+     "seq": 8112
+    },
+    {
+     "year": 6,
+     "population": 35,
+     "seq": 9566
+    },
+    {
+     "year": 7,
+     "population": 31,
+     "seq": 10857
+    },
+    {
+     "year": 8,
+     "population": 32,
+     "seq": 12142
+    },
+    {
+     "year": 9,
+     "population": 34,
+     "seq": 13454
+    },
+    {
+     "year": 10,
+     "population": 36,
+     "seq": 15010
+    },
+    {
+     "year": 11,
+     "population": 38,
+     "seq": 16374
+    },
+    {
+     "year": 12,
+     "population": 38,
+     "seq": 17781
+    },
+    {
+     "year": 13,
+     "population": 38,
+     "seq": 19213
+    },
+    {
+     "year": 14,
+     "population": 40,
+     "seq": 20645
+    },
+    {
+     "year": 15,
+     "population": 40,
+     "seq": 22075
+    },
+    {
+     "year": 16,
+     "population": 41,
+     "seq": 23495
+    },
+    {
+     "year": 17,
+     "population": 42,
+     "seq": 24906
+    },
+    {
+     "year": 18,
+     "population": 42,
+     "seq": 26487
+    },
+    {
+     "year": 19,
+     "population": 44,
+     "seq": 28196
+    },
+    {
+     "year": 20,
+     "population": 43,
+     "seq": 29928
+    },
+    {
+     "year": 21,
+     "population": 45,
+     "seq": 31857
+    },
+    {
+     "year": 22,
+     "population": 45,
+     "seq": 33638
+    },
+    {
+     "year": 23,
+     "population": 44,
+     "seq": 35940
+    },
+    {
+     "year": 24,
+     "population": 44,
+     "seq": 38101
+    },
+    {
+     "year": 25,
+     "population": 44,
+     "seq": 40448
+    },
+    {
+     "year": 26,
+     "population": 44,
+     "seq": 42694
+    },
+    {
+     "year": 27,
+     "population": 45,
+     "seq": 44866
+    },
+    {
+     "year": 28,
+     "population": 45,
+     "seq": 47231
+    },
+    {
+     "year": 29,
+     "population": 48,
+     "seq": 49581
+    },
+    {
+     "year": 30,
+     "population": 48,
+     "seq": 51804
+    },
+    {
+     "year": 31,
+     "population": 50,
+     "seq": 54097
+    },
+    {
+     "year": 32,
+     "population": 53,
+     "seq": 56470
+    },
+    {
+     "year": 33,
+     "population": 55,
+     "seq": 60141
+    },
+    {
+     "year": 34,
+     "population": 57,
+     "seq": 62922
+    },
+    {
+     "year": 35,
+     "population": 62,
+     "seq": 65489
+    },
+    {
+     "year": 36,
+     "population": 64,
+     "seq": 68277
+    },
+    {
+     "year": 37,
+     "population": 66,
+     "seq": 71480
+    },
+    {
+     "year": 38,
+     "population": 68,
+     "seq": 74652
+    },
+    {
+     "year": 39,
+     "population": 71,
+     "seq": 77929
+    },
+    {
+     "year": 40,
+     "population": 73,
+     "seq": 80780
+    },
+    {
+     "year": 41,
+     "population": 78,
+     "seq": 83958
+    },
+    {
+     "year": 42,
+     "population": 77,
+     "seq": 87352
+    },
+    {
+     "year": 43,
+     "population": 79,
+     "seq": 91093
+    },
+    {
+     "year": 44,
+     "population": 82,
+     "seq": 94425
+    },
+    {
+     "year": 45,
+     "population": 84,
+     "seq": 97704
+    },
+    {
+     "year": 46,
+     "population": 85,
+     "seq": 101296
+    },
+    {
+     "year": 47,
+     "population": 91,
+     "seq": 104299
+    },
+    {
+     "year": 48,
+     "population": 95,
+     "seq": 107152
+    },
+    {
+     "year": 49,
+     "population": 95,
+     "seq": 110242
+    },
+    {
+     "year": 50,
+     "population": 91,
+     "seq": 114541
+    },
+    {
+     "year": 51,
+     "population": 90,
+     "seq": 118133
+    },
+    {
+     "year": 52,
+     "population": 94,
+     "seq": 121485
+    },
+    {
+     "year": 53,
+     "population": 97,
+     "seq": 125049
+    },
+    {
+     "year": 54,
+     "population": 99,
+     "seq": 128271
+    },
+    {
+     "year": 55,
+     "population": 97,
+     "seq": 132102
+    },
+    {
+     "year": 56,
+     "population": 100,
+     "seq": 136101
+    },
+    {
+     "year": 57,
+     "population": 102,
+     "seq": 140204
+    },
+    {
+     "year": 58,
+     "population": 106,
+     "seq": 143928
+    },
+    {
+     "year": 59,
+     "population": 104,
+     "seq": 148723
+    },
+    {
+     "year": 60,
+     "population": 106,
+     "seq": 153070
+    },
+    {
+     "year": 61,
+     "population": 114,
+     "seq": 157155
+    },
+    {
+     "year": 62,
+     "population": 120,
+     "seq": 161716
+    },
+    {
+     "year": 63,
+     "population": 126,
+     "seq": 166575
+    },
+    {
+     "year": 64,
+     "population": 132,
+     "seq": 171175
+    },
+    {
+     "year": 65,
+     "population": 134,
+     "seq": 175884
+    },
+    {
+     "year": 66,
+     "population": 143,
+     "seq": 180943
+    },
+    {
+     "year": 67,
+     "population": 144,
+     "seq": 187437
+    },
+    {
+     "year": 68,
+     "population": 148,
+     "seq": 192922
+    },
+    {
+     "year": 69,
+     "population": 158,
+     "seq": 198472
+    },
+    {
+     "year": 70,
+     "population": 162,
+     "seq": 204035
+    },
+    {
+     "year": 71,
+     "population": 171,
+     "seq": 209024
+    },
+    {
+     "year": 72,
+     "population": 174,
+     "seq": 214991
+    },
+    {
+     "year": 73,
+     "population": 181,
+     "seq": 221927
+    },
+    {
+     "year": 74,
+     "population": 189,
+     "seq": 227246
+    },
+    {
+     "year": 75,
+     "population": 196,
+     "seq": 233573
+    },
+    {
+     "year": 76,
+     "population": 207,
+     "seq": 239736
+    },
+    {
+     "year": 77,
+     "population": 209,
+     "seq": 249110
+    },
+    {
+     "year": 78,
+     "population": 219,
+     "seq": 255899
+    },
+    {
+     "year": 79,
+     "population": 230,
+     "seq": 262329
+    },
+    {
+     "year": 80,
+     "population": 243,
+     "seq": 269984
+    },
+    {
+     "year": 81,
+     "population": 248,
+     "seq": 276599
+    },
+    {
+     "year": 82,
+     "population": 259,
+     "seq": 283458
+    },
+    {
+     "year": 83,
+     "population": 260,
+     "seq": 292339
+    },
+    {
+     "year": 84,
+     "population": 268,
+     "seq": 299952
+    },
+    {
+     "year": 85,
+     "population": 272,
+     "seq": 307690
+    },
+    {
+     "year": 86,
+     "population": 284,
+     "seq": 315311
+    },
+    {
+     "year": 87,
+     "population": 302,
+     "seq": 323227
+    },
+    {
+     "year": 88,
+     "population": 312,
+     "seq": 331562
+    },
+    {
+     "year": 89,
+     "population": 324,
+     "seq": 340012
+    },
+    {
+     "year": 90,
+     "population": 333,
+     "seq": 349341
+    },
+    {
+     "year": 91,
+     "population": 351,
+     "seq": 358586
+    },
+    {
+     "year": 92,
+     "population": 361,
+     "seq": 368283
+    },
+    {
+     "year": 93,
+     "population": 378,
+     "seq": 378814
+    },
+    {
+     "year": 94,
+     "population": 395,
+     "seq": 389789
+    },
+    {
+     "year": 95,
+     "population": 411,
+     "seq": 401124
+    },
+    {
+     "year": 96,
+     "population": 433,
+     "seq": 413320
+    },
+    {
+     "year": 97,
+     "population": 425,
+     "seq": 426251
+    },
+    {
+     "year": 98,
+     "population": 442,
+     "seq": 439274
+    },
+    {
+     "year": 99,
+     "population": 455,
+     "seq": 451935
+    }
+   ]
+  },
+  "swings": {
+   "r1": {
+    "largest_fall": {
+     "from": {
+      "year": 42,
+      "population": 90,
+      "seq": 87347
+     },
+     "to": {
+      "year": 56,
+      "population": 50,
+      "seq": 136096
+     },
+     "people": 40
+    },
+    "recovery_after": {
+     "year": 99,
+     "population": 161,
+     "seq": 451930
+    }
+   },
+   "r2": {
+    "largest_fall": {
+     "from": {
+      "year": 14,
+      "population": 41,
+      "seq": 20641
+     },
+     "to": {
+      "year": 16,
+      "population": 39,
+      "seq": 23491
+     },
+     "people": 2
+    },
+    "recovery_after": {
+     "year": 99,
+     "population": 691,
+     "seq": 451931
+    }
+   },
+   "r3": {
+    "largest_fall": {
+     "from": {
+      "year": 76,
+      "population": 230,
+      "seq": 239733
+     },
+     "to": {
+      "year": 83,
+      "population": 189,
+      "seq": 292336
+     },
+     "people": 41
+    },
+    "recovery_after": {
+     "year": 97,
+     "population": 253,
+     "seq": 426248
+    }
+   },
+   "r4": {
+    "largest_fall": {
+     "from": {
+      "year": 38,
+      "population": 79,
+      "seq": 74650
+     },
+     "to": {
+      "year": 41,
+      "population": 70,
+      "seq": 83956
+     },
+     "people": 9
+    },
+    "recovery_after": {
+     "year": 99,
+     "population": 439,
+     "seq": 451933
+    }
+   },
+   "r5": {
+    "largest_fall": {
+     "from": {
+      "year": 36,
+      "population": 58,
+      "seq": 68276
+     },
+     "to": {
+      "year": 38,
+      "population": 48,
+      "seq": 74651
+     },
+     "people": 10
+    },
+    "recovery_after": {
+     "year": 99,
+     "population": 237,
+     "seq": 451934
+    }
+   },
+   "r6": {
+    "largest_fall": {
+     "from": {
+      "year": 96,
+      "population": 433,
+      "seq": 413320
+     },
+     "to": {
+      "year": 97,
+      "population": 425,
+      "seq": 426251
+     },
+     "people": 8
+    },
+    "recovery_after": {
+     "year": 99,
+     "population": 455,
+     "seq": 451935
+    }
+   }
+  }
+ },
+ "lineages": {
+  "founders": [
+   {
+    "founder": "r2-p0010",
+    "name": "Zonal",
+    "founder_seq": 32,
+    "children": 5,
+    "descendants_born": 993,
+    "descendants_living_at_end": 605,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0018",
+    "name": "Vikis",
+    "founder_seq": 40,
+    "children": 5,
+    "descendants_born": 993,
+    "descendants_living_at_end": 605,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0004",
+    "name": "Diva",
+    "founder_seq": 26,
+    "children": 6,
+    "descendants_born": 904,
+    "descendants_living_at_end": 556,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0005",
+    "name": "Rebe",
+    "founder_seq": 27,
+    "children": 6,
+    "descendants_born": 904,
+    "descendants_living_at_end": 556,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0006",
+    "name": "Papu",
+    "founder_seq": 28,
+    "children": 10,
+    "descendants_born": 890,
+    "descendants_living_at_end": 540,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0011",
+    "name": "Bovi",
+    "founder_seq": 33,
+    "children": 10,
+    "descendants_born": 890,
+    "descendants_living_at_end": 540,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0002",
+    "name": "Tiluu",
+    "founder_seq": 24,
+    "children": 5,
+    "descendants_born": 781,
+    "descendants_living_at_end": 482,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0003",
+    "name": "Zamimi",
+    "founder_seq": 25,
+    "children": 5,
+    "descendants_born": 781,
+    "descendants_living_at_end": 482,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0001",
+    "name": "Lader",
+    "founder_seq": 23,
+    "children": 4,
+    "descendants_born": 746,
+    "descendants_living_at_end": 464,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0008",
+    "name": "Pomobon",
+    "founder_seq": 30,
+    "children": 10,
+    "descendants_born": 733,
+    "descendants_living_at_end": 454,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0017",
+    "name": "Meris",
+    "founder_seq": 39,
+    "children": 9,
+    "descendants_born": 709,
+    "descendants_living_at_end": 434,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0012",
+    "name": "Huful",
+    "founder_seq": 34,
+    "children": 3,
+    "descendants_born": 610,
+    "descendants_living_at_end": 389,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0010",
+    "name": "Zonal",
+    "founder_seq": 74,
+    "children": 4,
+    "descendants_born": 660,
+    "descendants_living_at_end": 384,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0018",
+    "name": "Vikis",
+    "founder_seq": 82,
+    "children": 4,
+    "descendants_born": 660,
+    "descendants_living_at_end": 384,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0009",
+    "name": "Seku",
+    "founder_seq": 115,
+    "children": 11,
+    "descendants_born": 639,
+    "descendants_living_at_end": 375,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0017",
+    "name": "Meris",
+    "founder_seq": 123,
+    "children": 11,
+    "descendants_born": 639,
+    "descendants_living_at_end": 375,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0004",
+    "name": "Diva",
+    "founder_seq": 110,
+    "children": 9,
+    "descendants_born": 647,
+    "descendants_living_at_end": 372,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0011",
+    "name": "Bovi",
+    "founder_seq": 117,
+    "children": 9,
+    "descendants_born": 647,
+    "descendants_living_at_end": 372,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0014",
+    "name": "Tahezer",
+    "founder_seq": 78,
+    "children": 2,
+    "descendants_born": 631,
+    "descendants_living_at_end": 368,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0020",
+    "name": "Roa",
+    "founder_seq": 84,
+    "children": 2,
+    "descendants_born": 631,
+    "descendants_living_at_end": 368,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0016",
+    "name": "Devar",
+    "founder_seq": 38,
+    "children": 2,
+    "descendants_born": 572,
+    "descendants_living_at_end": 365,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0008",
+    "name": "Pomobon",
+    "founder_seq": 72,
+    "children": 2,
+    "descendants_born": 607,
+    "descendants_living_at_end": 351,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0019",
+    "name": "Tamika",
+    "founder_seq": 83,
+    "children": 2,
+    "descendants_born": 607,
+    "descendants_living_at_end": 351,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0010",
+    "name": "Zonal",
+    "founder_seq": 116,
+    "children": 3,
+    "descendants_born": 545,
+    "descendants_living_at_end": 334,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0020",
+    "name": "Roa",
+    "founder_seq": 126,
+    "children": 3,
+    "descendants_born": 545,
+    "descendants_living_at_end": 334,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0013",
+    "name": "Deroru",
+    "founder_seq": 35,
+    "children": 1,
+    "descendants_born": 510,
+    "descendants_living_at_end": 324,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0016",
+    "name": "Devar",
+    "founder_seq": 80,
+    "children": 12,
+    "descendants_born": 522,
+    "descendants_living_at_end": 306,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0017",
+    "name": "Meris",
+    "founder_seq": 81,
+    "children": 12,
+    "descendants_born": 522,
+    "descendants_living_at_end": 306,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0003",
+    "name": "Zamimi",
+    "founder_seq": 67,
+    "children": 4,
+    "descendants_born": 521,
+    "descendants_living_at_end": 306,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0009",
+    "name": "Seku",
+    "founder_seq": 73,
+    "children": 4,
+    "descendants_born": 521,
+    "descendants_living_at_end": 306,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0019",
+    "name": "Tamika",
+    "founder_seq": 125,
+    "children": 4,
+    "descendants_born": 490,
+    "descendants_living_at_end": 299,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0018",
+    "name": "Vikis",
+    "founder_seq": 124,
+    "children": 3,
+    "descendants_born": 489,
+    "descendants_living_at_end": 299,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0006",
+    "name": "Papu",
+    "founder_seq": 112,
+    "children": 2,
+    "descendants_born": 466,
+    "descendants_living_at_end": 288,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0013",
+    "name": "Deroru",
+    "founder_seq": 119,
+    "children": 2,
+    "descendants_born": 466,
+    "descendants_living_at_end": 288,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0004",
+    "name": "Diva",
+    "founder_seq": 68,
+    "children": 5,
+    "descendants_born": 479,
+    "descendants_living_at_end": 278,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0015",
+    "name": "Tufeza",
+    "founder_seq": 79,
+    "children": 5,
+    "descendants_born": 479,
+    "descendants_living_at_end": 278,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0002",
+    "name": "Tiluu",
+    "founder_seq": 66,
+    "children": 6,
+    "descendants_born": 465,
+    "descendants_living_at_end": 272,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0005",
+    "name": "Rebe",
+    "founder_seq": 69,
+    "children": 6,
+    "descendants_born": 465,
+    "descendants_living_at_end": 272,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0001",
+    "name": "Lader",
+    "founder_seq": 65,
+    "children": 3,
+    "descendants_born": 477,
+    "descendants_living_at_end": 271,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0012",
+    "name": "Huful",
+    "founder_seq": 76,
+    "children": 3,
+    "descendants_born": 477,
+    "descendants_living_at_end": 271,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0006",
+    "name": "Papu",
+    "founder_seq": 70,
+    "children": 3,
+    "descendants_born": 425,
+    "descendants_living_at_end": 250,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r4-p0013",
+    "name": "Deroru",
+    "founder_seq": 77,
+    "children": 3,
+    "descendants_born": 425,
+    "descendants_living_at_end": 250,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0008",
+    "name": "Pomobon",
+    "founder_seq": 114,
+    "children": 2,
+    "descendants_born": 406,
+    "descendants_living_at_end": 247,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0014",
+    "name": "Tahezer",
+    "founder_seq": 120,
+    "children": 2,
+    "descendants_born": 406,
+    "descendants_living_at_end": 247,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0007",
+    "name": "Fadatun",
+    "founder_seq": 113,
+    "children": 3,
+    "descendants_born": 401,
+    "descendants_living_at_end": 244,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0005",
+    "name": "Rebe",
+    "founder_seq": 111,
+    "children": 2,
+    "descendants_born": 400,
+    "descendants_living_at_end": 244,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0001",
+    "name": "Lader",
+    "founder_seq": 107,
+    "children": 2,
+    "descendants_born": 400,
+    "descendants_living_at_end": 235,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0003",
+    "name": "Zamimi",
+    "founder_seq": 109,
+    "children": 2,
+    "descendants_born": 400,
+    "descendants_living_at_end": 235,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0019",
+    "name": "Tamika",
+    "founder_seq": 41,
+    "children": 4,
+    "descendants_born": 375,
+    "descendants_living_at_end": 233,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r2-p0009",
+    "name": "Seku",
+    "founder_seq": 31,
+    "children": 3,
+    "descendants_born": 374,
+    "descendants_living_at_end": 233,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r5-p0016",
+    "name": "Devar",
+    "founder_seq": 101,
+    "children": 7,
+    "descendants_born": 414,
+    "descendants_living_at_end": 228,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0014",
+    "name": "Tahezer",
+    "founder_seq": 99,
+    "children": 4,
+    "descendants_born": 397,
+    "descendants_living_at_end": 222,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0016",
+    "name": "Devar",
+    "founder_seq": 59,
+    "children": 12,
+    "descendants_born": 522,
+    "descendants_living_at_end": 203,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0011",
+    "name": "Bovi",
+    "founder_seq": 96,
+    "children": 11,
+    "descendants_born": 376,
+    "descendants_living_at_end": 203,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0005",
+    "name": "Rebe",
+    "founder_seq": 90,
+    "children": 7,
+    "descendants_born": 359,
+    "descendants_living_at_end": 199,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0007",
+    "name": "Fadatun",
+    "founder_seq": 92,
+    "children": 7,
+    "descendants_born": 359,
+    "descendants_living_at_end": 199,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r2-p0014",
+    "name": "Tahezer",
+    "founder_seq": 36,
+    "children": 3,
+    "descendants_born": 336,
+    "descendants_living_at_end": 199,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r3-p0004",
+    "name": "Diva",
+    "founder_seq": 47,
+    "children": 10,
+    "descendants_born": 459,
+    "descendants_living_at_end": 190,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0003",
+    "name": "Zamimi",
+    "founder_seq": 88,
+    "children": 5,
+    "descendants_born": 321,
+    "descendants_living_at_end": 190,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0020",
+    "name": "Roa",
+    "founder_seq": 105,
+    "children": 5,
+    "descendants_born": 321,
+    "descendants_living_at_end": 190,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0001",
+    "name": "Lader",
+    "founder_seq": 44,
+    "children": 4,
+    "descendants_born": 465,
+    "descendants_living_at_end": 183,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0012",
+    "name": "Huful",
+    "founder_seq": 55,
+    "children": 4,
+    "descendants_born": 465,
+    "descendants_living_at_end": 183,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0008",
+    "name": "Pomobon",
+    "founder_seq": 51,
+    "children": 5,
+    "descendants_born": 413,
+    "descendants_living_at_end": 173,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0014",
+    "name": "Tahezer",
+    "founder_seq": 57,
+    "children": 5,
+    "descendants_born": 413,
+    "descendants_living_at_end": 173,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0007",
+    "name": "Fadatun",
+    "founder_seq": 50,
+    "children": 3,
+    "descendants_born": 405,
+    "descendants_living_at_end": 173,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0013",
+    "name": "Deroru",
+    "founder_seq": 56,
+    "children": 3,
+    "descendants_born": 405,
+    "descendants_living_at_end": 173,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0011",
+    "name": "Bovi",
+    "founder_seq": 54,
+    "children": 12,
+    "descendants_born": 411,
+    "descendants_living_at_end": 171,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0002",
+    "name": "Tiluu",
+    "founder_seq": 87,
+    "children": 5,
+    "descendants_born": 286,
+    "descendants_living_at_end": 170,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0010",
+    "name": "Zonal",
+    "founder_seq": 95,
+    "children": 5,
+    "descendants_born": 286,
+    "descendants_living_at_end": 170,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0009",
+    "name": "Seku",
+    "founder_seq": 94,
+    "children": 3,
+    "descendants_born": 305,
+    "descendants_living_at_end": 168,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0019",
+    "name": "Tamika",
+    "founder_seq": 104,
+    "children": 3,
+    "descendants_born": 305,
+    "descendants_living_at_end": 168,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0017",
+    "name": "Meris",
+    "founder_seq": 60,
+    "children": 11,
+    "descendants_born": 395,
+    "descendants_living_at_end": 166,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r6-p0002",
+    "name": "Tiluu",
+    "founder_seq": 108,
+    "children": 3,
+    "descendants_born": 273,
+    "descendants_living_at_end": 158,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r6-p0015",
+    "name": "Tufeza",
+    "founder_seq": 121,
+    "children": 3,
+    "descendants_born": 273,
+    "descendants_living_at_end": 158,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r5-p0004",
+    "name": "Diva",
+    "founder_seq": 89,
+    "children": 3,
+    "descendants_born": 284,
+    "descendants_living_at_end": 156,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0017",
+    "name": "Meris",
+    "founder_seq": 18,
+    "children": 14,
+    "descendants_born": 338,
+    "descendants_living_at_end": 155,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0010",
+    "name": "Zonal",
+    "founder_seq": 11,
+    "children": 6,
+    "descendants_born": 308,
+    "descendants_living_at_end": 151,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0002",
+    "name": "Tiluu",
+    "founder_seq": 3,
+    "children": 12,
+    "descendants_born": 321,
+    "descendants_living_at_end": 150,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r3-p0005",
+    "name": "Rebe",
+    "founder_seq": 48,
+    "children": 6,
+    "descendants_born": 323,
+    "descendants_living_at_end": 134,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0007",
+    "name": "Fadatun",
+    "founder_seq": 8,
+    "children": 5,
+    "descendants_born": 272,
+    "descendants_living_at_end": 133,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r3-p0018",
+    "name": "Vikis",
+    "founder_seq": 61,
+    "children": 6,
+    "descendants_born": 326,
+    "descendants_living_at_end": 126,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0019",
+    "name": "Tamika",
+    "founder_seq": 62,
+    "children": 6,
+    "descendants_born": 326,
+    "descendants_living_at_end": 126,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0003",
+    "name": "Zamimi",
+    "founder_seq": 46,
+    "children": 5,
+    "descendants_born": 322,
+    "descendants_living_at_end": 126,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0009",
+    "name": "Seku",
+    "founder_seq": 52,
+    "children": 5,
+    "descendants_born": 322,
+    "descendants_living_at_end": 126,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0018",
+    "name": "Vikis",
+    "founder_seq": 103,
+    "children": 7,
+    "descendants_born": 223,
+    "descendants_living_at_end": 125,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0002",
+    "name": "Tiluu",
+    "founder_seq": 45,
+    "children": 4,
+    "descendants_born": 277,
+    "descendants_living_at_end": 114,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0006",
+    "name": "Papu",
+    "founder_seq": 49,
+    "children": 6,
+    "descendants_born": 255,
+    "descendants_living_at_end": 109,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0009",
+    "name": "Seku",
+    "founder_seq": 10,
+    "children": 11,
+    "descendants_born": 236,
+    "descendants_living_at_end": 108,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0011",
+    "name": "Bovi",
+    "founder_seq": 12,
+    "children": 11,
+    "descendants_born": 236,
+    "descendants_living_at_end": 108,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0006",
+    "name": "Papu",
+    "founder_seq": 91,
+    "children": 5,
+    "descendants_born": 197,
+    "descendants_living_at_end": 106,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r5-p0012",
+    "name": "Huful",
+    "founder_seq": 97,
+    "children": 5,
+    "descendants_born": 197,
+    "descendants_living_at_end": 106,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0015",
+    "name": "Tufeza",
+    "founder_seq": 58,
+    "children": 4,
+    "descendants_born": 260,
+    "descendants_living_at_end": 104,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r3-p0010",
+    "name": "Zonal",
+    "founder_seq": 53,
+    "children": 1,
+    "descendants_born": 239,
+    "descendants_living_at_end": 104,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0016",
+    "name": "Devar",
+    "founder_seq": 17,
+    "children": 6,
+    "descendants_born": 216,
+    "descendants_living_at_end": 104,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0019",
+    "name": "Tamika",
+    "founder_seq": 20,
+    "children": 6,
+    "descendants_born": 216,
+    "descendants_living_at_end": 104,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0003",
+    "name": "Zamimi",
+    "founder_seq": 4,
+    "children": 6,
+    "descendants_born": 211,
+    "descendants_living_at_end": 100,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0004",
+    "name": "Diva",
+    "founder_seq": 5,
+    "children": 6,
+    "descendants_born": 211,
+    "descendants_living_at_end": 100,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0005",
+    "name": "Rebe",
+    "founder_seq": 6,
+    "children": 5,
+    "descendants_born": 202,
+    "descendants_living_at_end": 98,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0018",
+    "name": "Vikis",
+    "founder_seq": 19,
+    "children": 5,
+    "descendants_born": 202,
+    "descendants_living_at_end": 98,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0001",
+    "name": "Lader",
+    "founder_seq": 2,
+    "children": 4,
+    "descendants_born": 173,
+    "descendants_living_at_end": 86,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r5-p0017",
+    "name": "Meris",
+    "founder_seq": 102,
+    "children": 2,
+    "descendants_born": 127,
+    "descendants_living_at_end": 72,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0014",
+    "name": "Tahezer",
+    "founder_seq": 15,
+    "children": 3,
+    "descendants_born": 132,
+    "descendants_living_at_end": 69,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r1-p0006",
+    "name": "Papu",
+    "founder_seq": 7,
+    "children": 6,
+    "descendants_born": 69,
+    "descendants_living_at_end": 37,
+    "deepest_generation": 6
+   },
+   {
+    "founder": "r3-p0020",
+    "name": "Roa",
+    "founder_seq": 63,
+    "children": 2,
+    "descendants_born": 62,
+    "descendants_living_at_end": 28,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0008",
+    "name": "Pomobon",
+    "founder_seq": 9,
+    "children": 3,
+    "descendants_born": 30,
+    "descendants_living_at_end": 8,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0013",
+    "name": "Deroru",
+    "founder_seq": 14,
+    "children": 3,
+    "descendants_born": 30,
+    "descendants_living_at_end": 8,
+    "deepest_generation": 5
+   },
+   {
+    "founder": "r1-p0012",
+    "name": "Huful",
+    "founder_seq": 13,
+    "children": 4,
+    "descendants_born": 4,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 1
+   },
+   {
+    "founder": "r6-p0012",
+    "name": "Huful",
+    "founder_seq": 118,
+    "children": 3,
+    "descendants_born": 4,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 2
+   },
+   {
+    "founder": "r6-p0016",
+    "name": "Devar",
+    "founder_seq": 122,
+    "children": 3,
+    "descendants_born": 4,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 2
+   },
+   {
+    "founder": "r5-p0008",
+    "name": "Pomobon",
+    "founder_seq": 93,
+    "children": 3,
+    "descendants_born": 3,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 1
+   },
+   {
+    "founder": "r5-p0013",
+    "name": "Deroru",
+    "founder_seq": 98,
+    "children": 3,
+    "descendants_born": 3,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 1
+   },
+   {
+    "founder": "r1-p0015",
+    "name": "Tufeza",
+    "founder_seq": 16,
+    "children": 2,
+    "descendants_born": 2,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 1
+   },
+   {
+    "founder": "r1-p0020",
+    "name": "Roa",
+    "founder_seq": 21,
+    "children": 2,
+    "descendants_born": 2,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 1
+   },
+   {
+    "founder": "r2-p0007",
+    "name": "Fadatun",
+    "founder_seq": 29,
+    "children": 1,
+    "descendants_born": 1,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 1
+   },
+   {
+    "founder": "r2-p0015",
+    "name": "Tufeza",
+    "founder_seq": 37,
+    "children": 0,
+    "descendants_born": 0,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 0
+   },
+   {
+    "founder": "r2-p0020",
+    "name": "Roa",
+    "founder_seq": 42,
+    "children": 0,
+    "descendants_born": 0,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 0
+   },
+   {
+    "founder": "r4-p0007",
+    "name": "Fadatun",
+    "founder_seq": 71,
+    "children": 0,
+    "descendants_born": 0,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 0
+   },
+   {
+    "founder": "r4-p0011",
+    "name": "Bovi",
+    "founder_seq": 75,
+    "children": 0,
+    "descendants_born": 0,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 0
+   },
+   {
+    "founder": "r5-p0001",
+    "name": "Lader",
+    "founder_seq": 86,
+    "children": 0,
+    "descendants_born": 0,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 0
+   },
+   {
+    "founder": "r5-p0015",
+    "name": "Tufeza",
+    "founder_seq": 100,
+    "children": 0,
+    "descendants_born": 0,
+    "descendants_living_at_end": 0,
+    "deepest_generation": 0
+   }
+  ],
+  "most_children": [
+   {
+    "person": "r2-p0077",
+    "children": 17
+   },
+   {
+    "person": "r6-p0121",
+    "children": 17
+   },
+   {
+    "person": "r2-p0049",
+    "children": 16
+   },
+   {
+    "person": "r4-p0112",
+    "children": 16
+   },
+   {
+    "person": "r2-p0063",
+    "children": 15
+   },
+   {
+    "person": "r2-p0098",
+    "children": 15
+   },
+   {
+    "person": "r2-p0167",
+    "children": 15
+   },
+   {
+    "person": "r3-p0152",
+    "children": 15
+   },
+   {
+    "person": "r4-p0104",
+    "children": 15
+   },
+   {
+    "person": "r5-p0121",
+    "children": 15
+   }
+  ]
+ },
+ "individuals": {
+  "oldest_at_death": [
+   {
+    "seq": 202984,
+    "year": 70,
+    "person": "r2-p0003",
+    "name": "Zamimi",
+    "age_years": 100,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r2-h002"
+   },
+   {
+    "seq": 181535,
+    "year": 67,
+    "person": "r3-p0012",
+    "name": "Huful",
+    "age_years": 99,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r3-h012"
+   },
+   {
+    "seq": 174965,
+    "year": 65,
+    "person": "r4-p0010",
+    "name": "Zonal",
+    "age_years": 98,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r4-h010"
+   },
+   {
+    "seq": 271495,
+    "year": 81,
+    "person": "r6-p0017",
+    "name": "Meris",
+    "age_years": 97,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r6-h017"
+   },
+   {
+    "seq": 157992,
+    "year": 62,
+    "person": "r4-p0013",
+    "name": "Deroru",
+    "age_years": 96,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r4-h013"
+   },
+   {
+    "seq": 449517,
+    "year": 99,
+    "person": "r4-p0025",
+    "name": "Lonohan",
+    "age_years": 96,
+    "by": null,
+    "cause": "old age",
+    "generation": 1,
+    "household": "r4-h023"
+   },
+   {
+    "seq": 255021,
+    "year": 78,
+    "person": "r2-p0011",
+    "name": "Bovi",
+    "age_years": 94,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r2-h011"
+   },
+   {
+    "seq": 152784,
+    "year": 60,
+    "person": "r2-p0010",
+    "name": "Zonal",
+    "age_years": 93,
+    "by": null,
+    "cause": "exposure",
+    "generation": 0,
+    "household": "r2-h010"
+   },
+   {
+    "seq": 163933,
+    "year": 63,
+    "person": "r4-p0003",
+    "name": "Zamimi",
+    "age_years": 93,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r4-h007"
+   },
+   {
+    "seq": 169084,
+    "year": 64,
+    "person": "r3-p0016",
+    "name": "Devar",
+    "age_years": 93,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r3-h016"
+   },
+   {
+    "seq": 227265,
+    "year": 75,
+    "person": "r6-p0002",
+    "name": "Tiluu",
+    "age_years": 93,
+    "by": null,
+    "cause": "old age",
+    "generation": 0,
+    "household": "r6-h002"
+   },
+   {
+    "seq": 424731,
+    "year": 97,
+    "person": "r4-p0029",
+    "name": "Nae",
+    "age_years": 93,
+    "by": null,
+    "cause": "old age",
+    "generation": 1,
+    "household": "r4-h024"
+   }
+  ],
+  "violent_deaths": [
+   {
+    "seq": 77702,
+    "year": 39,
+    "person": "r4-p0037",
+    "name": "Nutil",
+    "age_years": 32,
+    "by": "r4-s003",
+    "cause": "violence",
+    "generation": 1,
+    "household": "r4-h028"
+   }
+  ],
+  "longest_leaderships_ended": [],
+  "writers": [
+   {
+    "person": "r1-p0028",
+    "name": "Ruson",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0006",
+    "name": "Papu",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0019",
+    "name": "Tamika",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0058",
+    "name": "Dulimil",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0136",
+    "name": "Letahil",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0222",
+    "name": "Nutadil",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0205",
+    "name": "Duhemin",
+    "texts": 3
+   },
+   {
+    "person": "r1-p0044",
+    "name": "Mesos",
+    "texts": 2
+   },
+   {
+    "person": "r1-p0030",
+    "name": "Zobifun",
+    "texts": 2
+   },
+   {
+    "person": "r1-p0130",
+    "name": "Delon",
+    "texts": 2
+   }
+  ],
+  "deaths_by_cause": {
+   "illness or accident": 522,
+   "infant illness": 1192,
+   "exposure": 208,
+   "starvation": 271,
+   "childbirth": 54,
+   "epidemic disease": 145,
+   "old age": 102,
+   "hunger": 30,
+   "violence": 1
+  }
+ },
+ "knowledge": {
+  "discoveries": [
+   {
+    "seq": 3784,
+    "year": 2,
+    "region": "r3",
+    "person": "r3-p0006",
+    "tech": "herbal_medicine",
+    "new_to_world": true
+   },
+   {
+    "seq": 3938,
+    "year": 2,
+    "region": "r6",
+    "person": "r6-p0011",
+    "tech": "pottery",
+    "new_to_world": true
+   },
+   {
+    "seq": 4762,
+    "year": 3,
+    "region": "r4",
+    "person": "r4-p0008",
+    "tech": "weaving",
+    "new_to_world": true
+   },
+   {
+    "seq": 5004,
+    "year": 3,
+    "region": "r2",
+    "person": "r2-p0006",
+    "tech": "herbal_medicine",
+    "new_to_world": true
+   },
+   {
+    "seq": 6041,
+    "year": 4,
+    "region": "r1",
+    "person": "r1-p0006",
+    "tech": "numeracy",
+    "new_to_world": true
+   },
+   {
+    "seq": 6346,
+    "year": 4,
+    "region": "r2",
+    "person": "r2-p0006",
+    "tech": "pottery",
+    "new_to_world": true
+   },
+   {
+    "seq": 6455,
+    "year": 4,
+    "region": "r4",
+    "person": "r4-p0005",
+    "tech": "cultivation",
+    "new_to_world": true
+   },
+   {
+    "seq": 7061,
+    "year": 5,
+    "region": "r3",
+    "person": "r3-p0009",
+    "tech": "masonry",
+    "new_to_world": true
+   },
+   {
+    "seq": 7082,
+    "year": 5,
+    "region": "r6",
+    "person": "r6-p0010",
+    "tech": "numeracy",
+    "new_to_world": true
+   },
+   {
+    "seq": 7405,
+    "year": 5,
+    "region": "r1",
+    "person": "r1-p0006",
+    "tech": "pottery",
+    "new_to_world": true
+   },
+   {
+    "seq": 12729,
+    "year": 9,
+    "region": "r5",
+    "person": "r5-p0009",
+    "tech": "cultivation",
+    "new_to_world": true
+   },
+   {
+    "seq": 12819,
+    "year": 9,
+    "region": "r2",
+    "person": "r2-p0006",
+    "tech": "storage",
+    "new_to_world": true
+   },
+   {
+    "seq": 13784,
+    "year": 10,
+    "region": "r1",
+    "person": "r1-p0007",
+    "tech": "pottery",
+    "new_to_world": false
+   },
+   {
+    "seq": 14453,
+    "year": 10,
+    "region": "r2",
+    "person": "r2-p0006",
+    "tech": "domestication",
+    "new_to_world": true
+   },
+   {
+    "seq": 14573,
+    "year": 10,
+    "region": "r3",
+    "person": "r3-p0009",
+    "tech": "herbal_medicine",
+    "new_to_world": false
+   },
+   {
+    "seq": 16857,
+    "year": 12,
+    "region": "r3",
+    "person": "r3-p0020",
+    "tech": "cultivation",
+    "new_to_world": true
+   },
+   {
+    "seq": 18628,
+    "year": 13,
+    "region": "r6",
+    "person": "r6-p0006",
+    "tech": "domestication",
+    "new_to_world": true
+   },
+   {
+    "seq": 18884,
+    "year": 13,
+    "region": "r2",
+    "person": "r2-p0006",
+    "tech": "masonry",
+    "new_to_world": true
+   },
+   {
+    "seq": 21269,
+    "year": 15,
+    "region": "r6",
+    "person": "r6-p0010",
+    "tech": "calendar",
+    "new_to_world": true
+   },
+   {
+    "seq": 22315,
+    "year": 16,
+    "region": "r1",
+    "person": "r1-p0006",
+    "tech": "writing",
+    "new_to_world": true
+   },
+   {
+    "seq": 24452,
+    "year": 17,
+    "region": "r1",
+    "person": "r1-p0006",
+    "tech": "cultivation",
+    "new_to_world": true
+   },
+   {
+    "seq": 27231,
+    "year": 19,
+    "region": "r1",
+    "person": "r1-p0006",
+    "tech": "boats",
+    "new_to_world": true
+   },
+   {
+    "seq": 34657,
+    "year": 23,
+    "region": "r6",
+    "person": "r6-p0008",
+    "tech": "cultivation",
+    "new_to_world": true
+   },
+   {
+    "seq": 35140,
+    "year": 23,
+    "region": "r6",
+    "person": "r6-p0029",
+    "tech": "calendar",
+    "new_to_world": false
+   },
+   {
+    "seq": 36305,
+    "year": 24,
+    "region": "r5",
+    "person": "r5-p0040",
+    "tech": "masonry",
+    "new_to_world": true
+   },
+   {
+    "seq": 36878,
+    "year": 24,
+    "region": "r3",
+    "person": "r3-p0005",
+    "tech": "herbal_medicine",
+    "new_to_world": false
+   },
+   {
+    "seq": 36906,
+    "year": 24,
+    "region": "r1",
+    "person": "r1-p0008",
+    "tech": "boats",
+    "new_to_world": false
+   },
+   {
+    "seq": 37402,
+    "year": 24,
+    "region": "r6",
+    "person": "r6-p0012",
+    "tech": "numeracy",
+    "new_to_world": false
+   },
+   {
+    "seq": 39131,
+    "year": 25,
+    "region": "r6",
+    "person": "r6-p0035",
+    "tech": "cultivation",
+    "new_to_world": false
+   },
+   {
+    "seq": 39524,
+    "year": 25,
+    "region": "r6",
+    "person": "r6-p0007",
+    "tech": "numeracy",
+    "new_to_world": false
+   },
+   {
+    "seq": 40644,
+    "year": 26,
+    "region": "r2",
+    "person": "r2-p0030",
+    "tech": "masonry",
+    "new_to_world": false
+   },
+   {
+    "seq": 42024,
+    "year": 26,
+    "region": "r4",
+    "person": "r4-p0042",
+    "tech": "cultivation",
+    "new_to_world": false
+   },
+   {
+    "seq": 44148,
+    "year": 27,
+    "region": "r1",
+    "person": "r1-p0008",
+    "tech": "weaving",
+    "new_to_world": true
+   },
+   {
+    "seq": 45942,
+    "year": 28,
+    "region": "r4",
+    "person": "r4-p0008",
+    "tech": "numeracy",
+    "new_to_world": true
+   },
+   {
+    "seq": 48247,
+    "year": 29,
+    "region": "r5",
+    "person": "r5-p0006",
+    "tech": "cultivation",
+    "new_to_world": false
+   },
+   {
+    "seq": 48616,
+    "year": 29,
+    "region": "r4",
+    "person": "r4-p0009",
+    "tech": "domestication",
+    "new_to_world": true
+   },
+   {
+    "seq": 48823,
+    "year": 29,
+    "region": "r6",
+    "person": "r6-p0029",
+    "tech": "weaving",
+    "new_to_world": true
+   },
+   {
+    "seq": 51988,
+    "year": 31,
+    "region": "r2",
+    "person": "r2-p0054",
+    "tech": "weaving",
+    "new_to_world": true
+   },
+   {
+    "seq": 52318,
+    "year": 31,
+    "region": "r2",
+    "person": "r2-p0019",
+    "tech": "herbal_medicine",
+    "new_to_world": false
+   },
+   {
+    "seq": 53314,
+    "year": 31,
+    "region": "r4",
+    "person": "r4-p0042",
+    "tech": "domestication",
+    "new_to_world": false
+   },
+   {
+    "seq": 53775,
+    "year": 31,
+    "region": "r6",
+    "person": "r6-p0008",
+    "tech": "weaving",
+    "new_to_world": false
+   },
+   {
+    "seq": 55093,
+    "year": 32,
+    "region": "r5",
+    "person": "r5-p0002",
+    "tech": "domestication",
+    "new_to_world": true
+   },
+   {
+    "seq": 55722,
+    "year": 32,
+    "region": "r2",
+    "person": "r2-p0049",
+    "tech": "weaving",
+    "new_to_world": false
+   },
+   {
+    "seq": 55970,
+    "year": 32,
+    "region": "r4",
+    "person": "r4-p0004",
+    "tech": "cultivation",
+    "new_to_world": false
+   },
+   {
+    "seq": 58783,
+    "year": 33,
+    "region": "r4",
+    "person": "r4-p0008",
+    "tech": "herbal_medicine",
+    "new_to_world": true
+   },
+   {
+    "seq": 59795,
+    "year": 33,
+    "region": "r2",
+    "person": "r2-p0057",
+    "tech": "storage",
+    "new_to_world": false
+   },
+   {
+    "seq": 63691,
+    "year": 35,
+    "region": "r6",
+    "person": "r6-p0029",
+    "tech": "herbal_medicine",
+    "new_to_world": true
+   },
+   {
+    "seq": 64702,
+    "year": 35,
+    "region": "r2",
+    "person": "r2-p0004",
+    "tech": "herbal_medicine",
+    "new_to_world": false
+   },
+   {
+    "seq": 66408,
+    "year": 36,
+    "region": "r2",
+    "person": "r2-p0049",
+    "tech": "masonry",
+    "new_to_world": false
+   },
+   {
+    "seq": 67258,
+    "year": 36,
+    "region": "r4",
+    "person": "r4-p0004",
+    "tech": "masonry",
+    "new_to_world": true
+   },
+   {
+    "seq": 67939,
+    "year": 36,
+    "region": "r4",
+    "person": "r4-p0005",
+    "tech": "numeracy",
+    "new_to_world": false
+   },
+   {
+    "seq": 69053,
+    "year": 37,
+    "region": "r6",
+    "person": "r6-p0055",
+    "tech": "weaving",
+    "new_to_world": false
+   },
+   {
+    "seq": 70626,
+    "year": 37,
+    "region": "r3",
+    "person": "r3-p0009",
+    "tech": "pottery",
+    "new_to_world": true
+   },
+   {
+    "seq": 74663,
+    "year": 39,
+    "region": "r2",
+    "person": "r2-p0004",
+    "tech": "cultivation",
+    "new_to_world": true
+   },
+   {
+    "seq": 75062,
+    "year": 39,
+    "region": "r3",
+    "person": "r3-p0011",
+    "tech": "numeracy",
+    "new_to_world": true
+   },
+   {
+    "seq": 80610,
+    "year": 40,
+    "region": "r3",
+    "person": "r3-p0077",
+    "tech": "weaving",
+    "new_to_world": true
+   },
+   {
+    "seq": 82430,
+    "year": 41,
+    "region": "r3",
+    "person": "r3-p0073",
+    "tech": "weaving",
+    "new_to_world": false
+   },
+   {
+    "seq": 82453,
+    "year": 41,
+    "region": "r6",
+    "person": "r6-p0011",
+    "tech": "numeracy",
+    "new_to_world": false
+   },
+   {
+    "seq": 85169,
+    "year": 42,
+    "region": "r2",
+    "person": "r2-p0073",
+    "tech": "cultivation",
+    "new_to_world": false
+   },
+   {
+    "seq": 86326,
+    "year": 42,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "pottery",
+    "new_to_world": false
+   },
+   {
+    "seq": 90756,
+    "year": 43,
+    "region": "r6",
+    "person": "r6-p0066",
+    "tech": "storage",
+    "new_to_world": true
+   },
+   {
+    "seq": 93350,
+    "year": 44,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "storage",
+    "new_to_world": true
+   },
+   {
+    "seq": 105627,
+    "year": 48,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "numeracy",
+    "new_to_world": false
+   },
+   {
+    "seq": 108541,
+    "year": 49,
+    "region": "r3",
+    "person": "r3-p0104",
+    "tech": "weaving",
+    "new_to_world": false
+   },
+   {
+    "seq": 142440,
+    "year": 58,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "irrigation",
+    "new_to_world": true
+   },
+   {
+    "seq": 196181,
+    "year": 69,
+    "region": "r1",
+    "person": "r1-p0172",
+    "tech": "cultivation",
+    "new_to_world": false
+   },
+   {
+    "seq": 198508,
+    "year": 70,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "calendar",
+    "new_to_world": true
+   },
+   {
+    "seq": 218377,
+    "year": 73,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "metallurgy",
+    "new_to_world": true
+   },
+   {
+    "seq": 233942,
+    "year": 76,
+    "region": "r3",
+    "person": "r3-p0064",
+    "tech": "boats",
+    "new_to_world": true
+   },
+   {
+    "seq": 289672,
+    "year": 83,
+    "region": "r1",
+    "person": "r1-p0114",
+    "tech": "herbal_medicine",
+    "new_to_world": true
+   },
+   {
+    "seq": 352356,
+    "year": 91,
+    "region": "r1",
+    "person": "r1-p0114",
+    "tech": "masonry",
+    "new_to_world": true
+   }
+  ],
+  "texts_written": [
+   {
+    "seq": 29023,
+    "year": 20,
+    "region": "r1",
+    "person": "r1-p0028"
+   },
+   {
+    "seq": 31672,
+    "year": 21,
+    "region": "r1",
+    "person": "r1-p0006"
+   },
+   {
+    "seq": 32713,
+    "year": 22,
+    "region": "r1",
+    "person": "r1-p0001"
+   },
+   {
+    "seq": 35724,
+    "year": 23,
+    "region": "r1",
+    "person": "r1-p0044"
+   },
+   {
+    "seq": 36077,
+    "year": 24,
+    "region": "r1",
+    "person": "r1-p0019"
+   },
+   {
+    "seq": 36439,
+    "year": 24,
+    "region": "r1",
+    "person": "r1-p0030"
+   },
+   {
+    "seq": 41762,
+    "year": 26,
+    "region": "r1",
+    "person": "r1-p0006"
+   },
+   {
+    "seq": 45180,
+    "year": 28,
+    "region": "r1",
+    "person": "r1-p0053"
+   },
+   {
+    "seq": 46637,
+    "year": 28,
+    "region": "r1",
+    "person": "r1-p0006"
+   },
+   {
+    "seq": 51195,
+    "year": 30,
+    "region": "r1",
+    "person": "r1-p0058"
+   },
+   {
+    "seq": 61301,
+    "year": 34,
+    "region": "r1",
+    "person": "r1-p0068"
+   },
+   {
+    "seq": 61302,
+    "year": 34,
+    "region": "r1",
+    "person": "r1-p0062"
+   },
+   {
+    "seq": 61725,
+    "year": 34,
+    "region": "r1",
+    "person": "r1-p0028"
+   },
+   {
+    "seq": 64004,
+    "year": 35,
+    "region": "r1",
+    "person": "r1-p0019"
+   },
+   {
+    "seq": 64624,
+    "year": 35,
+    "region": "r1",
+    "person": "r1-p0030"
+   },
+   {
+    "seq": 76174,
+    "year": 39,
+    "region": "r1",
+    "person": "r1-p0019"
+   },
+   {
+    "seq": 81912,
+    "year": 41,
+    "region": "r1",
+    "person": "r1-p0044"
+   },
+   {
+    "seq": 95527,
+    "year": 45,
+    "region": "r1",
+    "person": "r1-p0091"
+   },
+   {
+    "seq": 101266,
+    "year": 47,
+    "region": "r1",
+    "person": "r1-p0105"
+   },
+   {
+    "seq": 130598,
+    "year": 55,
+    "region": "r1",
+    "person": "r1-p0136"
+   },
+   {
+    "seq": 138993,
+    "year": 57,
+    "region": "r1",
+    "person": "r1-p0028"
+   },
+   {
+    "seq": 153030,
+    "year": 61,
+    "region": "r1",
+    "person": "r1-p0130"
+   },
+   {
+    "seq": 156555,
+    "year": 61,
+    "region": "r1",
+    "person": "r1-p0156"
+   },
+   {
+    "seq": 174713,
+    "year": 65,
+    "region": "r1",
+    "person": "r1-p0178"
+   },
+   {
+    "seq": 178899,
+    "year": 66,
+    "region": "r1",
+    "person": "r1-p0178"
+   },
+   {
+    "seq": 181420,
+    "year": 67,
+    "region": "r1",
+    "person": "r1-p0174"
+   },
+   {
+    "seq": 184263,
+    "year": 67,
+    "region": "r1",
+    "person": "r1-p0130"
+   },
+   {
+    "seq": 193693,
+    "year": 69,
+    "region": "r1",
+    "person": "r1-p0136"
+   },
+   {
+    "seq": 236891,
+    "year": 76,
+    "region": "r1",
+    "person": "r1-p0058"
+   },
+   {
+    "seq": 238185,
+    "year": 76,
+    "region": "r1",
+    "person": "r1-p0058"
+   },
+   {
+    "seq": 263027,
+    "year": 80,
+    "region": "r1",
+    "person": "r1-p0166"
+   },
+   {
+    "seq": 269438,
+    "year": 80,
+    "region": "r1",
+    "person": "r1-p0147"
+   },
+   {
+    "seq": 273140,
+    "year": 81,
+    "region": "r1",
+    "person": "r1-p0222"
+   },
+   {
+    "seq": 279261,
+    "year": 82,
+    "region": "r1",
+    "person": "r1-p0205"
+   },
+   {
+    "seq": 293572,
+    "year": 84,
+    "region": "r1",
+    "person": "r1-p0205"
+   },
+   {
+    "seq": 318899,
+    "year": 87,
+    "region": "r1",
+    "person": "r1-p0254"
+   },
+   {
+    "seq": 319473,
+    "year": 87,
+    "region": "r1",
+    "person": "r1-p0222"
+   },
+   {
+    "seq": 330894,
+    "year": 88,
+    "region": "r1",
+    "person": "r1-p0222"
+   },
+   {
+    "seq": 335781,
+    "year": 89,
+    "region": "r1",
+    "person": "r1-p0205"
+   },
+   {
+    "seq": 366878,
+    "year": 92,
+    "region": "r1",
+    "person": "r1-p0287"
+   },
+   {
+    "seq": 376207,
+    "year": 93,
+    "region": "r1",
+    "person": "r1-p0136"
+   },
+   {
+    "seq": 390705,
+    "year": 95,
+    "region": "r1",
+    "person": "r1-p0156"
+   },
+   {
+    "seq": 392169,
+    "year": 95,
+    "region": "r1",
+    "person": "r1-p0281"
+   },
+   {
+    "seq": 397775,
+    "year": 95,
+    "region": "r1",
+    "person": "r1-p0287"
+   },
+   {
+    "seq": 410570,
+    "year": 96,
+    "region": "r1",
+    "person": "r1-p0254"
+   },
+   {
+    "seq": 434057,
+    "year": 98,
+    "region": "r1",
+    "person": "r1-p0310"
+   },
+   {
+    "seq": 461140,
+    "year": 100,
+    "region": "r1",
+    "person": "r1-p0321"
+   }
+  ],
+  "techs_learned_by_route": {
+   "r1/household": 1124,
+   "r1/neighbours": 107,
+   "r1/teaching": 392,
+   "r2/household": 3868,
+   "r2/neighbours": 68,
+   "r2/teaching": 95,
+   "r3/household": 2325,
+   "r3/neighbours": 159,
+   "r3/teaching": 504,
+   "r4/household": 2316,
+   "r4/neighbours": 71,
+   "r4/teaching": 39,
+   "r5/household": 624,
+   "r5/neighbours": 37,
+   "r5/teaching": 27,
+   "r6/household": 2836,
+   "r6/neighbours": 106,
+   "r6/teaching": 97
+  }
+ },
+ "institutions": {
+  "founded": [
+   {
+    "seq": 3668,
+    "year": 2,
+    "region": "r2",
+    "founder": "r2-p0005",
+    "institution": "r2-i001",
+    "members": 9,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Benil circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 6724,
+    "year": 4,
+    "region": "r6",
+    "founder": "r6-p0007",
+    "institution": "r6-i001",
+    "members": 8,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Tomemos circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 8624,
+    "year": 6,
+    "region": "r4",
+    "founder": "r4-p0019",
+    "institution": "r4-i001",
+    "members": 8,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 60,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Pier circle",
+     "provisions": [
+      "projects",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "warning"
+    }
+   },
+   {
+    "seq": 12268,
+    "year": 9,
+    "region": "r5",
+    "founder": "r5-p0018",
+    "institution": "r5-i001",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Mabi circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 21232,
+    "year": 15,
+    "region": "r3",
+    "founder": "r3-p0007",
+    "institution": "r3-i001",
+    "members": 5,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Hade circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 35258,
+    "year": 23,
+    "region": "r6",
+    "founder": "r6-p0038",
+    "institution": "r6-i002",
+    "members": 3,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Situken circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 42357,
+    "year": 26,
+    "region": "r1",
+    "founder": "r1-p0027",
+    "institution": "r1-i001",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Palal circle",
+     "provisions": [
+      "dispute",
+      "market",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 56290,
+    "year": 32,
+    "region": "r1",
+    "founder": "r1-p0064",
+    "institution": "r1-i002",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Radan circle",
+     "provisions": [
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 93805,
+    "year": 44,
+    "region": "r2",
+    "founder": "r2-p0057",
+    "institution": "r2-i002",
+    "members": 5,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 60,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Bezaren circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 94427,
+    "year": 45,
+    "region": "r2",
+    "founder": "r2-p0057",
+    "institution": "r2-i003",
+    "members": 5,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 60,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Rios circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 105386,
+    "year": 48,
+    "region": "r6",
+    "founder": "r6-p0086",
+    "institution": "r6-i003",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 140,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Fokel circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 106942,
+    "year": 48,
+    "region": "r3",
+    "founder": "r3-p0115",
+    "institution": "r3-i002",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Delipen circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 117161,
+    "year": 51,
+    "region": "r1",
+    "founder": "r1-p0132",
+    "institution": "r1-i003",
+    "members": 3,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Boma circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 128718,
+    "year": 55,
+    "region": "r2",
+    "founder": "r2-p0082",
+    "institution": "r2-i004",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Tadukon circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 130159,
+    "year": 55,
+    "region": "r6",
+    "founder": "r6-p0106",
+    "institution": "r6-i004",
+    "members": 5,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Koziro circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 136103,
+    "year": 57,
+    "region": "r2",
+    "founder": "r2-p0132",
+    "institution": "r2-i005",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 60,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Tetinor circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 142670,
+    "year": 58,
+    "region": "r5",
+    "founder": "r5-p0082",
+    "institution": "r5-i002",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Femir circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 152748,
+    "year": 60,
+    "region": "r2",
+    "founder": "r2-p0105",
+    "institution": "r2-i006",
+    "members": 3,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Toi circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 171178,
+    "year": 65,
+    "region": "r3",
+    "founder": "r3-p0197",
+    "institution": "r3-i003",
+    "members": 6,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Liso circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 175580,
+    "year": 65,
+    "region": "r3",
+    "founder": "r3-p0149",
+    "institution": "r3-i004",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Heneka circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 179285,
+    "year": 66,
+    "region": "r2",
+    "founder": "r2-p0185",
+    "institution": "r2-i007",
+    "members": 10,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 60,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Kovakus circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 191913,
+    "year": 68,
+    "region": "r6",
+    "founder": "r6-p0165",
+    "institution": "r6-i005",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Hohodir circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 192230,
+    "year": 68,
+    "region": "r6",
+    "founder": "r6-p0165",
+    "institution": "r6-i006",
+    "members": 7,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Nahuas circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 237799,
+    "year": 76,
+    "region": "r6",
+    "founder": "r6-p0191",
+    "institution": "r6-i007",
+    "members": 3,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 140,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Buviten circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 238864,
+    "year": 76,
+    "region": "r4",
+    "founder": "r4-p0215",
+    "institution": "r4-i002",
+    "members": 6,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Leme circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 266643,
+    "year": 80,
+    "region": "r1",
+    "founder": "r1-p0219",
+    "institution": "r1-i004",
+    "members": 5,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Zudi circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 290869,
+    "year": 83,
+    "region": "r5",
+    "founder": "r5-p0211",
+    "institution": "r5-i003",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Dabidi circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 291831,
+    "year": 83,
+    "region": "r1",
+    "founder": "r1-p0202",
+    "institution": "r1-i005",
+    "members": 3,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Tadar circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 291838,
+    "year": 83,
+    "region": "r2",
+    "founder": "r2-p0381",
+    "institution": "r2-i008",
+    "members": 20,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Zapekur circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 312154,
+    "year": 86,
+    "region": "r4",
+    "founder": "r4-p0310",
+    "institution": "r4-i003",
+    "members": 19,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Luhur circle",
+     "provisions": [
+      "dispute",
+      "projects",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 312727,
+    "year": 86,
+    "region": "r3",
+    "founder": "r3-p0397",
+    "institution": "r3-i005",
+    "members": 10,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Somas circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 327876,
+    "year": 88,
+    "region": "r5",
+    "founder": "r5-p0245",
+    "institution": "r5-i004",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Fufo circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 334576,
+    "year": 89,
+    "region": "r3",
+    "founder": "r3-p0440",
+    "institution": "r3-i006",
+    "members": 13,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Tobu circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 345038,
+    "year": 90,
+    "region": "r1",
+    "founder": "r1-p0280",
+    "institution": "r1-i006",
+    "members": 6,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Turupu circle",
+     "provisions": [
+      "dispute",
+      "market",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 346389,
+    "year": 90,
+    "region": "r5",
+    "founder": "r5-p0255",
+    "institution": "r5-i005",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Vizen circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 347341,
+    "year": 90,
+    "region": "r5",
+    "founder": "r5-p0255",
+    "institution": "r5-i006",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Teupas circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 374250,
+    "year": 93,
+    "region": "r3",
+    "founder": "r3-p0472",
+    "institution": "r3-i007",
+    "members": 6,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 100,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Movofi circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 374253,
+    "year": 93,
+    "region": "r5",
+    "founder": "r5-p0257",
+    "institution": "r5-i007",
+    "members": 10,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Vazu circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 375649,
+    "year": 93,
+    "region": "r6",
+    "founder": "r6-p0388",
+    "institution": "r6-i008",
+    "members": 12,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Fesuver circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 379493,
+    "year": 94,
+    "region": "r5",
+    "founder": "r5-p0257",
+    "institution": "r5-i008",
+    "members": 10,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Kesu circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 385888,
+    "year": 94,
+    "region": "r5",
+    "founder": "r5-p0279",
+    "institution": "r5-i009",
+    "members": 11,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Dahes circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 386594,
+    "year": 94,
+    "region": "r2",
+    "founder": "r2-p0431",
+    "institution": "r2-i009",
+    "members": 3,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 120,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Mozus circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 390845,
+    "year": 95,
+    "region": "r2",
+    "founder": "r2-p0578",
+    "institution": "r2-i010",
+    "members": 8,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Hanarol circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 409217,
+    "year": 96,
+    "region": "r4",
+    "founder": "r4-p0433",
+    "institution": "r4-i004",
+    "members": 6,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 140,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Rizaran circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 440305,
+    "year": 99,
+    "region": "r1",
+    "founder": "r1-p0307",
+    "institution": "r1-i007",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Bevir circle",
+     "provisions": [
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 441754,
+    "year": 99,
+    "region": "r1",
+    "founder": "r1-p0307",
+    "institution": "r1-i008",
+    "members": 4,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 80,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Domekun circle",
+     "provisions": [
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   },
+   {
+    "seq": 443884,
+    "year": 99,
+    "region": "r4",
+    "founder": "r4-p0357",
+    "institution": "r4-i005",
+    "members": 3,
+    "rules": {
+     "build": [
+      "meeting_hall"
+     ],
+     "contribution_permille": 60,
+     "inheritance": "none",
+     "labor_days_per_month": 1,
+     "leadership": "council",
+     "name": "Mavamur circle",
+     "provisions": [
+      "market",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "warning"
+    }
+   },
+   {
+    "seq": 443893,
+    "year": 99,
+    "region": "r6",
+    "founder": "r6-p0423",
+    "institution": "r6-i009",
+    "members": 6,
+    "rules": {
+     "build": [
+      "granary"
+     ],
+     "contribution_permille": 160,
+     "inheritance": "none",
+     "labor_days_per_month": 2,
+     "leadership": "council",
+     "name": "Bede circle",
+     "provisions": [
+      "dispute",
+      "relief"
+     ],
+     "purpose": "",
+     "sanction": "none"
+    }
+   }
+  ],
+  "dissolved": [
+   {
+    "seq": 91906,
+    "year": 44,
+    "institution": "r1-i002",
+    "reason": "too few members"
+   },
+   {
+    "seq": 178600,
+    "year": 66,
+    "institution": "r3-i004",
+    "reason": "too few members"
+   },
+   {
+    "seq": 211081,
+    "year": 72,
+    "institution": "r1-i003",
+    "reason": "too few members"
+   },
+   {
+    "seq": 461247,
+    "year": 100,
+    "institution": "r5-i006",
+    "reason": "too few members"
+   }
+  ],
+  "leader_changes": {}
+ },
+ "hardship": {
+  "shocks": [
+   {
+    "seq": 4042,
+    "year": 2,
+    "kind": "harsh_winter",
+    "until": 720
+   },
+   {
+    "seq": 6534,
+    "year": 4,
+    "kind": "harsh_winter",
+    "until": 1440
+   },
+   {
+    "seq": 6819,
+    "year": 5,
+    "kind": "drought",
+    "until": 1530
+   },
+   {
+    "seq": 7155,
+    "year": 5,
+    "kind": "drought",
+    "until": 1620
+   },
+   {
+    "seq": 8622,
+    "year": 6,
+    "kind": "drought",
+    "until": 1980
+   },
+   {
+    "seq": 11495,
+    "year": 8,
+    "kind": "drought",
+    "until": 2790
+   },
+   {
+    "seq": 13973,
+    "year": 10,
+    "kind": "drought",
+    "until": 3420
+   },
+   {
+    "seq": 14323,
+    "year": 10,
+    "kind": "drought",
+    "until": 3510
+   },
+   {
+    "seq": 20638,
+    "year": 15,
+    "kind": "drought",
+    "until": 5130
+   },
+   {
+    "seq": 21360,
+    "year": 15,
+    "kind": "drought",
+    "until": 5310
+   },
+   {
+    "seq": 25258,
+    "year": 18,
+    "kind": "drought",
+    "until": 6300
+   },
+   {
+    "seq": 27821,
+    "year": 19,
+    "kind": "harsh_winter",
+    "until": 6840
+   },
+   {
+    "seq": 28189,
+    "year": 20,
+    "kind": "drought",
+    "until": 6930
+   },
+   {
+    "seq": 32277,
+    "year": 22,
+    "kind": "drought",
+    "until": 7740
+   },
+   {
+    "seq": 37568,
+    "year": 24,
+    "kind": "harsh_winter",
+    "until": 8640
+   },
+   {
+    "seq": 42147,
+    "year": 26,
+    "kind": "harsh_winter",
+    "until": 9360
+   },
+   {
+    "seq": 42687,
+    "year": 27,
+    "kind": "drought",
+    "until": 9450
+   },
+   {
+    "seq": 43719,
+    "year": 27,
+    "kind": "drought",
+    "until": 9630
+   },
+   {
+    "seq": 55277,
+    "year": 32,
+    "kind": "drought",
+    "until": 11430
+   },
+   {
+    "seq": 77182,
+    "year": 39,
+    "kind": "harsh_winter",
+    "until": 14040
+   },
+   {
+    "seq": 85000,
+    "year": 42,
+    "kind": "drought",
+    "until": 14940
+   },
+   {
+    "seq": 87332,
+    "year": 43,
+    "kind": "drought",
+    "until": 15210
+   },
+   {
+    "seq": 96941,
+    "year": 45,
+    "kind": "harsh_winter",
+    "until": 16200
+   },
+   {
+    "seq": 108258,
+    "year": 49,
+    "kind": "drought",
+    "until": 17460
+   },
+   {
+    "seq": 108919,
+    "year": 49,
+    "kind": "drought",
+    "until": 17550
+   },
+   {
+    "seq": 115885,
+    "year": 51,
+    "kind": "drought",
+    "until": 18180
+   },
+   {
+    "seq": 117391,
+    "year": 51,
+    "kind": "harsh_winter",
+    "until": 18360
+   },
+   {
+    "seq": 119237,
+    "year": 52,
+    "kind": "drought",
+    "until": 18540
+   },
+   {
+    "seq": 121478,
+    "year": 53,
+    "kind": "drought",
+    "until": 18810
+   },
+   {
+    "seq": 127392,
+    "year": 54,
+    "kind": "harsh_winter",
+    "until": 19440
+   },
+   {
+    "seq": 128251,
+    "year": 55,
+    "kind": "drought",
+    "until": 19530
+   },
+   {
+    "seq": 133525,
+    "year": 56,
+    "kind": "drought",
+    "until": 19980
+   },
+   {
+    "seq": 142130,
+    "year": 58,
+    "kind": "drought",
+    "until": 20790
+   },
+   {
+    "seq": 157148,
+    "year": 62,
+    "kind": "drought",
+    "until": 22050
+   },
+   {
+    "seq": 161709,
+    "year": 63,
+    "kind": "drought",
+    "until": 22410
+   },
+   {
+    "seq": 170023,
+    "year": 64,
+    "kind": "harsh_winter",
+    "until": 23040
+   },
+   {
+    "seq": 172796,
+    "year": 65,
+    "kind": "drought",
+    "until": 23220
+   },
+   {
+    "seq": 179684,
+    "year": 66,
+    "kind": "harsh_winter",
+    "until": 23760
+   },
+   {
+    "seq": 180923,
+    "year": 67,
+    "kind": "drought",
+    "until": 23850
+   },
+   {
+    "seq": 183902,
+    "year": 67,
+    "kind": "drought",
+    "until": 23940
+   },
+   {
+    "seq": 187417,
+    "year": 68,
+    "kind": "drought",
+    "until": 24210
+   },
+   {
+    "seq": 211110,
+    "year": 72,
+    "kind": "drought",
+    "until": 25740
+   },
+   {
+    "seq": 212441,
+    "year": 72,
+    "kind": "drought",
+    "until": 25830
+   },
+   {
+    "seq": 213678,
+    "year": 72,
+    "kind": "harsh_winter",
+    "until": 25920
+   },
+   {
+    "seq": 223551,
+    "year": 74,
+    "kind": "drought",
+    "until": 26460
+   },
+   {
+    "seq": 227239,
+    "year": 75,
+    "kind": "drought",
+    "until": 26730
+   },
+   {
+    "seq": 236964,
+    "year": 76,
+    "kind": "drought",
+    "until": 27270
+   },
+   {
+    "seq": 249103,
+    "year": 78,
+    "kind": "drought",
+    "until": 27810
+   },
+   {
+    "seq": 254341,
+    "year": 78,
+    "kind": "harsh_winter",
+    "until": 28080
+   },
+   {
+    "seq": 259597,
+    "year": 79,
+    "kind": "drought",
+    "until": 28350
+   },
+   {
+    "seq": 280304,
+    "year": 82,
+    "kind": "drought",
+    "until": 29430
+   },
+   {
+    "seq": 283438,
+    "year": 83,
+    "kind": "drought",
+    "until": 29610
+   },
+   {
+    "seq": 333832,
+    "year": 89,
+    "kind": "drought",
+    "until": 31860
+   },
+   {
+    "seq": 347010,
+    "year": 90,
+    "kind": "harsh_winter",
+    "until": 32400
+   },
+   {
+    "seq": 376333,
+    "year": 93,
+    "kind": "harsh_winter",
+    "until": 33480
+   },
+   {
+    "seq": 401117,
+    "year": 96,
+    "kind": "drought",
+    "until": 34290
+   },
+   {
+    "seq": 410735,
+    "year": 96,
+    "kind": "harsh_winter",
+    "until": 34560
+   },
+   {
+    "seq": 413300,
+    "year": 97,
+    "kind": "drought",
+    "until": 34650
+   },
+   {
+    "seq": 458864,
+    "year": 100,
+    "kind": "drought",
+    "until": 35910
+   },
+   {
+    "seq": 461305,
+    "year": 100,
+    "kind": "harsh_winter",
+    "until": 36000
+   }
+  ],
+  "epidemics": [
+   {
+    "seq": 33620,
+    "year": 23
+   },
+   {
+    "seq": 38083,
+    "year": 25
+   },
+   {
+    "seq": 68259,
+    "year": 37
+   },
+   {
+    "seq": 71462,
+    "year": 38
+   },
+   {
+    "seq": 87334,
+    "year": 43
+   },
+   {
+    "seq": 128253,
+    "year": 55
+   },
+   {
+    "seq": 180925,
+    "year": 67
+   },
+   {
+    "seq": 187419,
+    "year": 68
+   },
+   {
+    "seq": 283440,
+    "year": 83
+   },
+   {
+    "seq": 413302,
+    "year": 97
+   },
+   {
+    "seq": 439256,
+    "year": 99
+   }
+  ],
+  "worst_hunger_years": {
+   "r1": [
+    {
+     "year": 43,
+     "deaths": 12,
+     "first_seq": 88181
+    },
+    {
+     "year": 46,
+     "deaths": 10,
+     "first_seq": 98732
+    },
+    {
+     "year": 44,
+     "deaths": 9,
+     "first_seq": 91549
+    }
+   ],
+   "r2": [
+    {
+     "year": 73,
+     "deaths": 1,
+     "first_seq": 218366
+    }
+   ],
+   "r3": [
+    {
+     "year": 77,
+     "deaths": 35,
+     "first_seq": 242295
+    },
+    {
+     "year": 80,
+     "deaths": 11,
+     "first_seq": 263296
+    },
+    {
+     "year": 96,
+     "deaths": 10,
+     "first_seq": 402651
+    }
+   ],
+   "r4": [
+    {
+     "year": 41,
+     "deaths": 7,
+     "first_seq": 81090
+    },
+    {
+     "year": 33,
+     "deaths": 5,
+     "first_seq": 57521
+    },
+    {
+     "year": 69,
+     "deaths": 4,
+     "first_seq": 193799
+    }
+   ],
+   "r5": [
+    {
+     "year": 35,
+     "deaths": 4,
+     "first_seq": 63191
+    },
+    {
+     "year": 33,
+     "deaths": 2,
+     "first_seq": 57301
+    },
+    {
+     "year": 37,
+     "deaths": 1,
+     "first_seq": 69063
+    }
+   ],
+   "r6": [
+    {
+     "year": 50,
+     "deaths": 4,
+     "first_seq": 111040
+    },
+    {
+     "year": 46,
+     "deaths": 2,
+     "first_seq": 98924
+    },
+    {
+     "year": 59,
+     "deaths": 2,
+     "first_seq": 145292
+    }
+   ]
+  },
+  "settlements_abandoned": [
+   {
+    "seq": 8531,
+    "year": 6,
+    "settlement": "r4-s002"
+   },
+   {
+    "seq": 58310,
+    "year": 33,
+    "settlement": "r5-s003"
+   },
+   {
+    "seq": 58394,
+    "year": 33,
+    "settlement": "r1-s004"
+   },
+   {
+    "seq": 60751,
+    "year": 34,
+    "settlement": "r4-s005"
+   },
+   {
+    "seq": 62915,
+    "year": 35,
+    "settlement": "r5-s004"
+   },
+   {
+    "seq": 63268,
+    "year": 35,
+    "settlement": "r5-s005"
+   },
+   {
+    "seq": 66020,
+    "year": 36,
+    "settlement": "r1-s006"
+   },
+   {
+    "seq": 66170,
+    "year": 36,
+    "settlement": "r1-s007"
+   },
+   {
+    "seq": 69069,
+    "year": 37,
+    "settlement": "r5-s006"
+   },
+   {
+    "seq": 72095,
+    "year": 38,
+    "settlement": "r1-s009"
+   },
+   {
+    "seq": 77999,
+    "year": 40,
+    "settlement": "r4-s008"
+   },
+   {
+    "seq": 81162,
+    "year": 41,
+    "settlement": "r4-s009"
+   },
+   {
+    "seq": 82635,
+    "year": 41,
+    "settlement": "r4-s004"
+   },
+   {
+    "seq": 83124,
+    "year": 41,
+    "settlement": "r4-s010"
+   },
+   {
+    "seq": 92062,
+    "year": 44,
+    "settlement": "r1-s001"
+   },
+   {
+    "seq": 95107,
+    "year": 45,
+    "settlement": "r1-s011"
+   },
+   {
+    "seq": 112819,
+    "year": 50,
+    "settlement": "r3-s003"
+   },
+   {
+    "seq": 122323,
+    "year": 53,
+    "settlement": "r1-s012"
+   },
+   {
+    "seq": 133789,
+    "year": 56,
+    "settlement": "r1-s008"
+   },
+   {
+    "seq": 137908,
+    "year": 57,
+    "settlement": "r3-s006"
+   },
+   {
+    "seq": 145392,
+    "year": 59,
+    "settlement": "r6-s005"
+   },
+   {
+    "seq": 194955,
+    "year": 69,
+    "settlement": "r4-s012"
+   },
+   {
+    "seq": 196861,
+    "year": 69,
+    "settlement": "r3-s010"
+   },
+   {
+    "seq": 211174,
+    "year": 72,
+    "settlement": "r1-s010"
+   },
+   {
+    "seq": 212129,
+    "year": 72,
+    "settlement": "r3-s011"
+   },
+   {
+    "seq": 213940,
+    "year": 72,
+    "settlement": "r1-s014"
+   },
+   {
+    "seq": 230150,
+    "year": 75,
+    "settlement": "r1-s005"
+   },
+   {
+    "seq": 230181,
+    "year": 75,
+    "settlement": "r1-s003"
+   },
+   {
+    "seq": 245135,
+    "year": 77,
+    "settlement": "r3-s005"
+   },
+   {
+    "seq": 272391,
+    "year": 81,
+    "settlement": "r3-s008"
+   },
+   {
+    "seq": 319600,
+    "year": 87,
+    "settlement": "r3-s009"
+   },
+   {
+    "seq": 333824,
+    "year": 89,
+    "settlement": "r3-s013"
+   },
+   {
+    "seq": 339997,
+    "year": 90,
+    "settlement": "r3-s015"
+   },
+   {
+    "seq": 341852,
+    "year": 90,
+    "settlement": "r3-s016"
+   },
+   {
+    "seq": 365295,
+    "year": 92,
+    "settlement": "r1-s017"
+   },
+   {
+    "seq": 381508,
+    "year": 94,
+    "settlement": "r1-s019"
+   },
+   {
+    "seq": 404969,
+    "year": 96,
+    "settlement": "r1-s015"
+   }
+  ]
+ },
+ "conversations": [],
+ "contact": {
+  "events": [
+   {
+    "seq": 148717,
+    "year": 60,
+    "note": "the passes and the sea become passable"
+   }
+  ],
+  "exchanges_between_peoples": [],
+  "conflict": [
+   {
+    "seq": 47453,
+    "year": 29,
+    "type": "conflict",
+    "attackers": "r2-s003",
+    "cross_people": false,
+    "deaths": [],
+    "defenders": "r2-s002",
+    "loot": 6235579,
+    "success": true
+   },
+   {
+    "seq": 77701,
+    "year": 39,
+    "type": "conflict",
+    "attackers": "r4-s008",
+    "cross_people": false,
+    "deaths": [
+     "r4-p0037"
+    ],
+    "defenders": "r4-s003",
+    "loot": 0,
+    "success": false
+   },
+   {
+    "seq": 347002,
+    "year": 90,
+    "type": "conflict",
+    "attackers": "r5-s010",
+    "cross_people": false,
+    "deaths": [],
+    "defenders": "r5-s009",
+    "loot": 0,
+    "success": false
+   }
+  ],
+  "explorations_after_links_opened": 62
+ },
+ "laya": {
+  "belief_stance": {
+   "shadow": 5921
+  }
+ }
+}

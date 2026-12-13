@@ -1,0 +1,8 @@
+# V3 smoke test with mock cognition (engineering test data; no provider, no Laya).
+run_id: v3-test
+profile: test
+seed: 20261209
+founders_per_society: 20
+horizon_years: 3
+engineering_test_data: true
+cognition: {mode: mock, laya_enabled: false}
