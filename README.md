@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://ethosutra.pages.dev"><b>Website</b></a> ·
+  <a href="https://youtu.be/g3MJiLTsFnc"><b>Documentary</b></a> ·
   <a href="docs/article/medium-article.md"><b>Research article</b></a> ·
   <a href="research/season-one/final-report.md"><b>Findings</b></a> ·
   <a href="#quickstart"><b>Quickstart</b></a> ·
@@ -36,6 +37,14 @@ their policies, with small changes.
 The question was whether the six histories would differ, and why. The answer Season One gives is more interesting
 than the one it set out to find: **how the people decided mattered far more than what they had studied, and chance
 mattered more than either.**
+
+## Watch the documentary
+
+<p align="center">
+  <a href="https://youtu.be/g3MJiLTsFnc"><img src="docs/media/documentary.webp" alt="Ethosutra, the documentary on YouTube: six villages in a ring, each joined by a gold thread to one AI core, beside the words 120 AI agents, 100 years, one simulated world." width="80%"></a>
+  <br><sub><b><a href="https://youtu.be/g3MJiLTsFnc">Ethosutra on YouTube</a></b> (11 min). Season One for a general audience: King Lavana's sixty
+  years in an hour and a half, the same village run twice, and one AI interpreting every book.</sub>
+</p>
 
 ## Season One at a glance
 

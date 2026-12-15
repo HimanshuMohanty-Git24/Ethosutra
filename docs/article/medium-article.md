@@ -59,7 +59,7 @@ Philosophy had reached their words. It had not reached their hands. Everything t
 
 A century is 36,000 simulated days for 120 founders and every descendant they would have. My budget was zero.
 
-Open models on Kaggle's free GPUs burned 1.128 of my 10 GPU-hour allowance, much of it on slow weight loading and out-of-memory errors, so on 2026-12-08 I switched to something I already had: the Codex CLI on my existing subscription, inside its included limits. No API key, no paid credits; if the allowance ran low, the run would pause, never switch model or spend money. The catch was speed, about 150 requests an hour. At that rate a language model cannot live a civilization's every day.
+Open models on Kaggle's free GPUs burned 1.128 of my 10 GPU-hour allowance, much of it on slow weight loading and out-of-memory errors, so on 8 December 2026 I switched to something I already had: the Codex CLI on my existing subscription, inside its included limits. No API key, no paid credits; if the allowance ran low, the run would pause, never switch model or spend money. The catch was speed, about 150 requests an hour. At that rate a language model cannot live a civilization's every day.
 
 So I separated the mind from the hands. I call it hybrid cognition.
 
@@ -213,7 +213,7 @@ Science writing usually hides this part. I would rather show it.
 - **Contact was unreachable.** Every founding site was inland, and exploration never reached a neighbour. I did not check that before launch, so the pre-registered question about meeting strangers cannot be answered from these runs.
 - **Laya never acted.** Laya, a small open classifier, was allowed to settle conflicts, but no conflict reached it, so it made no authoritative decision in any run. Nothing in any history was decided by Laya.
 - **The local twin was blind to the treatment.** The local rules never read belief text, and I did not notice. Two runs became one history.
-- **A resume bug.** After resuming from a checkpoint, random draws at coming of age followed a different order, and my integrity gates missed it. It touched the local twin's final year and the whole contact branch. It was fixed on 2026-12-11; the affected histories are kept exactly as recorded.
+- **A resume bug.** After resuming from a checkpoint, random draws at coming of age followed a different order, and my integrity gates missed it. It touched the local twin's final year and the whole contact branch. It was fixed on 11 December 2026; the affected histories are kept exactly as recorded.
 - **My tests did not catch the first launch's bugs.** An independent read of the code did.
 - **One neutral world** is one draw of chance. That is the deepest limit on everything in chapter 6.
 
